@@ -95,11 +95,11 @@ const DSSKripke::Successors &DSSKripke::getSuccessors(const DSSStateKey &state) 
     std::vector<DSSStateKey> closure;
     bool closure_cycle {false};
     std::vector<std::pair<DSSStateKey, std::vector<DSSStateKey>>> stack;
-    const auto invisibleSuccessors = [module](const DSSStateKey &s) {
+    const auto invisibleSuccessors = [](const DSSStateKey &s) {
         std::vector<DSSStateKey> result;
         for (const auto &arc: s.metastate->getSyncSucc()) {
-            if (arc->isSynchronised(module)) continue;
-            MetaState *dest_ms {arc->getDestination()};
+            if (arc.isSynchronised()) continue;
+            MetaState *dest_ms {arc.getDestination()};
             if (Marking *dest {dest_ms->existMarking(s.marking)}; dest) result.push_back({dest_ms, dest});
         }
         return result;
@@ -141,15 +141,15 @@ const DSSKripke::Successors &DSSKripke::getSuccessors(const DSSStateKey &state) 
         // Synchronisations of the module: sync arcs of the metastate whose source SCC (for this module)
         // is the SCC of m, and whose transition can be fired from m itself
         for (const auto &arc: ms->getSyncSucc()) {
-            if (arc->getSourceSCC(module) != scc) continue;
-            Transition *t {arc->getFusion()->getTransitionOfModule(static_cast<int>(module))};
+            if (arc.getSourceSCC() != scc) continue;
+            Transition *t {arc.getFusion()->getTransitionOfModule(static_cast<int>(module))};
             if (t == nullptr) continue;
             petri->setMarking(m);
             if (!t->isLocallyFirable()) continue;
             // The reached marking, in the destination metastate
             t->fire();
             const Marking reached {petri->getMarking()};
-            MetaState *dest_ms {arc->getDestination()};
+            MetaState *dest_ms {arc.getDestination()};
             if (Marking *dest {dest_ms->existMarking(&reached)}; dest) {
                 successors.push_back({{dest_ms, dest}, t});
             }

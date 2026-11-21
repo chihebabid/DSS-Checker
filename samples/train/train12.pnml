@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+  <net id="train12" type="http://www.pnml.org/version-2009/grammar/ptnet">
+    <name><text>train12</text></name>
+    <page id="page0">
+      <place id="Section_4">
+        <name><text>Section_4</text></name>
+      </place>
+      <place id="F7">
+        <name><text>F7</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="Section_2">
+        <name><text>Section_2</text></name>
+      </place>
+      <place id="Section_9">
+        <name><text>Section_9</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="Section_11">
+        <name><text>Section_11</text></name>
+      </place>
+      <place id="F2">
+        <name><text>F2</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="Section_6">
+        <name><text>Section_6</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="F9">
+        <name><text>F9</text></name>
+      </place>
+      <place id="F3">
+        <name><text>F3</text></name>
+      </place>
+      <place id="Section_12">
+        <name><text>Section_12</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="F12">
+        <name><text>F12</text></name>
+      </place>
+      <place id="F6">
+        <name><text>F6</text></name>
+      </place>
+      <place id="F1">
+        <name><text>F1</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="Section_3">
+        <name><text>Section_3</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="Section_10">
+        <name><text>Section_10</text></name>
+      </place>
+      <place id="F8">
+        <name><text>F8</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="F10">
+        <name><text>F10</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="Section_5">
+        <name><text>Section_5</text></name>
+      </place>
+      <place id="Section_8">
+        <name><text>Section_8</text></name>
+      </place>
+      <place id="Section_7">
+        <name><text>Section_7</text></name>
+      </place>
+      <place id="F5">
+        <name><text>F5</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="F11">
+        <name><text>F11</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="F4">
+        <name><text>F4</text></name>
+        <initialMarking><text>1</text></initialMarking>
+      </place>
+      <place id="Section_1">
+        <name><text>Section_1</text></name>
+      </place>
+      <transition id="t7_to_8">
+        <name><text>t7_to_8</text></name>
+      </transition>
+      <transition id="t10_to_11">
+        <name><text>t10_to_11</text></name>
+      </transition>
+      <transition id="t4_to_5">
+        <name><text>t4_to_5</text></name>
+      </transition>
+      <transition id="t11_to_12">
+        <name><text>t11_to_12</text></name>
+      </transition>
+      <transition id="t6_to_7">
+        <name><text>t6_to_7</text></name>
+      </transition>
+      <transition id="t9_to_10">
+        <name><text>t9_to_10</text></name>
+      </transition>
+      <transition id="t8_to_9">
+        <name><text>t8_to_9</text></name>
+      </transition>
+      <transition id="t2_to_3">
+        <name><text>t2_to_3</text></name>
+      </transition>
+      <transition id="t12_to_1">
+        <name><text>t12_to_1</text></name>
+      </transition>
+      <transition id="t5_to_6">
+        <name><text>t5_to_6</text></name>
+      </transition>
+      <transition id="t3_to_4">
+        <name><text>t3_to_4</text></name>
+      </transition>
+      <transition id="t1_to_2">
+        <name><text>t1_to_2</text></name>
+      </transition>
+      <arc id="a0" source="F8" target="t7_to_8">
+      </arc>
+      <arc id="a1" source="Section_7" target="t7_to_8">
+      </arc>
+      <arc id="a2" source="t7_to_8" target="F6">
+      </arc>
+      <arc id="a3" source="t7_to_8" target="Section_8">
+      </arc>
+      <arc id="a4" source="F11" target="t10_to_11">
+      </arc>
+      <arc id="a5" source="Section_10" target="t10_to_11">
+      </arc>
+      <arc id="a6" source="t10_to_11" target="Section_11">
+      </arc>
+      <arc id="a7" source="t10_to_11" target="F9">
+      </arc>
+      <arc id="a8" source="F5" target="t4_to_5">
+      </arc>
+      <arc id="a9" source="Section_4" target="t4_to_5">
+      </arc>
+      <arc id="a10" source="t4_to_5" target="F3">
+      </arc>
+      <arc id="a11" source="t4_to_5" target="Section_5">
+      </arc>
+      <arc id="a12" source="Section_11" target="t11_to_12">
+      </arc>
+      <arc id="a13" source="F12" target="t11_to_12">
+      </arc>
+      <arc id="a14" source="t11_to_12" target="Section_12">
+      </arc>
+      <arc id="a15" source="t11_to_12" target="F10">
+      </arc>
+      <arc id="a16" source="Section_6" target="t6_to_7">
+      </arc>
+      <arc id="a17" source="F7" target="t6_to_7">
+      </arc>
+      <arc id="a18" source="t6_to_7" target="F5">
+      </arc>
+      <arc id="a19" source="t6_to_7" target="Section_7">
+      </arc>
+      <arc id="a20" source="Section_9" target="t9_to_10">
+      </arc>
+      <arc id="a21" source="F10" target="t9_to_10">
+      </arc>
+      <arc id="a22" source="t9_to_10" target="Section_10">
+      </arc>
+      <arc id="a23" source="t9_to_10" target="F8">
+      </arc>
+      <arc id="a24" source="F9" target="t8_to_9">
+      </arc>
+      <arc id="a25" source="Section_8" target="t8_to_9">
+      </arc>
+      <arc id="a26" source="t8_to_9" target="Section_9">
+      </arc>
+      <arc id="a27" source="t8_to_9" target="F7">
+      </arc>
+      <arc id="a28" source="F3" target="t2_to_3">
+      </arc>
+      <arc id="a29" source="Section_2" target="t2_to_3">
+      </arc>
+      <arc id="a30" source="t2_to_3" target="F1">
+      </arc>
+      <arc id="a31" source="t2_to_3" target="Section_3">
+      </arc>
+      <arc id="a32" source="Section_12" target="t12_to_1">
+      </arc>
+      <arc id="a33" source="F1" target="t12_to_1">
+      </arc>
+      <arc id="a34" source="t12_to_1" target="Section_1">
+      </arc>
+      <arc id="a35" source="t12_to_1" target="F11">
+      </arc>
+      <arc id="a36" source="Section_5" target="t5_to_6">
+      </arc>
+      <arc id="a37" source="F6" target="t5_to_6">
+      </arc>
+      <arc id="a38" source="t5_to_6" target="Section_6">
+      </arc>
+      <arc id="a39" source="t5_to_6" target="F4">
+      </arc>
+      <arc id="a40" source="F4" target="t3_to_4">
+      </arc>
+      <arc id="a41" source="Section_3" target="t3_to_4">
+      </arc>
+      <arc id="a42" source="t3_to_4" target="Section_4">
+      </arc>
+      <arc id="a43" source="t3_to_4" target="F2">
+      </arc>
+      <arc id="a44" source="F2" target="t1_to_2">
+      </arc>
+      <arc id="a45" source="Section_1" target="t1_to_2">
+      </arc>
+      <arc id="a46" source="t1_to_2" target="F12">
+      </arc>
+      <arc id="a47" source="t1_to_2" target="Section_2">
+      </arc>
+    </page>
+  </net>
+</pnml>

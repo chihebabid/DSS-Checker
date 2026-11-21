@@ -198,21 +198,15 @@ void DSSBuilder::buildInitialMS() {
                         // containing the reached marking does not prevent computing a new one
                         MetaState *dest_ms {computed[module] ? std::exchange(computed[module], nullptr)
                                                              : m_petri->getModule(module)->getMetaState(reached_markings[module])};
-                        auto arc_sync{std::make_unique<ArcSync>()};
-                        MetaState *source_ms = elt.getMetaState(module);
-                        arc_sync->setData(startProduct, arcLabel(fusion, module), dest_ms);
-                        source_ms->addSyncArc(std::move(arc_sync));
+                        elt.getMetaState(module)->addSyncArc(startProduct, arcLabel(fusion, module), dest_ms);
                         m_dss[module]->insertMS(dest_ms);
                         dest_ms->setProductSCCName(dest_productscc);
                         named = true;
                         list_dest_metastates.push_back(dest_ms);
                     } else {
                         exist = true;
-                        auto arc_sync{std::make_unique<ArcSync>()};
-                        MetaState *source_ms = elt.getMetaState(module);
                         MetaState *ms_dest = m_dss[module]->findMetaStateByProductSCC(*dest_productscc);
-                        arc_sync->setData(startProduct, arcLabel(fusion, module), ms_dest);
-                        source_ms->addSyncArc(std::move(arc_sync));
+                        elt.getMetaState(module)->addSyncArc(startProduct, arcLabel(fusion, module), ms_dest);
                         list_dest_metastates.push_back(ms_dest);
                     }
                 }
@@ -325,9 +319,9 @@ void DSSBuilder::writeDot(std::ostream &myfile, vector<SyncLoop> *loops) {
             const string sourceNode {anchorNode(ms)};
             size_t loop_count {};
             for (const auto &arc: ms->getSyncSucc()) { // Build output edges of Metastate ms
-                MetaState *ms_dest = arc->getDestination();
+                MetaState *ms_dest = arc.getDestination();
                 const string destCluster {"cluster" + getProductSCCName(ms_dest->getProductSCCName()) + std::to_string(module)};
-                const string label {"(" + getSourceProductName(arc.get()) + "," + arc->getFusion()->getName() + ")"};
+                const string label {"(" + getSourceProductName(arc, module) + "," + arc.getFusion()->getName() + ")"};
                 if (destCluster == sourceCluster) {
                     // Graphviz cannot draw an edge from a cluster to itself: the loop goes through
                     // a helper node outside the metastate, which carries the label.
@@ -456,19 +450,10 @@ string DSSBuilder::getProductSCCName(const ProductSCC *pss) {
     return res;
 }
 
-string DSSBuilder::getSourceProductName(const ArcSync *arc) {
-    if (arc->isCompact()) {
-        // Only the component of the module of the arc is known
-        const auto module {static_cast<int>(arc->getParent()->getIdModule())};
-        const auto scc {arc->getSourceSCC(module)};
-        return scc ? m_petri->getModule(module)->getSCCName(scc) : "-";
-    }
-    string res;
-    for (int module = 0; module < ModularPetriNet::getModuleCount(); ++module) {
-        const auto scc {arc->getSourceSCC(module)};
-        res += scc ? m_petri->getModule(module)->getSCCName(scc) : "-";
-    }
-    return res;
+string DSSBuilder::getSourceProductName(const ArcSync &arc, const int module) {
+    // Only the component of the module of the arc is kept
+    const auto scc {arc.getSourceSCC()};
+    return scc ? m_petri->getModule(module)->getSCCName(scc) : "-";
 }
 
 DSSBuilder::Stats DSSBuilder::computeStats() {

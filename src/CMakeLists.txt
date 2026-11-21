@@ -45,7 +45,6 @@ add_executable(distributedstatespace
         Petri/TransitionFusionSet.h
 
         # DSS
-        DSS/ArcSync.cpp
         DSS/ArcSync.h
         DSS/ChildOf.h
         DSS/DSSBuilder.cpp

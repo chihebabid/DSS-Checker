@@ -1,0 +1,27 @@
+Model: SimpleLoadBal2_C6.pnml | Properties: slb2_C6_5M_sb_m5_props | Mode: onthefly | 2026-11-19 22:33:49
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     1.680 |      384524 |     2160468 |    1215.0 | VERIFIED
+prop2        |     1.742 |      384524 |     2160468 |    1214.8 | VERIFIED
+prop3        |     1.799 |      384524 |     2160468 |    1214.7 | VERIFIED
+prop4        |     1.962 |      384524 |     2160468 |    1214.5 | VERIFIED
+prop5        |     1.828 |      384524 |     2160468 |    1214.6 | VERIFIED
+prop6        |     0.019 |           1 |           0 |      36.7 | VERIFIED
+prop7        |     1.779 |      384524 |     2160468 |    1214.9 | VERIFIED
+prop8        |     0.035 |         133 |         168 |      71.7 | VERIFIED
+prop9        |     0.034 |         133 |         168 |      71.7 | VERIFIED
+prop10       |     1.814 |      384524 |     2160468 |    1214.6 | VERIFIED
+prop11       |     0.037 |          12 |          39 |      74.8 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop11.gcf)
+prop12       |     0.038 |          49 |          88 |      76.2 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop12.gcf)
+prop13       |     0.035 |          12 |          39 |      74.8 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop13.gcf)
+prop14       |     0.037 |          72 |         266 |      76.1 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop14.gcf)
+prop15       |     0.188 |       23006 |       79097 |     248.2 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop15.gcf)
+prop16       |     0.045 |          12 |          39 |      74.9 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop16.gcf)
+prop17       |     0.040 |          98 |         378 |      77.0 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop17.gcf)
+prop18       |     0.034 |          16 |          55 |      75.1 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop18.gcf)
+prop19       |     0.040 |         115 |         587 |      78.3 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop19.gcf)
+prop20       |     0.036 |          19 |          52 |      75.0 | NOT VERIFIED (counterexample: resultats/SimpleLoadBal2_C6_slb2_C6_5M_sb_m5_props_onthefly/contre_exemples/ce_prop20.gcf)
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 13.874 s

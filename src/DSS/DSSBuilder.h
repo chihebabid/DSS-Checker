@@ -70,8 +70,9 @@ private:
     // Name, in the dot file, of the cluster of scc in the metastate named pss of module
     string getSCCClusterName(SCC *scc, const ProductSCC *pss, int module);
 
-    // Name of the source product of arc: the SCC of every module not synchronised on arc is displayed as "-"
-    string getSourceProductName(const ArcSync *arc);
+    // Name of the component of module (the module of the metastate of arc) in the source product of arc: "-" if the
+    // module is not synchronised on arc
+    string getSourceProductName(const ArcSync &arc, int module);
 
 
     void buildInitialMS();

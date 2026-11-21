@@ -8,50 +8,43 @@
 #ifndef ARCSYNC_H_
 #define ARCSYNC_H_
 
-#include "DSS/ChildOf.h"
-#include "DSS/ProductSCC.h"
-#include "Petri/TransitionFusionSet.h"
+#include <cstdint>
 
-class ProductSCC;
 class MetaState;
+class SCC;
+class TransitionFusionSet;
 
-// A synchronisation arc; its parent is the metastate it leaves, which owns it (see MetaState::addSyncArc)
-class ArcSync : public ChildOf<MetaState> {
+/*
+ * A synchronisation arc leaving a metastate, stored by value in the arcs of that metastate (24 bytes, see
+ * MetaState::getSyncSucc()). It only keeps the component of the module of its metastate in its source product:
+ * the full source product is kept by the metastate until its arcs are compacted (see MetaState::getSourceProducts()).
+ */
+class ArcSync {
 public:
-    ArcSync()=default;
-    ~ArcSync()=default;
+    // source_scc: SCC of the module in the source product; any: the module is not synchronised on the fusion (the
+    // component is "-")
+    ArcSync(TransitionFusionSet *fusion, MetaState *destination, SCC *source_scc, bool any)
+        : m_source {reinterpret_cast<std::uintptr_t>(source_scc) | static_cast<std::uintptr_t>(any)},
+          m_fusion {fusion}, m_destination {destination} {}
 
-    [[nodiscard]] TransitionFusionSet *getFusion() const;
+    [[nodiscard]] TransitionFusionSet *getFusion() const { return m_fusion; }
 
-    void setDestination(MetaState *destination);
+    [[nodiscard]] MetaState *getDestination() const { return m_destination; }
 
-    void setData(ProductSCC source, TransitionFusionSet *transition, MetaState *destination);
+    void setDestination(MetaState *destination) { m_destination = destination; }
 
-    [[nodiscard]] MetaState *getDestination() const;
+    // True if the module of the metastate of the arc is synchronised on its fusion. If not, its component in the
+    // source product is "any": it stands for any SCC of the metastate
+    [[nodiscard]] bool isSynchronised() const { return !(m_source & 1); }
 
-    // The source product; it is no longer available once the arc is compact (see compact())
-    [[nodiscard]] const ProductSCC &getSourceProduct() const;
-    ProductSCC &getSourceProduct() { return m_source; }
-
-    // True if module is synchronised on the fusion of this arc.
-    // If not, the component of this module in the source product is "any" (see ProductSCC::isAny):
-    // it stands for any SCC of the module's metastate.
-    // The source product is the single source of truth: it must be built accordingly.
-    [[nodiscard]] bool isSynchronised(size_t module) const;
-
-    // SCC of module in the source product, or nullptr if module is not synchronised on this arc
-    [[nodiscard]] SCC *getSourceSCC(size_t module) const;
-
-    // Keep only the component of module (the module of the metastate of the arc) of the source product, and free
-    // the others: once the DSS is built, only the sync-closure needs them. Afterwards, isSynchronised() and
-    // getSourceSCC() may only be called with this module
-    void compact(size_t module) { if (!isCompact()) m_source.keepOnly(module); }
-    [[nodiscard]] bool isCompact() const { return m_source.isReduced(); }
+    // SCC of the module of the metastate in the source product, nullptr if the module is not synchronised
+    [[nodiscard]] SCC *getSourceSCC() const {
+        return isSynchronised() ? reinterpret_cast<SCC *>(m_source) : nullptr;
+    }
 private:
+    std::uintptr_t m_source; // SCC pointer; its lowest bit (always 0, SCCs being aligned) is set for "any"
     TransitionFusionSet *m_fusion;
-    ProductSCC m_source;
     MetaState *m_destination;
 };
-
 
 #endif /* ARCSYNC_H_ */

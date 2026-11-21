@@ -20,7 +20,6 @@ ModularPetriNet &ModularPetriNet::getInstance() {
 }
 
 ModularPetriNet::ModularPetriNet(): m_dss(nullptr) {
-    //MARQUAGE_VIDE.setEmpty(true);
 }
 
 ModularPetriNet::~ModularPetriNet() {
@@ -116,7 +115,6 @@ DistributedState *ModularPetriNet::buildDSS() {
                     dest_productscc)) {
                     // Insert metastate into DSS
                     for (int module = 0; module < getModuleCount(); module++) {
-                        auto arc_sync = std::make_unique<ArcSync>();
                         MetaState *source_ms =
                                 m_dss->getMetaGraph(module)->findMetaStateByProductSCC(
                                     elt.m_product);
@@ -130,9 +128,7 @@ DistributedState *ModularPetriNet::buildDSS() {
                             // "any" if module i is not synchronised on fusion
                             startProduct.addSCC(_scc, !fusion->participate(i));
                         }
-                        arc_sync->setData(startProduct, fusion,
-                                          dest_list_metastates[module]);
-                        source_ms->addSyncArc(std::move(arc_sync));
+                        source_ms->addSyncArc(startProduct, fusion, dest_list_metastates[module]);
                         m_dss->addMetaState(dest_list_metastates[module],
                                             module);
                     }
@@ -147,7 +143,6 @@ DistributedState *ModularPetriNet::buildDSS() {
                     stack_fusion.push_back(new_list_fusions);
                 } else {
                     for (int module = 0; module < getModuleCount(); module++) {
-                        auto arc_sync = std::make_unique<ArcSync>();
                         MetaState *source_ms =
                                 m_dss->getMetaGraph(module)->findMetaStateByProductSCC(elt.m_product);
 
@@ -159,8 +154,7 @@ DistributedState *ModularPetriNet::buildDSS() {
                             startProduct.addSCC(_scc, !fusion->participate(i));
                         }
                         MetaState *ms_dest = m_dss->getMetaGraph(module)->findMetaStateByProductSCC(dest_productscc);
-                        arc_sync->setData(startProduct, fusion, ms_dest);
-                        source_ms->addSyncArc(std::move(arc_sync));
+                        source_ms->addSyncArc(startProduct, fusion, ms_dest);
                     }
                 }
             }
@@ -360,8 +354,7 @@ void ModularPetriNet::writeToFile(const string filename) {
             for (int k = 0; k < ms->getSyncSucc().size(); k++) {
                 myfile << petri->getSCCName(pscc->getSCC(module))
                         << getProductSCCName(pscc) << module << " -> ";
-                ArcSync *arc = ms->getSyncSucc().at(k).get();
-                MetaState *ms_dest = arc->getDestination();
+                MetaState *ms_dest = ms->getSyncSucc().at(k).getDestination();
                 myfile
                         << petri->getSCCName(
                             ms_dest->getProductSCCName()->getSCC(module))
@@ -428,10 +421,11 @@ void ModularPetriNet::writeTextFile(const string filename) {
             ProductSCC *pscc = ms->getProductSCCName();
             for (int k = 0; k < ms->getSyncSucc().size(); k++) {
                 myfile << getProductSCCName(pscc) << " ==== ";
-                ArcSync *arc = ms->getSyncSucc()[k].get();
-                MetaState *ms_dest = arc->getDestination();
-                myfile << "(" << getProductSCCName(&arc->getSourceProduct())
-                        << "," << arc->getFusion()->getName() << ") ===> ";
+                const ArcSync &arc {ms->getSyncSucc()[k]};
+                MetaState *ms_dest = arc.getDestination();
+                // The arcs built by this algorithm are never compacted: their full source products are kept
+                myfile << "(" << getProductSCCName(&ms->getSourceProducts()[k])
+                        << "," << arc.getFusion()->getName() << ") ===> ";
                 myfile << getProductSCCName(ms_dest->getProductSCCName()) << endl;
                 //myfile<<arc->getFusion()->getName()<<"]";
                 //myfile<<endl;

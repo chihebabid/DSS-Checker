@@ -93,8 +93,8 @@ std::vector<std::pair<std::uintptr_t, std::uintptr_t>> ModuleSS::syncSignature(M
     std::vector<std::pair<std::uintptr_t, std::uintptr_t>> signature;
     signature.reserve(ms->getSyncSucc().size());
     for (const auto &arc: ms->getSyncSucc()) {
-        MetaState *dest {arc->getDestination()->getRepresentative()};
-        signature.emplace_back(reinterpret_cast<std::uintptr_t>(arc->getFusion()),
+        MetaState *dest {arc.getDestination()->getRepresentative()};
+        signature.emplace_back(reinterpret_cast<std::uintptr_t>(arc.getFusion()),
                                dest == ms ? 0 : reinterpret_cast<std::uintptr_t>(dest));
     }
     std::sort(signature.begin(), signature.end());
@@ -135,7 +135,7 @@ size_t ModuleSS::finishMerges() {
     std::erase_if(m_metastates, [this](const MetaState *ms) { return !contains(ms); });
     std::erase_if(m_name_index, [this](const auto &entry) { return !contains(entry.second); });
     for (const auto ms: m_metastates) {
-        for (const auto &arc: ms->getSyncSucc()) arc->setDestination(arc->getDestination()->getRepresentative());
+        for (auto &arc: ms->getSyncSucc()) arc.setDestination(arc.getDestination()->getRepresentative());
     }
     return std::exchange(m_merged_count, 0);
 }
@@ -143,16 +143,16 @@ size_t ModuleSS::finishMerges() {
 size_t ModuleSS::reduceByBisimulation() {
     const size_t n {m_metastates.size()};
     if (n < 2) return 0;
-    std::unordered_map<const MetaState *, uint32_t> position;
-    position.reserve(n);
-    for (uint32_t i {}; i < n; ++i) position.emplace(m_metastates[i], i);
-    // Sync arcs of each metastate: (fusion, position of the destination), in the order of getSyncSucc()
-    std::vector<std::vector<std::pair<const TransitionFusionSet *, uint32_t>>> arcs(n);
-    for (uint32_t i {}; i < n; ++i) {
-        for (const auto &arc: m_metastates[i]->getSyncSucc()) {
-            arcs[i].emplace_back(arc->getFusion(), position.at(arc->getDestination()));
-        }
-    }
+    // Position in m_metastates of each metastate, indexed by its rank (unique in the module): the arcs are read in
+    // place, without copying them, and the position of their destination is found through its rank
+    size_t rank_count {};
+    for (const auto ms: m_metastates) rank_count = std::max(rank_count, ms->getRank() + 1);
+    std::vector<uint32_t> position_of_rank(rank_count);
+    for (uint32_t i {}; i < n; ++i) position_of_rank[m_metastates[i]->getRank()] = i;
+    // Position of the destination of an arc (it is a metastate of this module)
+    const auto destination {[&position_of_rank](const ArcSync &arc) {
+        return position_of_rank[arc.getDestination()->getRank()];
+    }};
 
     // Initial partition: same markings
     std::vector<uint32_t> block(n);
@@ -192,8 +192,8 @@ size_t ModuleSS::reduceByBisimulation() {
         std::vector<uint32_t> next(n);
         for (uint32_t i {}; i < n; ++i) {
             labels.clear();
-            for (const auto &[fusion, dest]: arcs[i]) {
-                labels.emplace_back(reinterpret_cast<uintptr_t>(fusion), block[dest]);
+            for (const auto &arc: m_metastates[i]->getSyncSucc()) {
+                labels.emplace_back(reinterpret_cast<uintptr_t>(arc.getFusion()), block[destination(arc)]);
             }
             std::sort(labels.begin(), labels.end());
             labels.erase(std::unique(labels.begin(), labels.end()), labels.end());
@@ -217,11 +217,7 @@ size_t ModuleSS::reduceByBisimulation() {
     }
     // Redirect the arcs to the representatives
     for (uint32_t i {}; i < n; ++i) {
-        const auto &sync_arcs {m_metastates[i]->getSyncSucc()};
-        for (size_t k {}; k < sync_arcs.size(); ++k) {
-            MetaState *target {representative[block[arcs[i][k].second]]};
-            if (sync_arcs[k]->getDestination() != target) sync_arcs[k]->setDestination(target);
-        }
+        for (auto &arc: m_metastates[i]->getSyncSucc()) arc.setDestination(representative[block[destination(arc)]]);
     }
     // Merge the other metastates into their representative. They stay alive (their SCCs are still referenced
     // by product SCCs), but they lose their arcs and leave the module
@@ -250,10 +246,11 @@ void ModuleSS::computeSyncClosedSCC(MetaState *ms) {
         std::cout << "\n[sync-closed] ===== module " << m_id_module << ", metastate " << productName(*ms->getProductSCCName())
                   << " (id " << ms->getId() << "): " << ms->getListSCCs()->size() << " SCC(s), "
                   << ms->getTerminalSCCsCount() << " terminal, " << ms->getSyncSucc().size() << " sync arc(s)\n";
-        for (const auto &sync_arc: ms->getSyncSucc()) {
-            std::cout << "[sync-closed]   arc (" << productName(sync_arc->getSourceProduct()) << ", "
-                      << sync_arc->getFusion()->getName() << ") -> "
-                      << productName(*sync_arc->getDestination()->getProductSCCName()) << "\n";
+        for (size_t k {}; k < ms->getSourceProducts().size(); ++k) {
+            const ArcSync &sync_arc {ms->getSyncSucc()[k]};
+            std::cout << "[sync-closed]   arc (" << productName(ms->getSourceProducts()[k]) << ", "
+                      << sync_arc.getFusion()->getName() << ") -> "
+                      << productName(*sync_arc.getDestination()->getProductSCCName()) << "\n";
         }
     }
 
@@ -364,8 +361,8 @@ void ModuleSS::markOthersCanLoop(const MetaState *ms) {
 std::vector<const ProductSCC *> ModuleSS::getMaxProductOfTerminalSCCs(const MetaState *ms, const SCC *scc) const {
     std::vector<const ProductSCC *> maximal_products;
     const size_t module_count {ModularPetriNet::getModuleCount()};
-    for (const auto &sync_arc: ms->getSyncSucc()) {
-        const auto &product {sync_arc->getSourceProduct()};
+    // The full source products of the arcs: the arcs of ms are not compacted yet
+    for (const auto &product: ms->getSourceProducts()) {
         // The component of this module must be *scc itself
         if (!product.isAny(m_id_module) and product.getSCC(m_id_module) != scc) continue;
         // The other components must be terminal SCCs or "-"

@@ -13,6 +13,7 @@
 #include <unordered_map>
 #include <unordered_set>
 #include <vector>
+#include "DSS/ArcSync.h"
 #include "DSS/ChildOf.h"
 #include "DSS/LocalGraph.h"
 #include "DSS/SCC.h"
@@ -20,7 +21,6 @@
 
 using namespace std;
 
-class ArcSync;
 class ProductSCC;
 class ModuleSS;
 
@@ -36,9 +36,8 @@ class MetaState : public ChildOf<ModuleSS> {
 public:
     // graph: its markings and their SCCs (not owned)
     explicit MetaState(LocalGraph *graph = nullptr);
-    // Destroys its sync arcs (not its local graph, which may be shared, nor its names, shared with other metastates).
-    // Defined in the .cpp: destroying the sync arcs requires the definition of ArcSync
-    ~MetaState();
+    // Does not destroy its local graph, which may be shared, nor its names, shared with other metastates
+    ~MetaState() = default;
 
     // ---- Name
     ProductSCC *getProductSCCName() const;
@@ -78,14 +77,19 @@ public:
     void setOthersCanLoop(const SCC *scc) { m_scc_flags[scc] |= others_can_loop_flag; }
 
     // ---- Successors by sync arcs
-    // Sync arcs leaving this metastate; they are owned by the metastate
-    const vector<unique_ptr<ArcSync>> &getSyncSucc() const;
-    // Take ownership of sync_arc and become its parent
-    void addSyncArc(unique_ptr<ArcSync> sync_arc);
+    // Sync arcs leaving this metastate, stored by value (an arc only keeps the component of this module in its
+    // source product)
+    [[nodiscard]] const vector<ArcSync> &getSyncSucc() const { return m_sync_arcs; }
+    vector<ArcSync> &getSyncSucc() { return m_sync_arcs; }
+    // Full source products of the sync arcs, in the order of getSyncSucc(), until the arcs are compacted (empty
+    // afterwards): only the sync-closure needs them, during the construction
+    [[nodiscard]] const vector<ProductSCC> &getSourceProducts() const { return m_source_products; }
+    // Add a sync arc labelled by fusion, from the source product source to the metastate destination
+    void addSyncArc(const ProductSCC &source, TransitionFusionSet *fusion, MetaState *destination);
     // Destroy all the sync arcs
     void clearSyncArcs();
-    // Compact the sync arcs (see ArcSync::compact()), then remove the arcs that have become equal (same label,
-    // same destination, equal component of the module); returns the number of removed arcs
+    // Free the full source products, then remove the arcs that have become equal (same label, same destination,
+    // equal component of the module); returns the number of removed arcs
     size_t compactSyncArcs();
 
     // ---- Construction and reduction
@@ -111,7 +115,8 @@ private:
     vector<ProductSCC *> m_merged_names; // Names of the metastates merged into this one (reduction)
     LocalGraph *m_graph;                 // Markings and SCCs, shared (not owned)
     unordered_map<const SCC *, uint8_t> m_scc_flags; // Flags of the SCCs of m_graph in this metastate (absent: none)
-    vector<unique_ptr<ArcSync>> m_sync_arcs;
+    vector<ArcSync> m_sync_arcs;
+    vector<ProductSCC> m_source_products; // See getSourceProducts()
     MetaState *m_merged_into {nullptr};  // See setMergedInto()
     size_t m_id_module {};
     size_t m_rank {};

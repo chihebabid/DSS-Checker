@@ -26,7 +26,8 @@ SCC *ProductSCC::getSCC(const size_t pos) const {
 void ProductSCC::keepOnly(const size_t pos) {
     static_assert(alignof(SCC) > reduced_bit, "the two lowest bits of an SCC pointer are used as flags");
     const Component kept {component(pos)};
-    m_product = {}; // Frees the components
+    // Frees the components (m_product = {} would call operator=(initializer_list), which keeps the capacity)
+    std::vector<Component>().swap(m_product);
     m_hash = kept.bits() | reduced_bit;
 }
 
