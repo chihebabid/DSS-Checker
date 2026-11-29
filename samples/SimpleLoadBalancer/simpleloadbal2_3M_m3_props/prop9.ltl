@@ -1,1 +1,0 @@
-[]<>(action == "lb_balancing_receive_notification_2") -> []<>(action == "lb_receive_client_1")

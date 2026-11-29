@@ -1,1 +1,0 @@
-[]((client_waiting_1 >= 1) -> <>(client_idle_1 == 7))
