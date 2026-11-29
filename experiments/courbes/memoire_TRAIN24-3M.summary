@@ -1,0 +1,9 @@
+[TRAIN24-3M-m1] 20 formulas | DSS-Checker: 328.5-330.9 MB (mean 329.4) | LTSmin full: 111.6-770.4 MB (mean 340.1) | LTSmin onthefly: 81.7-741.4 MB (mean 310.6) | construction: DSS-Checker 321.6 MB, LTSmin full 477.2 MB
+   courbes/memoire_TRAIN24-3M/memory-plots/TRAIN24-3M-m1.pdf / .png
+[TRAIN24-3M-m2] 20 formulas | DSS-Checker: 328.3-331.2 MB (mean 329.5) | LTSmin full: 111.5-770.0 MB (mean 340.1) | LTSmin onthefly: 81.6-741.2 MB (mean 310.6) | construction: DSS-Checker 321.5 MB, LTSmin full 476.9 MB
+   courbes/memoire_TRAIN24-3M/memory-plots/TRAIN24-3M-m2.pdf / .png
+[TRAIN24-3M-m3] 20 formulas | DSS-Checker: 328.4-331.1 MB (mean 329.7) | LTSmin full: 110.5-718.5 MB (mean 339.6) | LTSmin onthefly: 81.8-690.2 MB (mean 311.1) | construction: DSS-Checker 321.7 MB, LTSmin full 477.0 MB
+   courbes/memoire_TRAIN24-3M/memory-plots/TRAIN24-3M-m3.pdf / .png
+[TRAIN24-3M-all] 60 formulas | DSS-Checker: 328.3-331.2 MB (mean 329.6) | LTSmin full: 110.5-770.4 MB (mean 339.9) | LTSmin onthefly: 81.6-741.4 MB (mean 310.7) | construction: DSS-Checker 321.7 MB, LTSmin full 477.2 MB
+   courbes/memoire_TRAIN24-3M/memory-plots/TRAIN24-3M-all.pdf / .png
+   courbes/memoire_TRAIN24-3M/memoire.csv

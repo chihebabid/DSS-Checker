@@ -16,10 +16,7 @@
 using namespace std;
 
 
-class MetaGraph {
-public:
-
-
+struct MetaGraph {
     MetaGraph()=default;
 
     void addMetaState(MetaState *ms);

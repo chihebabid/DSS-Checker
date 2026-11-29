@@ -20,23 +20,23 @@ struct transition_t {
 
 class Transition : public Node {
 public:
-    inline int getInputPlaceCount() const {
+    [[nodiscard]] int getInputPlaceCount() const {
         return m_input_places.size();
     }
 
     int getPetri();
 
-    void setPetri(const int petri);
+    void setPetri(int petri);
 
     int getCode();
 
-    void setCode(const int code);
+    void setCode(int code);
 
     bool isFirable();
 
-    void setSync(const bool enable);
+    void setSync(bool enable);
 
-    inline bool isSync() const {
+    bool isSync() const {
         return m_sync;
     }
 
@@ -44,7 +44,7 @@ public:
 
     void addInputPlace(Place *place, int weight);
 
-    inline void fire() {
+    void fire() {
         // Add tokens to output places
 
         for (auto & o_place : m_output_places) {
@@ -70,12 +70,11 @@ public:
     virtual ~Transition()=default;
 
 private:
+    vector<transition_t> m_input_places;
+    vector<transition_t> m_output_places;
     int m_petri_num;
     int m_code;
     bool m_sync {false};
-    vector<transition_t> m_input_places;
-    vector<transition_t> m_output_places;
-
 };
 
 #endif // !defined(AFX_TRANSITION_H__AD708264_D0C2_490C_967C_95F9B5F7195D__INCLUDED_)

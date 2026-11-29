@@ -1,0 +1,33 @@
+Model: train24.pnml | Properties: train24_3M_m2_props | Mode: complet | 2026-11-21 22:19:50
+
+Full construction: 86515 states, 411680 arcs, 1.231 s, 476.9 MB
+
+State-based formulas: 19 state label(s) added to resultats/train24_train24_3M_m2_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.535 |       86515 |      411680 |     471.7 | VERIFIED
+prop2        |     0.052 |          65 |         262 |     112.7 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop2.gcf)
+prop3        |     0.633 |       86515 |      411680 |     471.5 | VERIFIED
+prop4        |     0.044 |          65 |         257 |     111.5 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop4.gcf)
+prop5        |     0.573 |       86515 |      411680 |     471.6 | VERIFIED
+prop6        |     0.048 |          66 |         377 |     113.4 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop6.gcf)
+prop7        |     0.552 |       86515 |      411680 |     471.6 | VERIFIED
+prop8        |     0.051 |          93 |         555 |     114.7 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop8.gcf)
+prop9        |     0.614 |       86515 |      411680 |     471.6 | VERIFIED
+prop10       |     0.046 |          65 |         262 |     112.7 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop10.gcf)
+prop11       |     0.860 |      139013 |      734323 |     657.0 | VERIFIED
+prop12       |     0.054 |          65 |         262 |     112.5 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop12.gcf)
+prop13       |     0.848 |      135024 |      726345 |     643.7 | VERIFIED
+prop14       |     0.064 |          65 |         256 |     111.5 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop14.gcf)
+prop15       |     1.085 |      173029 |     1048989 |     770.0 | VERIFIED
+prop16       |     0.047 |          65 |         262 |     112.6 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop16.gcf)
+prop17       |     0.802 |      135024 |      726345 |     643.5 | VERIFIED
+prop18       |     0.044 |          65 |         257 |     111.5 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop18.gcf)
+prop19       |     0.774 |      123480 |      597728 |     603.6 | VERIFIED
+prop20       |     0.048 |          65 |         262 |     112.8 | NOT VERIFIED (counterexample: resultats/train24_train24_3M_m2_props_complet/contre_exemples/ce_prop20.gcf)
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 9.876 s

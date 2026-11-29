@@ -13,7 +13,7 @@
 class SCC : public ChildOf<LocalGraph> {
 public:
     SCC() = default;
-    virtual ~SCC()=default;
+    ~SCC()=default;
     size_t getCount() const;
     void addState(Marking *m);
     std::vector<Marking *> *getListStates();
@@ -33,8 +33,8 @@ public:
     }
 private:
     std::vector<Marking *> m_list;
+    mutable size_t m_hash {};
     bool m_terminal {};
-    mutable size_t m_hash {};          // Cache of contentHash()
     mutable bool m_hash_valid {false};
 };
 
