@@ -131,13 +131,50 @@ MetaState *ModuleSS::mergeIfEquivalent(MetaState *ms) {
 
 size_t ModuleSS::finishMerges() {
     m_complete_index = {};
+    return removeMerged(nullptr);
+}
+
+size_t ModuleSS::removeMerged(vector<MetaState *> *garbage) {
     if (m_merged_count == 0) return 0;
+    if (garbage) {
+        for (const auto ms: m_metastates) {
+            if (!contains(ms)) garbage->push_back(ms);
+        }
+    }
     std::erase_if(m_metastates, [this](const MetaState *ms) { return !contains(ms); });
     std::erase_if(m_name_index, [this](const auto &entry) { return !contains(entry.second); });
+    std::erase_if(m_complete_index, [this](const auto &entry) { return !contains(entry.second); });
     for (const auto ms: m_metastates) {
         for (auto &arc: ms->getSyncSucc()) arc.setDestination(arc.getDestination()->getRepresentative());
     }
     return std::exchange(m_merged_count, 0);
+}
+
+bool ModuleSS::reduceDuringConstruction() {
+    if (++m_closed_since_reduction < min_closed_before_reduction) return false;
+    m_closed_since_reduction = 0;
+    // The bisimulation is linear in the metastates of the module: only once they have doubled since the last one
+    const bool bisimulation {m_metastates.size() >= 2 * m_kept_by_reduction};
+    if (m_merged_count == 0 && !bisimulation) return false;
+    // 1. The metastates merged on the fly leave the module: the arcs leading to them are redirected to their
+    //    representatives, and their entries in the name index and in the index of the complete metastates are removed
+    vector<MetaState *> garbage;
+    removeMerged(&garbage);
+    // 2. Bisimulation on the closed metastates; the merged ones leave the module (and the name index)
+    if (bisimulation) {
+        const vector<MetaState *> before {m_metastates};
+        if (reduceByBisimulation() > 0) {
+            for (const auto ms: before) {
+                if (!contains(ms)) garbage.push_back(ms);
+            }
+            std::erase_if(m_complete_index, [this](const auto &entry) { return !contains(entry.second); });
+        }
+        m_kept_by_reduction = m_metastates.size();
+    }
+    // No reference is left to them. Their markings and SCCs, to which names and source products refer, belong to the
+    // local graphs of the Petri net
+    for (const auto merged: garbage) delete merged;
+    return true;
 }
 
 size_t ModuleSS::reduceByBisimulation() {
@@ -154,13 +191,18 @@ size_t ModuleSS::reduceByBisimulation() {
         return position_of_rank[arc.getDestination()->getRank()];
     }};
 
-    // Initial partition: same markings
+    // Initial partition: same markings, an open metastate alone in its block
     std::vector<uint32_t> block(n);
     size_t block_count {};
     {
         std::unordered_map<size_t, std::vector<uint32_t>> blocks_of_hash; // content hash -> blocks
         std::vector<uint32_t> first_of_block;                           // a metastate of each block
         for (uint32_t i {}; i < n; ++i) {
+            if (!m_metastates[i]->isClosed()) {
+                block[i] = static_cast<uint32_t>(block_count++);
+                first_of_block.push_back(i);
+                continue;
+            }
             auto &candidates {blocks_of_hash[m_metastates[i]->contentHash()]};
             const auto it {std::find_if(candidates.begin(), candidates.end(), [&](const uint32_t b) {
                 return *m_metastates[first_of_block[b]] == *m_metastates[i];
@@ -219,14 +261,15 @@ size_t ModuleSS::reduceByBisimulation() {
     for (uint32_t i {}; i < n; ++i) {
         for (auto &arc: m_metastates[i]->getSyncSucc()) arc.setDestination(representative[block[destination(arc)]]);
     }
-    // Merge the other metastates into their representative. They stay alive (their SCCs are still referenced
-    // by product SCCs), but they lose their arcs and leave the module
+    // Merge the other metastates into their representative. They stay alive (destroyed by the caller), but they lose
+    // their arcs and leave the module
     size_t removed {};
     for (uint32_t i {}; i < n; ++i) {
         MetaState *ms {m_metastates[i]};
         MetaState *target {representative[block[i]]};
         if (target == ms) continue;
         target->absorbNames(*ms); // also indexes the names in this module
+        ms->setMergedInto(target);
         ms->clearSyncArcs();
         ms->setParent(nullptr);
         ++removed;

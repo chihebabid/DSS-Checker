@@ -42,6 +42,10 @@ public:
     /*
      * Reduce the metastates by bisimulation: two metastates are equivalent if they have the same markings and,
      * for each sync arc of one, the other has a sync arc with the same fusion to an equivalent metastate.
+     * Only the closed metastates are merged: an open one (its arcs are not all built yet) is only equivalent to
+     * itself. Merging two closed metastates equivalent in the partial state space is sound: their arcs are final,
+     * and the open metastates are kept apart, so that they remain equivalent in the final state space. Once the
+     * construction is done, all the metastates are closed.
      * The coarsest such equivalence is computed by partition refinement; each class is merged into its first
      * inserted metastate (it takes over the names of the others, the arcs leading to them are redirected).
      * @return the number of metastates removed
@@ -62,6 +66,21 @@ public:
     // End of the on the fly reduction: redirect the arcs to the representatives and remove the merged metastates
     // from the module. @return the number of metastates removed
     size_t finishMerges();
+
+    /*
+     * Called once a metastate of this module is closed, after the on the fly reduction. Every
+     * min_closed_before_reduction closed metastates, the metastates merged on the fly are destroyed (until the end of
+     * the construction otherwise): the construction explores much more metastates than it keeps, so that the memory
+     * peak is lowered. Each time the metastates of the module have doubled since the last time, the closed metastates
+     * are also reduced by bisimulation (see reduceByBisimulation()) and the merged ones destroyed: each reduction is
+     * linear in the metastates of the module, so that the total cost stays linear in their final number.
+     * The merged metastates must no longer be referenced: they may be the ones of the frame being closed (the other
+     * frames only hold open metastates, which are never merged). @return true if a reduction has been done
+     */
+    bool reduceDuringConstruction();
+
+    // Metastates inserted in this module since its creation (including the ones merged and destroyed since)
+    [[nodiscard]] size_t getInsertedCount() const { return m_next_rank; }
 
     // Record the initial state of the module: the name of the initial metastates and the initial marking
     void setInitialState(const ProductSCC *name, const Marking &marking);
@@ -95,6 +114,12 @@ private:
     std::vector<const ProductSCC *> getMaxProductOfTerminalSCCs(const MetaState *ms, const SCC *scc) const;
     // Arcs of ms as a sorted set of (fusion, representative of the destination); 0 for ms itself
     std::vector<std::pair<std::uintptr_t, std::uintptr_t>> syncSignature(MetaState *ms) const;
+    // Remove the metastates merged on the fly from the module (see finishMerges()), without emptying the index of the
+    // complete metastates (only their entries are removed); they are added to *garbage if given
+    size_t removeMerged(vector<MetaState *> *garbage);
+    static constexpr size_t min_closed_before_reduction {1024};
+    size_t m_closed_since_reduction {}; // Metastates closed since the last reduction during the construction
+    size_t m_kept_by_reduction {};      // Metastates of the module kept by the last reduction during the construction
     vector<MetaState *> m_metastates;
     size_t m_id_module;
     // Metastates whose arcs are complete, indexed by the hash of their markings and of their signature

@@ -104,6 +104,10 @@ public:
     [[nodiscard]] uint32_t getId() const;
     void setIdModule(const size_t id) { m_id_module = id;}
     [[nodiscard]] size_t getIdModule() const { return m_id_module;}
+    // Closed: all its sync arcs have been built (its frame is done, see DSSBuilder::buildInitialMS()). Only the
+    // closed metastates are merged by a reduction during the construction (see ModuleSS::reduceDuringConstruction())
+    [[nodiscard]] bool isClosed() const { return m_closed; }
+    void setClosed() { m_closed = true; }
 private:
     static constexpr uint8_t sync_closed_flag {1}, others_can_loop_flag {2};
     [[nodiscard]] bool hasFlag(const SCC *scc, const uint8_t flag) const {
@@ -120,6 +124,7 @@ private:
     MetaState *m_merged_into {nullptr};  // See setMergedInto()
     size_t m_id_module {};
     size_t m_rank {};
+    bool m_closed {false};
     uint32_t m_id;
     static uint32_t m_counter;
 };

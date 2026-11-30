@@ -106,10 +106,17 @@ void DSSBuilder::buildInitialMS() {
             for (size_t module {}; module < metastates.size(); ++module) {
                 m_dss[module]->computeSyncClosedSCC(metastates[module]);
             }
-            for (const auto ms: metastates) ms->compactSyncArcs();
+            for (const auto ms: metastates) {
+                ms->compactSyncArcs();
+                ms->setClosed();
+            }
             if (m_reduction) {
                 for (size_t module {}; module < metastates.size(); ++module) {
                     m_dss[module]->mergeIfEquivalent(metastates[module]);
+                }
+                // The metastates of the frame may be destroyed: the frame is popped right after
+                for (size_t module {}; module < metastates.size(); ++module) {
+                    m_dss[module]->reduceDuringConstruction();
                 }
             }
             stack_frames.pop_back();
@@ -222,11 +229,12 @@ void DSSBuilder::buildInitialMS() {
         }
         for (const auto &elt: list_fusions) ModularPetriNet::freeGlobalStates(elt.m_gs);
     }
-    // Metastates built, before the reduction merges some of them
+    // Metastates built (including the ones merged and destroyed during the construction), and the ones still alive,
+    // before the final reduction merges some of them
     vector<vector<MetaState *>> built(ModularPetriNet::getModuleCount());
     for (size_t module {}; module < ModularPetriNet::getModuleCount(); ++module) {
         built[module] = m_dss[module]->getListMetaStates();
-        m_built_metastates += built[module].size();
+        m_built_metastates += m_dss[module]->getInsertedCount();
     }
     // End of the on the fly reduction, then reduction of the metastates by bisimulation (coarsest equivalence)
     for (size_t module {}; module < ModularPetriNet::getModuleCount(); ++module) m_dss[module]->finishMerges();

@@ -71,9 +71,11 @@ bdd DSSKripke::stateLabel(const Marking *marking) const {
  *     a sync-closed SCC or in an SCC where another module can loop, or the closure contains a cycle
  *     (the other modules can synchronise forever without the module).
  *     Under fairness: only a marking of the closure in a sync-closed SCC.
- *     With state-based propositions, a sync-closed SCC only lets the module stop in a marking without local
- *     successor: from another marking of the SCC, the module keeps firing its local transitions (the edges of
- *     the SCC), and stopping there would make its marking seen forever, which no execution does.
+ *     A sync-closed SCC only lets the module stop in a marking without local successor (with transition and
+ *     state-based propositions alike): from another marking of the SCC, the system is trapped in local moves
+ *     and the module is still enabled, so it keeps firing its local transitions (the edges of the SCC, already
+ *     explored as infinite runs). Stopping there would add a run that no execution of the net has (e.g. []<>a
+ *     reported violated when a and b form the only cycle of the trapped net).
  */
 const DSSKripke::Successors &DSSKripke::getSuccessors(const DSSStateKey &state) const {
     if (const auto it {m_successors.find(state)}; it != m_successors.end()) return it->second;
@@ -132,7 +134,7 @@ const DSSKripke::Successors &DSSKripke::getSuccessors(const DSSStateKey &state) 
     bool diverge {!m_fairness && closure_cycle};
     for (const auto &[ms, m]: closure) {
         SCC *scc {m->getSCCContainer()};
-        const bool may_stop_here {!state_based || m->getListSucc().empty()};
+        const bool may_stop_here {m->getListSucc().empty()};
         diverge = diverge || (ms->isSyncClosed(scc) && may_stop_here) || (!m_fairness && ms->othersCanLoop(scc));
         // Local transitions (in the same metastate)
         for (const auto &[t, dest]: m->getListSucc()) {

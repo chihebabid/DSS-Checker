@@ -89,3 +89,13 @@ target_link_libraries(distributedstatespace
         ${OPENSSL_LIBRARIES}
         cli11
 )
+
+# jemalloc replaces the malloc of glibc: the construction frees many small allocations (metastates merged on the fly,
+# source products), which fragments the heap of glibc and makes it slow (malloc_consolidate)
+find_library(JEMALLOC_LIBRARY jemalloc)
+if (JEMALLOC_LIBRARY)
+    message(STATUS "Found jemalloc: ${JEMALLOC_LIBRARY}")
+    target_link_libraries(distributedstatespace ${JEMALLOC_LIBRARY})
+else ()
+    message(WARNING "jemalloc not found: the malloc of glibc is used (slower construction)")
+endif ()
