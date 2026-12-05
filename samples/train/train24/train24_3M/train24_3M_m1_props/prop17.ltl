@@ -1,1 +1,1 @@
-[]((Section_2 == 1) -> <>(Section_2 == 0))
+[]!((Section_5 == 1) && (Section_6 == 1))
