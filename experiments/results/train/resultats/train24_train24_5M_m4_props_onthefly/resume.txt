@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/cfg1/train24.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/train24_5M_m4_props | Mode: onthefly | 2026-12-05 21:45:50
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.365 |       86515 |      411680 |     442.5 | VERIFIED
+prop2        |     0.374 |       86515 |      411680 |     442.5 | VERIFIED
+prop3        |     0.388 |       86515 |      411680 |     442.5 | VERIFIED
+prop4        |     0.380 |       86515 |      411680 |     442.1 | VERIFIED
+prop5        |     0.373 |       86515 |      411680 |     442.2 | VERIFIED
+prop6        |     0.486 |      122749 |      619486 |     571.8 | VERIFIED
+prop7        |     0.515 |      128508 |      704586 |     592.2 | VERIFIED
+prop8        |     0.598 |      157496 |      920373 |     690.1 | VERIFIED
+prop9        |     0.521 |      135024 |      726345 |     614.4 | VERIFIED
+prop10       |     0.488 |      122749 |      619486 |     572.0 | VERIFIED
+prop11       |     0.034 |          65 |         262 |      82.4 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop11.gcf)
+prop12       |     0.087 |        5933 |       25611 |     164.0 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop12.gcf)
+prop13       |     0.031 |          71 |         267 |      81.7 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop13.gcf)
+prop14       |     0.033 |          65 |         262 |      82.4 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop14.gcf)
+prop15       |     0.034 |          71 |         267 |      81.6 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop15.gcf)
+prop16       |     0.037 |         188 |         748 |      85.4 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop16.gcf)
+prop17       |     0.038 |          66 |         508 |      84.3 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop17.gcf)
+prop18       |     0.033 |          65 |         262 |      82.5 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop18.gcf)
+prop19       |     0.035 |          65 |         262 |      82.3 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop19.gcf)
+prop20       |     0.032 |          65 |         262 |      82.6 | NOT VERIFIED (counterexample: resultats/train24_train24_5M_m4_props_onthefly/contre_exemples/ce_prop20.gcf)
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 5.334 s
