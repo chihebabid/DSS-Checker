@@ -4,7 +4,11 @@
 The ring is cut into k contiguous blocks of sections: module m owns Section_i and Fi for the i of its block. A
 transition belongs to every module owning one of its places; those in several modules are synchronised.
 
-Usage: train_to_pn.py <trainN.pnml> <k> [-o out.pn]
+With --offset o the cut is rotated: block m holds sections o+1+m*B .. o+(m+1)*B (mod N).
+
+With --sizes s1,...,sk the blocks have those numbers of sections (sum = N) instead of ceil(N/k) each.
+
+Usage: train_to_pn.py <trainN.pnml> <k> [--offset o] [--sizes s1,...,sk] [-o out.pn]
 """
 import argparse
 import re
@@ -45,12 +49,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('pnml')
     ap.add_argument('k', type=int)
+    ap.add_argument('--offset', type=int, default=0)
+    ap.add_argument('--sizes')
     ap.add_argument('-o', '--output')
     args = ap.parse_args()
     marking, transitions, pre, post = read_pnml(args.pnml)
     n = max(index(p) for p in marking)
     block = -(-n // args.k)  # ceil
-    module_of = {p: (index(p) - 1) // block for p in marking}
+    if args.sizes:
+        sizes = [int(x) for x in args.sizes.split(',')]
+        assert len(sizes) == args.k and sum(sizes) == n, 'sizes must be k numbers summing to N'
+        bounds = [sum(sizes[:m + 1]) for m in range(args.k)]
+        block_of = lambda r: next(m for m, b in enumerate(bounds) if r < b)
+    else:
+        block_of = lambda r: r // block
+    module_of = {p: block_of((index(p) - 1 - args.offset) % n) for p in marking}
     lines = [f'Module : {args.k}']
     owners = defaultdict(set)
     for t in transitions:
