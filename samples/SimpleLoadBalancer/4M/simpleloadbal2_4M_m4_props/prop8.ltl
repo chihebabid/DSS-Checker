@@ -1,0 +1,1 @@
+(lb_balancing_1 == 0) W ((server_notification_1 >= 1) || (server_notification_2 >= 1))

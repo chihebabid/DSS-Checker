@@ -65,7 +65,6 @@ public:
 
 private:
     ModularPetriNet();
-
     ~ModularPetriNet();
 
     vector<PetriNet *> m_modules;

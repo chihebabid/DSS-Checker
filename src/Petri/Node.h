@@ -15,13 +15,10 @@ using std::string;
 class Node  {
 public:
     void setName(const string& name);
-
     string getName() const;
-
     Node()=default;
 
     virtual ~Node()=default;
-
 protected:
     string m_name;
 };

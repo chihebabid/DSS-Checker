@@ -12,7 +12,7 @@
 //////////////////////////////////////////////////////////////////////
 
 ConstructPetriFromFile::ConstructPetriFromFile() {
-    m_file = NULL;
+    m_file = nullptr;
 }
 
 ConstructPetriFromFile::~ConstructPetriFromFile() {
@@ -34,7 +34,7 @@ ModularPetriNet *ConstructPetriFromFile::getModularPetrinet() {
 
     m_file = fopen(m_file_name.c_str(), "r");
     if (m_file) {
-        //Cr�er le r�seau de Petri
+        // Create a modular Petri net
         MPetri = &ModularPetriNet::getInstance();
         //Lecture de nombre de modules
         unsigned int nb_modules = 0;

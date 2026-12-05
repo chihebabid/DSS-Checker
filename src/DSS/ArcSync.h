@@ -15,8 +15,8 @@ class SCC;
 class TransitionFusionSet;
 
 /*
- * A synchronisation arc leaving a metastate, stored by value in the arcs of that metastate (24 bytes, see
- * MetaState::getSyncSucc()). It only keeps the component of the module of its metastate in its source product:
+ * A synchronisation arc leaving a metastate, stored by value in the arcs of that metastate
+ * It only keeps the component of the module of its metastate in its source product:
  * the full source product is kept by the metastate until its arcs are compacted (see MetaState::getSourceProducts()).
  */
 class ArcSync {

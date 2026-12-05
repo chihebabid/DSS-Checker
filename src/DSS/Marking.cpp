@@ -5,7 +5,7 @@
 #include <string_view>
 #include "DSS/Marking.h"
 
-Marking::Marking(const size_t place_count) : m_data(place_count) {
+        Marking::Marking(const size_t place_count) : m_data(place_count) {
 }
 
 Marking::Marking(const Marking &other) : m_data(other.m_data) {
