@@ -1,1 +1,1 @@
-<>(client_ack_1 >= 2)
+(client_idle_1 >= 1) U (client_waiting_1 >= 1)

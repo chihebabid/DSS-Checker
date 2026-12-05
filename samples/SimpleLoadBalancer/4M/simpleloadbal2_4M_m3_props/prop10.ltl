@@ -1,1 +1,1 @@
-[]((client_request_1 >= 1) -> ((client_request_1 >= 1) W (client_waiting_1 >= 1)))
+(server_waiting_2 == 0) W (server_processed_2 >= 1)

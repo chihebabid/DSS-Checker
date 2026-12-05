@@ -1,1 +1,1 @@
-[]((lb_routing_1_2 >= 1) -> (client_waiting_2 >= 1))
+[]!((lb_idle_1 >= 1) && (lb_balancing_1 >= 1))
