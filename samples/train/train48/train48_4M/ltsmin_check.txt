@@ -1,0 +1,178 @@
+train48_4M (cfg1, train48.pnml) - LTSmin verdicts, 2026-12-05
+Split: train_to_pn.py --offset 1 -> sections {2-13}, {14-25}, {26-37}, {38-48,1}; 8 sync transitions (minimum for 4 modules).
+DSS-Checker cannot build this net: it runs out of memory (bad_alloc at ~8.8 GB, 118-131 s) for all 3 cut offsets.
+State space: 23,973,456,915 states, no deadlocks (pnml2lts-sym -d).
+
+VERIFIED (lines 1-10): checked as the equivalent universal CTL formula (valid because the net is deadlock-free):
+  pnml2lts-sym -rgs --saturation=sat-like --order=chain-prev train48.pnml --ctl=<f>   (< 1 s per module)
+VIOLATED (lines 11-20): LTL counterexample with pnml2lts-seq --ltl=<f> --strategy=scc --state=table
+  ("Accepting cycle FOUND", 40/40); also refuted by CTL (<>[]p via A[] A<> !p holding).
+The LTL->CTL translation was checked against the 304 DSS verdicts of the train24_4M pool: 0 mismatches.
+
+== module 1 (train48_4M_m1.ltl)
+prop1   VERIFIED  [](Section_2 <= 1)
+          [CTL A[] (Section_2 <= 1)]
+prop2   VERIFIED  [](F2 <= 2)
+          [CTL A[] (F2 <= 2)]
+prop3   VERIFIED  [](F3 <= 1)
+          [CTL A[] (F3 <= 1)]
+prop4   VERIFIED  []((Section_2 == 1) -> ((Section_2 == 1) W (Section_3 == 1)))
+          [CTL A[] (!(Section_2 == 1) || !(E ((!(Section_3 == 1)) U (!(Section_2 == 1) && !(Section_3 == 1)))))]
+prop5   VERIFIED  []((Section_3 == 0) -> ((Section_3 == 0) W (Section_2 == 1)))
+          [CTL A[] (!(Section_3 == 0) || !(E ((!(Section_2 == 1)) U (!(Section_3 == 0) && !(Section_2 == 1)))))]
+prop6   VERIFIED  []<>(Section_2 == 1)
+          [CTL A[] (A<> (Section_2 == 1))]
+prop7   VERIFIED  []((Section_2 == 1) -> <>(Section_2 == 0))
+          [CTL A[] (!(Section_2 == 1) || A<> (Section_2 == 0))]
+prop8   VERIFIED  []((Section_2 == 1) -> <>(Section_3 == 1))
+          [CTL A[] (!(Section_2 == 1) || A<> (Section_3 == 1))]
+prop9   VERIFIED  []((Section_2 == 1) -> <>(Section_4 == 1))
+          [CTL A[] (!(Section_2 == 1) || A<> (Section_4 == 1))]
+prop10  VERIFIED  []<>(F2 == 1)
+          [CTL A[] (A<> (F2 == 1))]
+prop11  VIOLATED  []!((Section_2 == 1) && (Section_3 == 1))
+          [LTL seq counterexample]
+prop12  VIOLATED  []((Section_2 == 1) -> (F2 == 0))
+          [LTL seq counterexample]
+prop13  VIOLATED  [](Section_2 == 1)
+          [LTL seq counterexample]
+prop14  VIOLATED  [](Section_2 == 0)
+          [LTL seq counterexample]
+prop15  VIOLATED  <>[](Section_2 == 0)
+          [LTL seq counterexample]
+prop16  VIOLATED  <>[](Section_2 == 1)
+          [LTL seq counterexample]
+prop17  VIOLATED  []<>(F2 == 0)
+          [LTL seq counterexample]
+prop18  VIOLATED  []((Section_3 == 1) -> (F2 == 0))
+          [LTL seq counterexample]
+prop19  VIOLATED  []((Section_2 == 1) -> (F4 == 0))
+          [LTL seq counterexample]
+prop20  VIOLATED  [](F2 == 1)
+          [LTL seq counterexample]
+
+== module 2 (train48_4M_m2.ltl)
+prop1   VERIFIED  [](Section_14 <= 1)
+          [CTL A[] (Section_14 <= 1)]
+prop2   VERIFIED  [](F14 <= 2)
+          [CTL A[] (F14 <= 2)]
+prop3   VERIFIED  [](F15 <= 1)
+          [CTL A[] (F15 <= 1)]
+prop4   VERIFIED  []((Section_14 == 1) -> ((Section_14 == 1) W (Section_15 == 1)))
+          [CTL A[] (!(Section_14 == 1) || !(E ((!(Section_15 == 1)) U (!(Section_14 == 1) && !(Section_15 == 1)))))]
+prop5   VERIFIED  []((Section_15 == 0) -> ((Section_15 == 0) W (Section_14 == 1)))
+          [CTL A[] (!(Section_15 == 0) || !(E ((!(Section_14 == 1)) U (!(Section_15 == 0) && !(Section_14 == 1)))))]
+prop6   VERIFIED  []<>(Section_14 == 1)
+          [CTL A[] (A<> (Section_14 == 1))]
+prop7   VERIFIED  []((Section_14 == 1) -> <>(Section_14 == 0))
+          [CTL A[] (!(Section_14 == 1) || A<> (Section_14 == 0))]
+prop8   VERIFIED  []((Section_14 == 1) -> <>(Section_15 == 1))
+          [CTL A[] (!(Section_14 == 1) || A<> (Section_15 == 1))]
+prop9   VERIFIED  []((Section_14 == 1) -> <>(Section_16 == 1))
+          [CTL A[] (!(Section_14 == 1) || A<> (Section_16 == 1))]
+prop10  VERIFIED  []<>(F14 == 1)
+          [CTL A[] (A<> (F14 == 1))]
+prop11  VIOLATED  []!((Section_14 == 1) && (Section_15 == 1))
+          [LTL seq counterexample]
+prop12  VIOLATED  []((Section_14 == 1) -> (F14 == 0))
+          [LTL seq counterexample]
+prop13  VIOLATED  [](Section_14 == 1)
+          [LTL seq counterexample]
+prop14  VIOLATED  [](Section_14 == 0)
+          [LTL seq counterexample]
+prop15  VIOLATED  <>[](Section_14 == 0)
+          [LTL seq counterexample]
+prop16  VIOLATED  <>[](Section_14 == 1)
+          [LTL seq counterexample]
+prop17  VIOLATED  []<>(F14 == 0)
+          [LTL seq counterexample]
+prop18  VIOLATED  []((Section_15 == 1) -> (F14 == 0))
+          [LTL seq counterexample]
+prop19  VIOLATED  []((Section_14 == 1) -> (F16 == 0))
+          [LTL seq counterexample]
+prop20  VIOLATED  [](F14 == 1)
+          [LTL seq counterexample]
+
+== module 3 (train48_4M_m3.ltl)
+prop1   VERIFIED  [](Section_26 <= 1)
+          [CTL A[] (Section_26 <= 1)]
+prop2   VERIFIED  [](F26 <= 2)
+          [CTL A[] (F26 <= 2)]
+prop3   VERIFIED  [](F27 <= 1)
+          [CTL A[] (F27 <= 1)]
+prop4   VERIFIED  []((Section_26 == 1) -> ((Section_26 == 1) W (Section_27 == 1)))
+          [CTL A[] (!(Section_26 == 1) || !(E ((!(Section_27 == 1)) U (!(Section_26 == 1) && !(Section_27 == 1)))))]
+prop5   VERIFIED  []((Section_27 == 0) -> ((Section_27 == 0) W (Section_26 == 1)))
+          [CTL A[] (!(Section_27 == 0) || !(E ((!(Section_26 == 1)) U (!(Section_27 == 0) && !(Section_26 == 1)))))]
+prop6   VERIFIED  []<>(Section_26 == 1)
+          [CTL A[] (A<> (Section_26 == 1))]
+prop7   VERIFIED  []((Section_26 == 1) -> <>(Section_26 == 0))
+          [CTL A[] (!(Section_26 == 1) || A<> (Section_26 == 0))]
+prop8   VERIFIED  []((Section_26 == 1) -> <>(Section_27 == 1))
+          [CTL A[] (!(Section_26 == 1) || A<> (Section_27 == 1))]
+prop9   VERIFIED  []((Section_26 == 1) -> <>(Section_28 == 1))
+          [CTL A[] (!(Section_26 == 1) || A<> (Section_28 == 1))]
+prop10  VERIFIED  []<>(F26 == 1)
+          [CTL A[] (A<> (F26 == 1))]
+prop11  VIOLATED  []!((Section_26 == 1) && (Section_27 == 1))
+          [LTL seq counterexample]
+prop12  VIOLATED  []((Section_26 == 1) -> (F26 == 0))
+          [LTL seq counterexample]
+prop13  VIOLATED  [](Section_26 == 1)
+          [LTL seq counterexample]
+prop14  VIOLATED  [](Section_26 == 0)
+          [LTL seq counterexample]
+prop15  VIOLATED  <>[](Section_26 == 0)
+          [LTL seq counterexample]
+prop16  VIOLATED  <>[](Section_26 == 1)
+          [LTL seq counterexample]
+prop17  VIOLATED  []<>(F26 == 0)
+          [LTL seq counterexample]
+prop18  VIOLATED  []((Section_27 == 1) -> (F26 == 0))
+          [LTL seq counterexample]
+prop19  VIOLATED  []((Section_26 == 1) -> (F28 == 0))
+          [LTL seq counterexample]
+prop20  VIOLATED  [](F26 == 1)
+          [LTL seq counterexample]
+
+== module 4 (train48_4M_m4.ltl)
+prop1   VERIFIED  [](Section_38 <= 1)
+          [CTL A[] (Section_38 <= 1)]
+prop2   VERIFIED  [](F38 <= 2)
+          [CTL A[] (F38 <= 2)]
+prop3   VERIFIED  [](F39 <= 1)
+          [CTL A[] (F39 <= 1)]
+prop4   VERIFIED  []((Section_38 == 1) -> ((Section_38 == 1) W (Section_39 == 1)))
+          [CTL A[] (!(Section_38 == 1) || !(E ((!(Section_39 == 1)) U (!(Section_38 == 1) && !(Section_39 == 1)))))]
+prop5   VERIFIED  []((Section_39 == 0) -> ((Section_39 == 0) W (Section_38 == 1)))
+          [CTL A[] (!(Section_39 == 0) || !(E ((!(Section_38 == 1)) U (!(Section_39 == 0) && !(Section_38 == 1)))))]
+prop6   VERIFIED  []<>(Section_38 == 1)
+          [CTL A[] (A<> (Section_38 == 1))]
+prop7   VERIFIED  []((Section_38 == 1) -> <>(Section_38 == 0))
+          [CTL A[] (!(Section_38 == 1) || A<> (Section_38 == 0))]
+prop8   VERIFIED  []((Section_38 == 1) -> <>(Section_39 == 1))
+          [CTL A[] (!(Section_38 == 1) || A<> (Section_39 == 1))]
+prop9   VERIFIED  []((Section_38 == 1) -> <>(Section_40 == 1))
+          [CTL A[] (!(Section_38 == 1) || A<> (Section_40 == 1))]
+prop10  VERIFIED  []<>(F38 == 1)
+          [CTL A[] (A<> (F38 == 1))]
+prop11  VIOLATED  []!((Section_38 == 1) && (Section_39 == 1))
+          [LTL seq counterexample]
+prop12  VIOLATED  []((Section_38 == 1) -> (F38 == 0))
+          [LTL seq counterexample]
+prop13  VIOLATED  [](Section_38 == 1)
+          [LTL seq counterexample]
+prop14  VIOLATED  [](Section_38 == 0)
+          [LTL seq counterexample]
+prop15  VIOLATED  <>[](Section_38 == 0)
+          [LTL seq counterexample]
+prop16  VIOLATED  <>[](Section_38 == 1)
+          [LTL seq counterexample]
+prop17  VIOLATED  []<>(F38 == 0)
+          [LTL seq counterexample]
+prop18  VIOLATED  []((Section_39 == 1) -> (F38 == 0))
+          [LTL seq counterexample]
+prop19  VIOLATED  []((Section_38 == 1) -> (F40 == 0))
+          [LTL seq counterexample]
+prop20  VIOLATED  [](F38 == 1)
+          [LTL seq counterexample]
