@@ -1,0 +1,286 @@
+Module : 6
+Places
+  Marquage : 6;
+   Section_3,Section_6,Section_9
+  Marquage : 1;
+   F2,F4,F5,F7,F8
+  Marquage : 0;
+   F3,F6,F9,Section_2,Section_4,Section_5,Section_7,Section_8
+End
+Transitions
+   t1_to_2,t2_to_3,t3_to_4,t4_to_5,t5_to_6,t6_to_7,t7_to_8,t8_to_9,t9_to_10,t10_to_11;
+End
+Input
+   t1_to_2 [ F2 ]
+   t2_to_3 [ Section_2 ]
+   t2_to_3 [ F3 ]
+   t3_to_4 [ Section_3 ]
+   t3_to_4 [ F4 ]
+   t4_to_5 [ F5 ]
+   t4_to_5 [ Section_4 ]
+   t5_to_6 [ F6 ]
+   t5_to_6 [ Section_5 ]
+   t6_to_7 [ Section_6 ]
+   t6_to_7 [ F7 ]
+   t7_to_8 [ F8 ]
+   t7_to_8 [ Section_7 ]
+   t8_to_9 [ Section_8 ]
+   t8_to_9 [ F9 ]
+   t9_to_10 [ Section_9 ]
+End
+Output
+   t1_to_2 [ Section_2 ]
+   t2_to_3 [ Section_3 ]
+   t3_to_4 [ F2 ]
+   t3_to_4 [ Section_4 ]
+   t4_to_5 [ F3 ]
+   t4_to_5 [ Section_5 ]
+   t5_to_6 [ F4 ]
+   t5_to_6 [ Section_6 ]
+   t6_to_7 [ F5 ]
+   t6_to_7 [ Section_7 ]
+   t7_to_8 [ Section_8 ]
+   t7_to_8 [ F6 ]
+   t8_to_9 [ Section_9 ]
+   t8_to_9 [ F7 ]
+   t9_to_10 [ F8 ]
+   t10_to_11 [ F9 ]
+End
+Places
+  Marquage : 6;
+   Section_12,Section_15
+  Marquage : 1;
+   F10,F11,F13,F14,F16,F17
+  Marquage : 0;
+   F12,F15,Section_10,Section_11,Section_13,Section_14,Section_16,Section_17
+End
+Transitions
+   t9_to_10,t10_to_11,t11_to_12,t12_to_13,t13_to_14,t14_to_15,t15_to_16,t16_to_17,t17_to_18,t18_to_19;
+End
+Input
+   t9_to_10 [ F10 ]
+   t10_to_11 [ Section_10 ]
+   t10_to_11 [ F11 ]
+   t11_to_12 [ F12 ]
+   t11_to_12 [ Section_11 ]
+   t12_to_13 [ F13 ]
+   t12_to_13 [ Section_12 ]
+   t13_to_14 [ Section_13 ]
+   t13_to_14 [ F14 ]
+   t14_to_15 [ Section_14 ]
+   t14_to_15 [ F15 ]
+   t15_to_16 [ Section_15 ]
+   t15_to_16 [ F16 ]
+   t16_to_17 [ Section_16 ]
+   t16_to_17 [ F17 ]
+   t17_to_18 [ Section_17 ]
+End
+Output
+   t9_to_10 [ Section_10 ]
+   t10_to_11 [ Section_11 ]
+   t11_to_12 [ F10 ]
+   t11_to_12 [ Section_12 ]
+   t12_to_13 [ F11 ]
+   t12_to_13 [ Section_13 ]
+   t13_to_14 [ F12 ]
+   t13_to_14 [ Section_14 ]
+   t14_to_15 [ Section_15 ]
+   t14_to_15 [ F13 ]
+   t15_to_16 [ Section_16 ]
+   t15_to_16 [ F14 ]
+   t16_to_17 [ Section_17 ]
+   t16_to_17 [ F15 ]
+   t17_to_18 [ F16 ]
+   t18_to_19 [ F17 ]
+End
+Places
+  Marquage : 6;
+   Section_18,Section_21,Section_24
+  Marquage : 1;
+   F19,F20,F22,F23,F25
+  Marquage : 0;
+   F18,F21,F24,Section_19,Section_20,Section_22,Section_23,Section_25
+End
+Transitions
+   t17_to_18,t18_to_19,t19_to_20,t20_to_21,t21_to_22,t22_to_23,t23_to_24,t24_to_25,t25_to_26,t26_to_27;
+End
+Input
+   t17_to_18 [ F18 ]
+   t18_to_19 [ F19 ]
+   t18_to_19 [ Section_18 ]
+   t19_to_20 [ F20 ]
+   t19_to_20 [ Section_19 ]
+   t20_to_21 [ Section_20 ]
+   t20_to_21 [ F21 ]
+   t21_to_22 [ F22 ]
+   t21_to_22 [ Section_21 ]
+   t22_to_23 [ F23 ]
+   t22_to_23 [ Section_22 ]
+   t23_to_24 [ Section_23 ]
+   t23_to_24 [ F24 ]
+   t24_to_25 [ F25 ]
+   t24_to_25 [ Section_24 ]
+   t25_to_26 [ Section_25 ]
+End
+Output
+   t17_to_18 [ Section_18 ]
+   t18_to_19 [ Section_19 ]
+   t19_to_20 [ F18 ]
+   t19_to_20 [ Section_20 ]
+   t20_to_21 [ F19 ]
+   t20_to_21 [ Section_21 ]
+   t21_to_22 [ Section_22 ]
+   t21_to_22 [ F20 ]
+   t22_to_23 [ F21 ]
+   t22_to_23 [ Section_23 ]
+   t23_to_24 [ F22 ]
+   t23_to_24 [ Section_24 ]
+   t24_to_25 [ F23 ]
+   t24_to_25 [ Section_25 ]
+   t25_to_26 [ F24 ]
+   t26_to_27 [ F25 ]
+End
+Places
+  Marquage : 6;
+   Section_27,Section_30,Section_33
+  Marquage : 1;
+   F26,F28,F29,F31,F32
+  Marquage : 0;
+   F27,F30,F33,Section_26,Section_28,Section_29,Section_31,Section_32
+End
+Transitions
+   t25_to_26,t26_to_27,t27_to_28,t28_to_29,t29_to_30,t30_to_31,t31_to_32,t32_to_33,t33_to_34,t34_to_35;
+End
+Input
+   t25_to_26 [ F26 ]
+   t26_to_27 [ F27 ]
+   t26_to_27 [ Section_26 ]
+   t27_to_28 [ F28 ]
+   t27_to_28 [ Section_27 ]
+   t28_to_29 [ F29 ]
+   t28_to_29 [ Section_28 ]
+   t29_to_30 [ F30 ]
+   t29_to_30 [ Section_29 ]
+   t30_to_31 [ F31 ]
+   t30_to_31 [ Section_30 ]
+   t31_to_32 [ Section_31 ]
+   t31_to_32 [ F32 ]
+   t32_to_33 [ Section_32 ]
+   t32_to_33 [ F33 ]
+   t33_to_34 [ Section_33 ]
+End
+Output
+   t25_to_26 [ Section_26 ]
+   t26_to_27 [ Section_27 ]
+   t27_to_28 [ Section_28 ]
+   t27_to_28 [ F26 ]
+   t28_to_29 [ Section_29 ]
+   t28_to_29 [ F27 ]
+   t29_to_30 [ F28 ]
+   t29_to_30 [ Section_30 ]
+   t30_to_31 [ Section_31 ]
+   t30_to_31 [ F29 ]
+   t31_to_32 [ Section_32 ]
+   t31_to_32 [ F30 ]
+   t32_to_33 [ Section_33 ]
+   t32_to_33 [ F31 ]
+   t33_to_34 [ F32 ]
+   t34_to_35 [ F33 ]
+End
+Places
+  Marquage : 6;
+   Section_36,Section_39
+  Marquage : 1;
+   F34,F35,F37,F38,F40,F41
+  Marquage : 0;
+   F36,F39,Section_34,Section_35,Section_37,Section_38,Section_40,Section_41
+End
+Transitions
+   t33_to_34,t34_to_35,t35_to_36,t36_to_37,t37_to_38,t38_to_39,t39_to_40,t40_to_41,t41_to_42,t42_to_43;
+End
+Input
+   t33_to_34 [ F34 ]
+   t34_to_35 [ F35 ]
+   t34_to_35 [ Section_34 ]
+   t35_to_36 [ F36 ]
+   t35_to_36 [ Section_35 ]
+   t36_to_37 [ F37 ]
+   t36_to_37 [ Section_36 ]
+   t37_to_38 [ F38 ]
+   t37_to_38 [ Section_37 ]
+   t38_to_39 [ Section_38 ]
+   t38_to_39 [ F39 ]
+   t39_to_40 [ Section_39 ]
+   t39_to_40 [ F40 ]
+   t40_to_41 [ Section_40 ]
+   t40_to_41 [ F41 ]
+   t41_to_42 [ Section_41 ]
+End
+Output
+   t33_to_34 [ Section_34 ]
+   t34_to_35 [ Section_35 ]
+   t35_to_36 [ F34 ]
+   t35_to_36 [ Section_36 ]
+   t36_to_37 [ F35 ]
+   t36_to_37 [ Section_37 ]
+   t37_to_38 [ F36 ]
+   t37_to_38 [ Section_38 ]
+   t38_to_39 [ Section_39 ]
+   t38_to_39 [ F37 ]
+   t39_to_40 [ Section_40 ]
+   t39_to_40 [ F38 ]
+   t40_to_41 [ Section_41 ]
+   t40_to_41 [ F39 ]
+   t41_to_42 [ F40 ]
+   t42_to_43 [ F41 ]
+End
+Places
+  Marquage : 6;
+   Section_42,Section_45,Section_48
+  Marquage : 1;
+   F1,F43,F44,F46,F47
+  Marquage : 0;
+   F42,F45,F48,Section_1,Section_43,Section_44,Section_46,Section_47
+End
+Transitions
+   t1_to_2,t2_to_3,t41_to_42,t42_to_43,t43_to_44,t44_to_45,t45_to_46,t46_to_47,t47_to_48,t48_to_1;
+End
+Input
+   t1_to_2 [ Section_1 ]
+   t41_to_42 [ F42 ]
+   t42_to_43 [ F43 ]
+   t42_to_43 [ Section_42 ]
+   t43_to_44 [ F44 ]
+   t43_to_44 [ Section_43 ]
+   t44_to_45 [ F45 ]
+   t44_to_45 [ Section_44 ]
+   t45_to_46 [ Section_45 ]
+   t45_to_46 [ F46 ]
+   t46_to_47 [ Section_46 ]
+   t46_to_47 [ F47 ]
+   t47_to_48 [ F48 ]
+   t47_to_48 [ Section_47 ]
+   t48_to_1 [ F1 ]
+   t48_to_1 [ Section_48 ]
+End
+Output
+   t1_to_2 [ F48 ]
+   t2_to_3 [ F1 ]
+   t41_to_42 [ Section_42 ]
+   t42_to_43 [ Section_43 ]
+   t43_to_44 [ F42 ]
+   t43_to_44 [ Section_44 ]
+   t44_to_45 [ F43 ]
+   t44_to_45 [ Section_45 ]
+   t45_to_46 [ Section_46 ]
+   t45_to_46 [ F44 ]
+   t46_to_47 [ Section_47 ]
+   t46_to_47 [ F45 ]
+   t47_to_48 [ Section_48 ]
+   t47_to_48 [ F46 ]
+   t48_to_1 [ F47 ]
+   t48_to_1 [ Section_1 ]
+End
+Sync
+   t1_to_2,t2_to_3,t9_to_10,t10_to_11,t17_to_18,t18_to_19,t25_to_26,t26_to_27,t33_to_34,t34_to_35,t41_to_42,t42_to_43
+End
