@@ -1,0 +1,41 @@
+cas,propriete,module,formule,dss_temps_s,dss_verdict,ltsmin_temps_s,ltsmin_verdict,ltsmin_etats,ltsmin_arcs,ltsmin_mem_mo,dss_construction_s,ltsmin_construction_s,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,dss_local_graphs,ltsmin_full_states,ltsmin_full_arcs
+TRING5-3M-m2 (LTSmin onthefly),1,1,[](State_3_3 <= 1),8.9e-05,verifiee,0.038,verifiee,166,365,73.2,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),2,1,[]!((State_3_3 == 1) && (State_3_4 == 1)),5.3e-05,verifiee,0.051,verifiee,166,365,73.1,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),3,1,[]<>(State_3_3 == 1),6.2e-05,verifiee,0.036,verifiee,298,920,74.3,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),4,1,[]<>(State_3_3 == 0),4.7e-05,verifiee,0.038,verifiee,221,521,73.6,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),5,1,[]((State_3_3 == 1) -> <>(State_3_4 == 1)),7e-05,verifiee,0.041,verifiee,319,793,74.5,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),6,1,<>(State_3_3 == 1),1.3e-05,verifiee,0.032,verifiee,1,0,55.4,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),7,1,[]((State_3_3 == 1) -> (State_3_4 == 0)),4.2e-05,verifiee,0.045,verifiee,166,365,73.1,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),8,1,[](State_3_5 <= 1),4.1e-05,verifiee,0.045,verifiee,166,365,73.1,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),9,1,[]!((State_3_5 == 1) && (State_3_1 == 1)),4.2e-05,verifiee,0.039,verifiee,166,365,73.3,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),10,1,[]<>(State_3_5 == 1),7.2e-05,verifiee,0.031,verifiee,325,1077,74.4,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),11,1,[]((State_3_3 == 1) -> ((State_3_3 == 1) W (State_3_4 == 1))),7.2e-05,violee,0.045,violee,45,64,78.1,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),12,1,[](State_3_3 == 1),4.9e-05,violee,0.044,violee,45,59,79.9,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),13,1,[](State_3_3 == 0),4.6e-05,violee,0.038,violee,45,62,80.1,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),14,1,<>[](State_3_3 == 1),5.7e-05,violee,0.053,violee,46,96,80.2,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),15,1,<>[](State_3_3 == 0),4.9e-05,violee,0.045,violee,45,77,79.9,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),16,1,(State_3_3 == 1) U (State_3_5 == 1),5e-05,violee,0.035,violee,45,59,79.7,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),17,1,<>((State_3_3 == 1) && (State_3_4 == 1)),4.9e-05,violee,0.047,violee,45,88,79.8,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),18,1,[](State_3_3 <= 0),4.5e-05,violee,0.037,violee,45,62,79.9,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),19,1,[]((State_3_5 == 1) -> ((State_3_5 == 1) W (State_3_1 == 1))),9.8e-05,violee,0.038,violee,80,94,80.1,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin onthefly),20,1,[](State_3_5 == 1),4.6e-05,violee,0.035,violee,45,62,79.9,0.001,,119,200,204,85,200,88,48,,
+TRING5-3M-m2 (LTSmin complet),1,1,[](State_3_3 <= 1),8.9e-05,verifiee,0.058,verifiee,166,365,144.2,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),2,1,[]!((State_3_3 == 1) && (State_3_4 == 1)),5.3e-05,verifiee,0.057,verifiee,166,365,144.1,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),3,1,[]<>(State_3_3 == 1),6.2e-05,verifiee,0.06,verifiee,298,920,145.2,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),4,1,[]<>(State_3_3 == 0),4.7e-05,verifiee,0.057,verifiee,221,521,144.6,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),5,1,[]((State_3_3 == 1) -> <>(State_3_4 == 1)),7e-05,verifiee,0.057,verifiee,319,793,145.3,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),6,1,<>(State_3_3 == 1),1.3e-05,verifiee,0.05,verifiee,1,0,126.3,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),7,1,[]((State_3_3 == 1) -> (State_3_4 == 0)),4.2e-05,verifiee,0.059,verifiee,166,365,144.2,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),8,1,[](State_3_5 <= 1),4.1e-05,verifiee,0.054,verifiee,166,365,144.1,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),9,1,[]!((State_3_5 == 1) && (State_3_1 == 1)),4.2e-05,verifiee,0.057,verifiee,166,365,143.9,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),10,1,[]<>(State_3_5 == 1),7.2e-05,verifiee,0.058,verifiee,325,1077,145.3,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),11,1,[]((State_3_3 == 1) -> ((State_3_3 == 1) W (State_3_4 == 1))),7.2e-05,violee,0.057,violee,45,64,148.5,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),12,1,[](State_3_3 == 1),4.9e-05,violee,0.059,violee,45,59,150.4,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),13,1,[](State_3_3 == 0),4.6e-05,violee,0.06,violee,45,62,150.4,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),14,1,<>[](State_3_3 == 1),5.7e-05,violee,0.055,violee,46,96,150.7,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),15,1,<>[](State_3_3 == 0),4.9e-05,violee,0.061,violee,45,77,150.5,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),16,1,(State_3_3 == 1) U (State_3_5 == 1),5e-05,violee,0.063,violee,45,59,150.5,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),17,1,<>((State_3_3 == 1) && (State_3_4 == 1)),4.9e-05,violee,0.055,violee,45,88,150.4,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),18,1,[](State_3_3 <= 0),4.5e-05,violee,0.06,violee,45,62,150.4,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),19,1,[]((State_3_5 == 1) -> ((State_3_5 == 1) W (State_3_1 == 1))),9.8e-05,violee,0.062,violee,80,94,150.6,0.001,0.215,119,200,204,85,200,88,48,166,365
+TRING5-3M-m2 (LTSmin complet),20,1,[](State_3_5 == 1),4.6e-05,violee,0.056,violee,45,62,150.4,0.001,0.215,119,200,204,85,200,88,48,166,365
