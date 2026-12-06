@@ -1,0 +1,33 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_5M/cfg1/tring10.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_5M/tring10_5M_m2_props | Mode: complet | 2026-12-06 17:46:51
+
+Full construction: 58905 states, 294050 arcs, 8.960 s, 510.4 MB
+
+State-based formulas: 9 state label(s) added to resultats/tring10_tring10_5M_m2_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     3.338 |       58905 |      294050 |    1762.3 | VERIFIED
+prop2        |     3.233 |       58905 |      294050 |    1762.4 | VERIFIED
+prop3        |     5.444 |      112249 |      821089 |    1984.1 | VERIFIED
+prop4        |     3.615 |       70003 |      355045 |    1808.9 | VERIFIED
+prop5        |     5.961 |      117751 |      618534 |    2007.1 | VERIFIED
+prop6        |     0.480 |           1 |           0 |    1423.9 | VERIFIED
+prop7        |     3.052 |       58905 |      294050 |    1762.0 | VERIFIED
+prop8        |     3.013 |       58905 |      294050 |    1762.3 | VERIFIED
+prop9        |     3.194 |       58905 |      294050 |    1761.9 | VERIFIED
+prop10       |     5.739 |      117798 |      882117 |    2007.1 | VERIFIED
+prop11       |     0.491 |         148 |         232 |    1479.4 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop11.gcf)
+prop12       |     0.489 |         148 |         222 |    1479.5 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop12.gcf)
+prop13       |     0.502 |         148 |         227 |    1479.6 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop13.gcf)
+prop14       |     0.496 |         149 |         374 |    1480.8 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop14.gcf)
+prop15       |     0.486 |         148 |         279 |    1480.0 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop15.gcf)
+prop16       |     0.487 |         148 |         222 |    1479.6 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop16.gcf)
+prop17       |     0.493 |         148 |         361 |    1479.4 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop17.gcf)
+prop18       |     0.501 |         148 |         227 |    1479.5 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop18.gcf)
+prop19       |     0.493 |         232 |         303 |    1480.2 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop19.gcf)
+prop20       |     0.486 |         148 |         227 |    1479.5 | NOT VERIFIED (counterexample: resultats/tring10_tring10_5M_m2_props_complet/contre_exemples/ce_prop20.gcf)
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 54.535 s

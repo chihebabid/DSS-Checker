@@ -1,0 +1,3 @@
+case,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,ltsmin_states,ltsmin_arcs,ltsmin_kind,ltsmin_states/dss_stored_states
+TRING10-3M-m3 (LTSmin onthefly),4206,43837,33533,61830,43837,9810,117775,621099,max explored,12
+TRING10-3M-m3 (LTSmin complet),4206,43837,33533,61830,43837,9810,58905,294050,full,6

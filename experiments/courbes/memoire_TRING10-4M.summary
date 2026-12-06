@@ -1,0 +1,11 @@
+[TRING10-4M-m1] 20 formulas | DSS-Checker: 31.1-34.5 MB (mean 32.5) | LTSmin full: 1425.6-2008.4 MB (mean 1625.3) | LTSmin onthefly: 27.7-612.5 MB (mean 240.3) | construction: DSS-Checker 19.5 MB, LTSmin full 510.3 MB
+   courbes/memoire_TRING10-4M/memory-plots/TRING10-4M-m1.pdf / .png
+[TRING10-4M-m2] 20 formulas | DSS-Checker: 30.8-31.4 MB (mean 31.1) | LTSmin full: 1423.8-2007.3 MB (mean 1642.0) | LTSmin onthefly: 27.7-613.0 MB (mean 258.6) | construction: DSS-Checker 19.4 MB, LTSmin full 510.4 MB
+   courbes/memoire_TRING10-4M/memory-plots/TRING10-4M-m2.pdf / .png
+[TRING10-4M-m3] 20 formulas | DSS-Checker: 30.9-31.5 MB (mean 31.1) | LTSmin full: 1424.0-2007.0 MB (mean 1642.0) | LTSmin onthefly: 27.7-613.1 MB (mean 258.7) | construction: DSS-Checker 19.2 MB, LTSmin full 510.3 MB
+   courbes/memoire_TRING10-4M/memory-plots/TRING10-4M-m3.pdf / .png
+[TRING10-4M-m4] 20 formulas | DSS-Checker: 31.2-41.5 MB (mean 36.1) | LTSmin full: 1425.3-2008.8 MB (mean 1614.8) | LTSmin onthefly: 27.7-612.6 MB (mean 229.6) | construction: DSS-Checker 19.6 MB, LTSmin full 510.7 MB
+   courbes/memoire_TRING10-4M/memory-plots/TRING10-4M-m4.pdf / .png
+[TRING10-4M-all] 80 formulas | DSS-Checker: 30.8-41.5 MB (mean 32.7) | LTSmin full: 1423.8-2008.8 MB (mean 1631.0) | LTSmin onthefly: 27.7-613.1 MB (mean 246.8) | construction: DSS-Checker 19.6 MB, LTSmin full 510.7 MB
+   courbes/memoire_TRING10-4M/memory-plots/TRING10-4M-all.pdf / .png
+   courbes/memoire_TRING10-4M/memoire.csv
