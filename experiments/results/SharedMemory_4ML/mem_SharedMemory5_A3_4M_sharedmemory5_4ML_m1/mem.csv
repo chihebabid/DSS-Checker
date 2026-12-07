@@ -2,3 +2,10 @@ propriete,verdict,dss_mem_mo,dss_temps_s
 0,-,90.8,4.811
 1,verifiee,99.8,0.006014
 2,verifiee,100.9,0.013227
+3,violee,100.1,0.046036
+4,violee,99.5,0.041924
+5,verifiee,101.0,0.006133
+6,verifiee,100.2,0.007891
+7,verifiee,100.1,0.012501
+8,verifiee,100.4,0.013416
+9,verifiee,100.4,0.004165
