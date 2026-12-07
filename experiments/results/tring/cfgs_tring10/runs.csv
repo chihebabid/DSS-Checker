@@ -3597,3 +3597,455 @@ cfg,tool,split,module,prop,formula,status,verdict,time_s,mem_mb,states,build_s,n
 9,LTSmin onthefly,-,-,101,(State_5_5 == 1) U (State_5_7 == 1),DONE,violee,0.055,84.2,39,,
 9,LTSmin onthefly,-,-,102,<>((State_5_5 == 1) && (State_5_6 == 1)),DONE,violee,0.049,84.3,39,,
 9,LTSmin onthefly,-,-,103,[](State_5_5 <= 0),DONE,violee,0.052,84.3,39,,
+9,LTSmin onthefly,-,-,104,[]((State_5_7 == 1) -> ((State_5_7 == 1) W (State_5_9 == 1))),TRUNCATED,verifiee?,247.372,8170.7,16777195,,
+9,LTSmin onthefly,-,-,105,[](State_5_7 == 1),DONE,violee,0.059,84.2,39,,
+10,DSS-Checker,3,1,1,[](State_0_0 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,2,[]!((State_0_0 == 1) && (State_0_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,3,[]<>(State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,4,[]<>(State_0_0 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,5,[]((State_0_0 == 1) -> <>(State_0_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,6,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_0_1 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,7,<>(State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,8,<>((State_0_0 == 1) && (State_1_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,9,[]((State_0_2 == 1) -> (State_1_4 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,10,[](State_0_2 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,11,[]((State_0_2 == 1) -> ((State_0_2 == 1) W (State_0_4 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,12,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_1_1 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,13,[](State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,14,[](State_0_0 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,15,<>[](State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,16,<>[](State_0_0 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,17,(State_0_0 == 1) U (State_0_2 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,18,<>((State_0_2 == 1) && (State_1_4 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,19,[]((State_0_0 == 1) -> (State_1_1 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,1,20,[](State_0_0 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,1,[](State_6_6 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,2,[]!((State_6_6 == 1) && (State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,3,[]<>(State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,4,[]<>(State_6_6 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,5,[]((State_6_6 == 1) -> <>(State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,6,<>(State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,7,[]((State_6_6 == 1) -> (State_6_7 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,8,[](State_6_8 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,9,[]!((State_6_8 == 1) && (State_6_10 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,10,[]<>(State_6_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,11,[]((State_6_6 == 1) -> ((State_6_6 == 1) W (State_6_7 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,12,[](State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,13,[](State_6_6 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,14,<>[](State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,15,<>[](State_6_6 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,16,(State_6_6 == 1) U (State_6_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,17,<>((State_6_6 == 1) && (State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,18,[](State_6_6 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,19,[]((State_6_8 == 1) -> ((State_6_8 == 1) W (State_6_10 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,2,20,[](State_6_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,1,[](State_7_7 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,2,[]!((State_7_7 == 1) && (State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,3,[]<>(State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,4,[]<>(State_7_7 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,5,[]((State_7_7 == 1) -> <>(State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,6,<>(State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,7,<>((State_7_7 == 1) && (State_8_8 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,8,[]((State_7_9 == 1) -> (State_8_0 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,9,[](State_7_9 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,10,[]!((State_7_9 == 1) && (State_7_0 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,11,[]((State_7_7 == 1) -> ((State_7_7 == 1) W (State_7_8 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,12,[]((State_7_7 == 1) -> ((State_7_7 == 1) W (State_8_8 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,13,[](State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,14,[](State_7_7 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,15,<>[](State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,16,<>[](State_7_7 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,17,(State_7_7 == 1) U (State_7_9 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,18,<>((State_7_9 == 1) && (State_8_0 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,19,[]((State_7_7 == 1) -> (State_8_8 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,3,3,20,[](State_7_7 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,1,[](State_0_0 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,2,[]!((State_0_0 == 1) && (State_0_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,3,[]<>(State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,4,[]<>(State_0_0 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,5,[]((State_0_0 == 1) -> <>(State_0_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,6,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_0_1 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,7,<>(State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,8,<>((State_0_0 == 1) && (State_1_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,9,[]((State_0_2 == 1) -> (State_1_4 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,10,[](State_0_2 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,11,[]((State_0_2 == 1) -> ((State_0_2 == 1) W (State_0_4 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,12,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_1_1 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,13,[](State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,14,[](State_0_0 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,15,<>[](State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,16,<>[](State_0_0 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,17,(State_0_0 == 1) U (State_0_2 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,18,<>((State_0_2 == 1) && (State_1_4 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,19,[]((State_0_0 == 1) -> (State_1_1 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,1,20,[](State_0_0 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,1,[](State_6_6 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,2,[]!((State_6_6 == 1) && (State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,3,[]<>(State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,4,[]<>(State_6_6 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,5,[]((State_6_6 == 1) -> <>(State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,6,<>(State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,7,[]((State_6_6 == 1) -> (State_6_7 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,8,[](State_6_8 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,9,[]!((State_6_8 == 1) && (State_6_10 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,10,[]<>(State_6_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,11,[]((State_6_6 == 1) -> ((State_6_6 == 1) W (State_6_7 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,12,[](State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,13,[](State_6_6 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,14,<>[](State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,15,<>[](State_6_6 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,16,(State_6_6 == 1) U (State_6_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,17,<>((State_6_6 == 1) && (State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,18,[](State_6_6 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,19,[]((State_6_8 == 1) -> ((State_6_8 == 1) W (State_6_10 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,2,20,[](State_6_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,1,[](State_7_7 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,2,[]!((State_7_7 == 1) && (State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,3,[]<>(State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,4,[]<>(State_7_7 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,5,[]((State_7_7 == 1) -> <>(State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,6,<>(State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,7,[]((State_7_7 == 1) -> (State_7_8 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,8,[](State_7_9 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,9,[]!((State_7_9 == 1) && (State_7_0 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,10,[]<>(State_7_9 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,11,[]((State_7_7 == 1) -> ((State_7_7 == 1) W (State_7_8 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,12,[](State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,13,[](State_7_7 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,14,<>[](State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,15,<>[](State_7_7 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,16,(State_7_7 == 1) U (State_7_9 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,17,<>((State_7_7 == 1) && (State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,18,[](State_7_7 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,19,[]((State_7_9 == 1) -> ((State_7_9 == 1) W (State_7_0 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,3,20,[](State_7_9 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,1,[](State_8_8 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,2,[]!((State_8_8 == 1) && (State_8_9 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,3,[]<>(State_8_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,4,[]<>(State_8_8 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,5,[]((State_8_8 == 1) -> <>(State_8_9 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,6,<>(State_8_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,7,<>((State_8_8 == 1) && (State_9_9 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,8,[]((State_8_10 == 1) -> (State_9_1 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,9,[](State_8_10 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,10,[]!((State_8_10 == 1) && (State_8_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,11,[]((State_8_8 == 1) -> ((State_8_8 == 1) W (State_8_9 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,12,[]((State_8_8 == 1) -> ((State_8_8 == 1) W (State_9_9 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,13,[](State_8_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,14,[](State_8_8 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,15,<>[](State_8_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,16,<>[](State_8_8 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,17,(State_8_8 == 1) U (State_8_10 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,18,<>((State_8_10 == 1) && (State_9_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,19,[]((State_8_8 == 1) -> (State_9_9 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,4,4,20,[](State_8_8 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,1,[](State_0_0 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,2,[]!((State_0_0 == 1) && (State_0_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,3,[]<>(State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,4,[]<>(State_0_0 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,5,[]((State_0_0 == 1) -> <>(State_0_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,6,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_0_1 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,7,<>(State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,8,<>((State_0_0 == 1) && (State_1_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,9,[]((State_0_2 == 1) -> (State_1_4 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,10,[](State_0_2 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,11,[]((State_0_2 == 1) -> ((State_0_2 == 1) W (State_0_4 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,12,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_1_1 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,13,[](State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,14,[](State_0_0 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,15,<>[](State_0_0 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,16,<>[](State_0_0 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,17,(State_0_0 == 1) U (State_0_2 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,18,<>((State_0_2 == 1) && (State_1_4 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,19,[]((State_0_0 == 1) -> (State_1_1 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,1,20,[](State_0_0 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,1,[](State_5_5 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,2,[]!((State_5_5 == 1) && (State_5_6 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,3,[]<>(State_5_5 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,4,[]<>(State_5_5 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,5,[]((State_5_5 == 1) -> <>(State_5_6 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,6,<>(State_5_5 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,7,[]((State_5_5 == 1) -> (State_5_6 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,8,[](State_5_7 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,9,[]!((State_5_7 == 1) && (State_5_9 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,10,[]<>(State_5_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,11,[]((State_5_5 == 1) -> ((State_5_5 == 1) W (State_5_6 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,12,[](State_5_5 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,13,[](State_5_5 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,14,<>[](State_5_5 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,15,<>[](State_5_5 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,16,(State_5_5 == 1) U (State_5_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,17,<>((State_5_5 == 1) && (State_5_6 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,18,[](State_5_5 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,19,[]((State_5_7 == 1) -> ((State_5_7 == 1) W (State_5_9 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,2,20,[](State_5_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,1,[](State_6_6 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,2,[]!((State_6_6 == 1) && (State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,3,[]<>(State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,4,[]<>(State_6_6 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,5,[]((State_6_6 == 1) -> <>(State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,6,<>(State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,7,[]((State_6_6 == 1) -> (State_6_7 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,8,[](State_6_8 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,9,[]!((State_6_8 == 1) && (State_6_10 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,10,[]<>(State_6_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,11,[]((State_6_6 == 1) -> ((State_6_6 == 1) W (State_6_7 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,12,[](State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,13,[](State_6_6 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,14,<>[](State_6_6 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,15,<>[](State_6_6 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,16,(State_6_6 == 1) U (State_6_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,17,<>((State_6_6 == 1) && (State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,18,[](State_6_6 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,19,[]((State_6_8 == 1) -> ((State_6_8 == 1) W (State_6_10 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,3,20,[](State_6_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,1,[](State_7_7 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,2,[]!((State_7_7 == 1) && (State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,3,[]<>(State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,4,[]<>(State_7_7 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,5,[]((State_7_7 == 1) -> <>(State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,6,<>(State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,7,[]((State_7_7 == 1) -> (State_7_8 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,8,[](State_7_9 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,9,[]!((State_7_9 == 1) && (State_7_0 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,10,[]<>(State_7_9 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,11,[]((State_7_7 == 1) -> ((State_7_7 == 1) W (State_7_8 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,12,[](State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,13,[](State_7_7 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,14,<>[](State_7_7 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,15,<>[](State_7_7 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,16,(State_7_7 == 1) U (State_7_9 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,17,<>((State_7_7 == 1) && (State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,18,[](State_7_7 <= 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,19,[]((State_7_9 == 1) -> ((State_7_9 == 1) W (State_7_0 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,4,20,[](State_7_9 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,1,[](State_8_8 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,2,[]!((State_8_8 == 1) && (State_8_9 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,3,[]<>(State_8_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,4,[]<>(State_8_8 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,5,[]((State_8_8 == 1) -> <>(State_8_9 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,6,<>(State_8_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,7,<>((State_8_8 == 1) && (State_9_9 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,8,[]((State_8_10 == 1) -> (State_9_1 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,9,[](State_8_10 <= 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,10,[]!((State_8_10 == 1) && (State_8_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,11,[]((State_8_8 == 1) -> ((State_8_8 == 1) W (State_8_9 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,12,[]((State_8_8 == 1) -> ((State_8_8 == 1) W (State_9_9 == 1))),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,13,[](State_8_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,14,[](State_8_8 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,15,<>[](State_8_8 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,16,<>[](State_8_8 == 0),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,17,(State_8_8 == 1) U (State_8_10 == 1),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,18,<>((State_8_10 == 1) && (State_9_1 == 1)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,19,[]((State_8_8 == 1) -> (State_9_9 == 0)),SKIPPED(failed cfg2),,,,,,
+10,DSS-Checker,5,5,20,[](State_8_8 <= 0),SKIPPED(failed cfg2),,,,,,
+10,LTSmin full,-,-,1,[](State_0_0 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,2,[]!((State_0_0 == 1) && (State_0_1 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,3,[]<>(State_0_0 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,4,[]<>(State_0_0 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,5,[]((State_0_0 == 1) -> <>(State_0_1 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,6,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_0_1 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,7,<>(State_0_0 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,8,<>((State_0_0 == 1) && (State_1_1 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,9,[]((State_0_2 == 1) -> (State_1_4 == 0)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,10,[](State_0_2 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,11,[]((State_0_2 == 1) -> ((State_0_2 == 1) W (State_0_4 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,12,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_1_1 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,13,[](State_0_0 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,14,[](State_0_0 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,15,<>[](State_0_0 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,16,<>[](State_0_0 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,17,(State_0_0 == 1) U (State_0_2 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,18,<>((State_0_2 == 1) && (State_1_4 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,19,[]((State_0_0 == 1) -> (State_1_1 == 0)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,20,[](State_0_0 <= 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,21,[](State_6_6 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,22,[]!((State_6_6 == 1) && (State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,23,[]<>(State_6_6 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,24,[]<>(State_6_6 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,25,[]((State_6_6 == 1) -> <>(State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,26,<>(State_6_6 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,27,[]((State_6_6 == 1) -> (State_6_7 == 0)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,28,[](State_6_8 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,29,[]!((State_6_8 == 1) && (State_6_10 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,30,[]<>(State_6_8 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,31,[]((State_6_6 == 1) -> ((State_6_6 == 1) W (State_6_7 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,32,[](State_6_6 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,33,[](State_6_6 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,34,<>[](State_6_6 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,35,<>[](State_6_6 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,36,(State_6_6 == 1) U (State_6_8 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,37,<>((State_6_6 == 1) && (State_6_7 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,38,[](State_6_6 <= 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,39,[]((State_6_8 == 1) -> ((State_6_8 == 1) W (State_6_10 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,40,[](State_6_8 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,41,[](State_7_7 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,42,[]!((State_7_7 == 1) && (State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,43,[]<>(State_7_7 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,44,[]<>(State_7_7 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,45,[]((State_7_7 == 1) -> <>(State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,46,<>(State_7_7 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,47,<>((State_7_7 == 1) && (State_8_8 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,48,[]((State_7_9 == 1) -> (State_8_0 == 0)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,49,[](State_7_9 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,50,[]!((State_7_9 == 1) && (State_7_0 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,51,[]((State_7_7 == 1) -> ((State_7_7 == 1) W (State_7_8 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,52,[]((State_7_7 == 1) -> ((State_7_7 == 1) W (State_8_8 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,53,[](State_7_7 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,54,[](State_7_7 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,55,<>[](State_7_7 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,56,<>[](State_7_7 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,57,(State_7_7 == 1) U (State_7_9 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,58,<>((State_7_9 == 1) && (State_8_0 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,59,[]((State_7_7 == 1) -> (State_8_8 == 0)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,60,[](State_7_7 <= 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,61,[]((State_7_7 == 1) -> (State_7_8 == 0)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,62,[]<>(State_7_9 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,63,<>((State_7_7 == 1) && (State_7_8 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,64,[]((State_7_9 == 1) -> ((State_7_9 == 1) W (State_7_0 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,65,[](State_7_9 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,66,[](State_8_8 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,67,[]!((State_8_8 == 1) && (State_8_9 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,68,[]<>(State_8_8 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,69,[]<>(State_8_8 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,70,[]((State_8_8 == 1) -> <>(State_8_9 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,71,<>(State_8_8 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,72,<>((State_8_8 == 1) && (State_9_9 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,73,[]((State_8_10 == 1) -> (State_9_1 == 0)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,74,[](State_8_10 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,75,[]!((State_8_10 == 1) && (State_8_1 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,76,[]((State_8_8 == 1) -> ((State_8_8 == 1) W (State_8_9 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,77,[]((State_8_8 == 1) -> ((State_8_8 == 1) W (State_9_9 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,78,[](State_8_8 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,79,[](State_8_8 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,80,<>[](State_8_8 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,81,<>[](State_8_8 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,82,(State_8_8 == 1) U (State_8_10 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,83,<>((State_8_10 == 1) && (State_9_1 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,84,[]((State_8_8 == 1) -> (State_9_9 == 0)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,85,[](State_8_8 <= 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,86,[](State_5_5 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,87,[]!((State_5_5 == 1) && (State_5_6 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,88,[]<>(State_5_5 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,89,[]<>(State_5_5 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,90,[]((State_5_5 == 1) -> <>(State_5_6 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,91,<>(State_5_5 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,92,[]((State_5_5 == 1) -> (State_5_6 == 0)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,93,[](State_5_7 <= 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,94,[]!((State_5_7 == 1) && (State_5_9 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,95,[]<>(State_5_7 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,96,[]((State_5_5 == 1) -> ((State_5_5 == 1) W (State_5_6 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,97,[](State_5_5 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,98,[](State_5_5 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,99,<>[](State_5_5 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,100,<>[](State_5_5 == 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,101,(State_5_5 == 1) U (State_5_7 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,102,<>((State_5_5 == 1) && (State_5_6 == 1)),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,103,[](State_5_5 <= 0),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,104,[]((State_5_7 == 1) -> ((State_5_7 == 1) W (State_5_9 == 1))),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin full,-,-,105,[](State_5_7 == 1),SKIPPED(failed cfg2),,,,,,build
+10,LTSmin onthefly,-,-,1,[](State_0_0 <= 1),DONE,violee,0.053,84.4,43,,
+10,LTSmin onthefly,-,-,2,[]!((State_0_0 == 1) && (State_0_1 == 1)),SKIPPED(failed cfg7),,,,,,
+10,LTSmin onthefly,-,-,3,[]<>(State_0_0 == 1),DONE,violee,0.055,84.4,43,,
+10,LTSmin onthefly,-,-,4,[]<>(State_0_0 == 0),DONE,violee,0.062,84.6,43,,
+10,LTSmin onthefly,-,-,5,[]((State_0_0 == 1) -> <>(State_0_1 == 1)),SKIPPED(failed cfg8),,,,,,
+10,LTSmin onthefly,-,-,6,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_0_1 == 1))),SKIPPED(failed cfg6),,,,,,
+10,LTSmin onthefly,-,-,7,<>(State_0_0 == 1),DONE,violee,0.052,84.4,43,,
+10,LTSmin onthefly,-,-,8,<>((State_0_0 == 1) && (State_1_1 == 1)),DONE,violee,0.062,84.6,43,,
+10,LTSmin onthefly,-,-,9,[]((State_0_2 == 1) -> (State_1_4 == 0)),SKIPPED(failed cfg5),,,,,,
+10,LTSmin onthefly,-,-,10,[](State_0_2 <= 1),DONE,violee,0.439,620.5,14880,,
+10,LTSmin onthefly,-,-,11,[]((State_0_2 == 1) -> ((State_0_2 == 1) W (State_0_4 == 1))),DONE,violee,0.450,621.1,14880,,
+10,LTSmin onthefly,-,-,12,[]((State_0_0 == 1) -> ((State_0_0 == 1) W (State_1_1 == 1))),SKIPPED(failed cfg7),,,,,,
+10,LTSmin onthefly,-,-,13,[](State_0_0 == 1),DONE,violee,0.060,84.4,43,,
+10,LTSmin onthefly,-,-,14,[](State_0_0 == 0),DONE,violee,0.060,84.6,43,,
+10,LTSmin onthefly,-,-,15,<>[](State_0_0 == 1),DONE,violee,0.057,90.2,64,,
+10,LTSmin onthefly,-,-,16,<>[](State_0_0 == 0),DONE,violee,0.057,90.3,64,,
+10,LTSmin onthefly,-,-,17,(State_0_0 == 1) U (State_0_2 == 1),DONE,violee,0.054,84.6,43,,
+10,LTSmin onthefly,-,-,18,<>((State_0_2 == 1) && (State_1_4 == 1)),DONE,violee,0.059,84.5,43,,
+10,LTSmin onthefly,-,-,19,[]((State_0_0 == 1) -> (State_1_1 == 0)),SKIPPED(failed cfg8),,,,,,
+10,LTSmin onthefly,-,-,20,[](State_0_0 <= 0),DONE,violee,0.055,84.4,43,,
+10,LTSmin onthefly,-,-,21,[](State_6_6 <= 1),DONE,violee,0.064,84.6,43,,
+10,LTSmin onthefly,-,-,22,[]!((State_6_6 == 1) && (State_6_7 == 1)),SKIPPED(failed cfg5),,,,,,
+10,LTSmin onthefly,-,-,23,[]<>(State_6_6 == 1),DONE,violee,0.053,85.2,62,,
+10,LTSmin onthefly,-,-,24,[]<>(State_6_6 == 0),DONE,violee,0.051,85.2,63,,
+10,LTSmin onthefly,-,-,25,[]((State_6_6 == 1) -> <>(State_6_7 == 1)),DONE,violee,0.060,84.6,43,,
+10,LTSmin onthefly,-,-,26,<>(State_6_6 == 1),DONE,violee,0.050,85.1,62,,
+10,LTSmin onthefly,-,-,27,[]((State_6_6 == 1) -> (State_6_7 == 0)),SKIPPED(failed cfg8),,,,,,
+10,LTSmin onthefly,-,-,28,[](State_6_8 <= 1),SKIPPED(failed cfg8),,,,,,
+10,LTSmin onthefly,-,-,29,[]!((State_6_8 == 1) && (State_6_10 == 1)),SKIPPED(failed cfg4),,,,,,
+10,LTSmin onthefly,-,-,30,[]<>(State_6_8 == 1),DONE,violee,0.061,84.6,43,,
+10,LTSmin onthefly,-,-,31,[]((State_6_6 == 1) -> ((State_6_6 == 1) W (State_6_7 == 1))),DONE,violee,0.055,84.6,43,,
+10,LTSmin onthefly,-,-,32,[](State_6_6 == 1),DONE,violee,0.057,84.5,43,,
+10,LTSmin onthefly,-,-,33,[](State_6_6 == 0),DONE,violee,0.054,84.4,43,,
+10,LTSmin onthefly,-,-,34,<>[](State_6_6 == 1),DONE,violee,0.066,90.2,64,,
+10,LTSmin onthefly,-,-,35,<>[](State_6_6 == 0),SKIPPED(failed cfg9),,,,,,
+10,LTSmin onthefly,-,-,36,(State_6_6 == 1) U (State_6_8 == 1),DONE,violee,0.053,84.6,43,,
+10,LTSmin onthefly,-,-,37,<>((State_6_6 == 1) && (State_6_7 == 1)),DONE,violee,0.063,84.6,43,,
+10,LTSmin onthefly,-,-,38,[](State_6_6 <= 0),DONE,violee,0.057,84.6,43,,
+10,LTSmin onthefly,-,-,39,[]((State_6_8 == 1) -> ((State_6_8 == 1) W (State_6_10 == 1))),SKIPPED(failed cfg8),,,,,,
+10,LTSmin onthefly,-,-,40,[](State_6_8 == 1),DONE,violee,0.052,84.4,43,,
+10,LTSmin onthefly,-,-,41,[](State_7_7 <= 1),DONE,violee,0.053,84.5,43,,
+10,LTSmin onthefly,-,-,42,[]!((State_7_7 == 1) && (State_7_8 == 1)),SKIPPED(failed cfg7),,,,,,
+10,LTSmin onthefly,-,-,43,[]<>(State_7_7 == 1),DONE,violee,0.051,84.5,43,,
+10,LTSmin onthefly,-,-,44,[]<>(State_7_7 == 0),DONE,violee,0.054,84.6,43,,
+10,LTSmin onthefly,-,-,45,[]((State_7_7 == 1) -> <>(State_7_8 == 1)),DONE,violee,0.073,109.0,473,,
+10,LTSmin onthefly,-,-,46,<>(State_7_7 == 1),DONE,violee,0.061,84.4,43,,
+10,LTSmin onthefly,-,-,47,<>((State_7_7 == 1) && (State_8_8 == 1)),DONE,violee,0.057,84.5,43,,
+10,LTSmin onthefly,-,-,48,[]((State_7_9 == 1) -> (State_8_0 == 0)),SKIPPED(failed cfg6),,,,,,
+10,LTSmin onthefly,-,-,49,[](State_7_9 <= 1),SKIPPED(failed cfg7),,,,,,
+10,LTSmin onthefly,-,-,50,[]!((State_7_9 == 1) && (State_7_0 == 1)),SKIPPED(failed cfg5),,,,,,
+10,LTSmin onthefly,-,-,51,[]((State_7_7 == 1) -> ((State_7_7 == 1) W (State_7_8 == 1))),DONE,violee,0.074,109.0,476,,
+10,LTSmin onthefly,-,-,52,[]((State_7_7 == 1) -> ((State_7_7 == 1) W (State_8_8 == 1))),DONE,violee,0.073,109.0,476,,
+10,LTSmin onthefly,-,-,53,[](State_7_7 == 1),DONE,violee,0.053,84.5,43,,
+10,LTSmin onthefly,-,-,54,[](State_7_7 == 0),DONE,violee,0.054,84.6,43,,
+10,LTSmin onthefly,-,-,55,<>[](State_7_7 == 1),DONE,violee,0.054,90.2,64,,
+10,LTSmin onthefly,-,-,56,<>[](State_7_7 == 0),DONE,violee,0.057,90.1,64,,
+10,LTSmin onthefly,-,-,57,(State_7_7 == 1) U (State_7_9 == 1),DONE,violee,0.065,84.6,43,,
+10,LTSmin onthefly,-,-,58,<>((State_7_9 == 1) && (State_8_0 == 1)),DONE,violee,0.060,84.4,43,,
+10,LTSmin onthefly,-,-,59,[]((State_7_7 == 1) -> (State_8_8 == 0)),SKIPPED(failed cfg7),,,,,,
+10,LTSmin onthefly,-,-,60,[](State_7_7 <= 0),DONE,violee,0.060,84.6,43,,
+10,LTSmin onthefly,-,-,61,[]((State_7_7 == 1) -> (State_7_8 == 0)),SKIPPED(failed cfg7),,,,,,
+10,LTSmin onthefly,-,-,62,[]<>(State_7_9 == 1),DONE,violee,0.058,84.6,43,,
+10,LTSmin onthefly,-,-,63,<>((State_7_7 == 1) && (State_7_8 == 1)),DONE,violee,0.061,84.5,43,,
+10,LTSmin onthefly,-,-,64,[]((State_7_9 == 1) -> ((State_7_9 == 1) W (State_7_0 == 1))),SKIPPED(failed cfg7),,,,,,
+10,LTSmin onthefly,-,-,65,[](State_7_9 == 1),DONE,violee,0.049,84.4,43,,
+10,LTSmin onthefly,-,-,66,[](State_8_8 <= 1),DONE,violee,0.053,84.6,43,,
+10,LTSmin onthefly,-,-,67,[]!((State_8_8 == 1) && (State_8_9 == 1)),SKIPPED(failed cfg4),,,,,,
+10,LTSmin onthefly,-,-,68,[]<>(State_8_8 == 1),DONE,violee,0.061,84.8,72,,
+10,LTSmin onthefly,-,-,69,[]<>(State_8_8 == 0),DONE,violee,0.052,84.9,73,,
+10,LTSmin onthefly,-,-,70,[]((State_8_8 == 1) -> <>(State_8_9 == 1)),DONE,violee,0.058,84.6,43,,
+10,LTSmin onthefly,-,-,71,<>(State_8_8 == 1),DONE,violee,0.066,84.8,72,,
+10,LTSmin onthefly,-,-,72,<>((State_8_8 == 1) && (State_9_9 == 1)),DONE,violee,0.062,84.4,43,,
+10,LTSmin onthefly,-,-,73,[]((State_8_10 == 1) -> (State_9_1 == 0)),SKIPPED(failed cfg5),,,,,,
+10,LTSmin onthefly,-,-,74,[](State_8_10 <= 1),SKIPPED(failed cfg7),,,,,,
+10,LTSmin onthefly,-,-,75,[]!((State_8_10 == 1) && (State_8_1 == 1)),SKIPPED(failed cfg5),,,,,,
+10,LTSmin onthefly,-,-,76,[]((State_8_8 == 1) -> ((State_8_8 == 1) W (State_8_9 == 1))),DONE,violee,0.055,84.6,43,,
+10,LTSmin onthefly,-,-,77,[]((State_8_8 == 1) -> ((State_8_8 == 1) W (State_9_9 == 1))),DONE,violee,0.057,84.7,43,,
+10,LTSmin onthefly,-,-,78,[](State_8_8 == 1),DONE,violee,0.064,84.6,43,,
+10,LTSmin onthefly,-,-,79,[](State_8_8 == 0),DONE,violee,0.056,84.6,43,,
+10,LTSmin onthefly,-,-,80,<>[](State_8_8 == 1),DONE,violee,0.063,90.2,64,,
+10,LTSmin onthefly,-,-,81,<>[](State_8_8 == 0),SKIPPED(failed cfg8),,,,,,
+10,LTSmin onthefly,-,-,82,(State_8_8 == 1) U (State_8_10 == 1),DONE,violee,0.049,84.6,43,,
+10,LTSmin onthefly,-,-,83,<>((State_8_10 == 1) && (State_9_1 == 1)),DONE,violee,0.053,84.4,43,,
+10,LTSmin onthefly,-,-,84,[]((State_8_8 == 1) -> (State_9_9 == 0)),DONE,violee,0.054,84.4,43,,
+10,LTSmin onthefly,-,-,85,[](State_8_8 <= 0),DONE,violee,0.055,84.6,43,,
+10,LTSmin onthefly,-,-,86,[](State_5_5 <= 1),DONE,violee,0.058,84.6,43,,
+10,LTSmin onthefly,-,-,87,[]!((State_5_5 == 1) && (State_5_6 == 1)),SKIPPED(failed cfg5),,,,,,
+10,LTSmin onthefly,-,-,88,[]<>(State_5_5 == 1),DONE,violee,0.052,84.6,43,,
+10,LTSmin onthefly,-,-,89,[]<>(State_5_5 == 0),DONE,violee,0.056,84.6,43,,
+10,LTSmin onthefly,-,-,90,[]((State_5_5 == 1) -> <>(State_5_6 == 1)),DONE,violee,0.057,90.8,143,,
+10,LTSmin onthefly,-,-,91,<>(State_5_5 == 1),DONE,violee,0.063,84.4,43,,
+10,LTSmin onthefly,-,-,92,[]((State_5_5 == 1) -> (State_5_6 == 0)),SKIPPED(failed cfg8),,,,,,
+10,LTSmin onthefly,-,-,93,[](State_5_7 <= 1),SKIPPED(failed cfg9),,,,,,
+10,LTSmin onthefly,-,-,94,[]!((State_5_7 == 1) && (State_5_9 == 1)),SKIPPED(failed cfg7),,,,,,
+10,LTSmin onthefly,-,-,95,[]<>(State_5_7 == 1),DONE,violee,0.052,84.6,43,,
+10,LTSmin onthefly,-,-,96,[]((State_5_5 == 1) -> ((State_5_5 == 1) W (State_5_6 == 1))),DONE,violee,0.057,91.9,163,,
+10,LTSmin onthefly,-,-,97,[](State_5_5 == 1),DONE,violee,0.061,84.5,43,,
+10,LTSmin onthefly,-,-,98,[](State_5_5 == 0),DONE,violee,0.050,84.6,43,,
+10,LTSmin onthefly,-,-,99,<>[](State_5_5 == 1),DONE,violee,0.054,90.2,64,,
+10,LTSmin onthefly,-,-,100,<>[](State_5_5 == 0),DONE,violee,0.057,90.3,64,,
+10,LTSmin onthefly,-,-,101,(State_5_5 == 1) U (State_5_7 == 1),DONE,violee,0.056,84.6,43,,
+10,LTSmin onthefly,-,-,102,<>((State_5_5 == 1) && (State_5_6 == 1)),DONE,violee,0.061,84.5,43,,
+10,LTSmin onthefly,-,-,103,[](State_5_5 <= 0),DONE,violee,0.051,84.4,43,,
+10,LTSmin onthefly,-,-,104,[]((State_5_7 == 1) -> ((State_5_7 == 1) W (State_5_9 == 1))),SKIPPED(failed cfg9),,,,,,
+10,LTSmin onthefly,-,-,105,[](State_5_7 == 1),DONE,violee,0.049,84.6,43,,

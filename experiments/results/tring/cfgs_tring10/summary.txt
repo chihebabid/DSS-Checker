@@ -1,0 +1,28 @@
+cfg | tool | completed / total | statuses
+cfg2 | DSS-Checker | 0/240 | OOM=140, TIMEOUT=100
+cfg2 | LTSmin full | 0/105 | OOM=105
+cfg2 | LTSmin onthefly | 105/105 | DONE=105
+cfg3 | DSS-Checker | 0/240 | SKIPPED=240
+cfg3 | LTSmin full | 0/105 | SKIPPED=105
+cfg3 | LTSmin onthefly | 105/105 | DONE=105
+cfg4 | DSS-Checker | 0/240 | SKIPPED=240
+cfg4 | LTSmin full | 0/105 | SKIPPED=105
+cfg4 | LTSmin onthefly | 103/105 | DONE=103, TRUNCATED=2
+cfg5 | DSS-Checker | 0/240 | SKIPPED=240
+cfg5 | LTSmin full | 0/105 | SKIPPED=105
+cfg5 | LTSmin onthefly | 97/105 | DONE=97, SKIPPED=2, TRUNCATED=6
+cfg6 | DSS-Checker | 0/240 | SKIPPED=240
+cfg6 | LTSmin full | 0/105 | SKIPPED=105
+cfg6 | LTSmin onthefly | 95/105 | DONE=95, SKIPPED=8, TRUNCATED=2
+cfg7 | DSS-Checker | 0/240 | SKIPPED=240
+cfg7 | LTSmin full | 0/105 | SKIPPED=105
+cfg7 | LTSmin onthefly | 86/105 | DONE=86, SKIPPED=10, TRUNCATED=9
+cfg8 | DSS-Checker | 0/240 | SKIPPED=240
+cfg8 | LTSmin full | 0/105 | SKIPPED=105
+cfg8 | LTSmin onthefly | 79/105 | DONE=79, SKIPPED=19, TRUNCATED=7
+cfg9 | DSS-Checker | 0/240 | SKIPPED=240
+cfg9 | LTSmin full | 0/105 | SKIPPED=105
+cfg9 | LTSmin onthefly | 76/105 | DONE=76, SKIPPED=26, TRUNCATED=3
+cfg10 | DSS-Checker | 0/240 | SKIPPED=240
+cfg10 | LTSmin full | 0/105 | SKIPPED=105
+cfg10 | LTSmin onthefly | 76/105 | DONE=76, SKIPPED=29
