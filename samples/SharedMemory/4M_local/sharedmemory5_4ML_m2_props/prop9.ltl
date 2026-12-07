@@ -1,1 +1,1 @@
-(<>(action == "End_Ext_Acc_3_1")) -> (<>(action == "Req_Ext_Acc_3"))
+[]((OwnMemAcc_3 >= 1) -> ((OwnMemAcc_3 >= 1) W (Active_3 >= 1)))

@@ -1,1 +1,1 @@
-[](End_Own_Acc_4_4 -> (End_Own_Acc_4_4 U (!End_Own_Acc_4_4 W Begin_Own_Acc_4)))
+[]((Active_4 >= 1) || (OwnMemAcc_4 >= 1) || (Queue_4 >= 1) || (Ext_Mem_Acc_4_1 >= 1) || (Ext_Mem_Acc_4_2 >= 1) || (Ext_Mem_Acc_4_3 >= 1) || (Ext_Mem_Acc_4_5 >= 1))

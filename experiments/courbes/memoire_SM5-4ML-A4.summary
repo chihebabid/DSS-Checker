@@ -1,0 +1,11 @@
+[SM5-4ML-A4-m1] 20 formulas | DSS-Checker: 378.9-387.1 MB (mean 380.0) | LTSmin full: 96.8-3025.5 MB (mean 1029.7) | LTSmin onthefly: 54.2-2983.7 MB (mean 987.3) | construction: DSS-Checker 379.4 MB, LTSmin full 438.3 MB
+   courbes/memoire_SM5-4ML-A4/memory-plots/SM5-4ML-A4-m1.pdf / .png
+[SM5-4ML-A4-m2] 20 formulas | DSS-Checker: 378.9-387.5 MB (mean 380.7) | LTSmin full: 95.3-3024.8 MB (mean 760.2) | LTSmin onthefly: 54.2-2983.6 MB (mean 719.2) | construction: DSS-Checker 379.3 MB, LTSmin full 438.3 MB
+   courbes/memoire_SM5-4ML-A4/memory-plots/SM5-4ML-A4-m2.pdf / .png
+[SM5-4ML-A4-m3] 20 formulas | DSS-Checker: 378.9-387.6 MB (mean 381.0) | LTSmin full: 95.1-3025.3 MB (mean 852.1) | LTSmin onthefly: 54.2-2983.7 MB (mean 811.0) | construction: DSS-Checker 379.7 MB, LTSmin full 438.3 MB
+   courbes/memoire_SM5-4ML-A4/memory-plots/SM5-4ML-A4-m3.pdf / .png
+[SM5-4ML-A4-m4] 20 formulas | DSS-Checker: 378.8-387.6 MB (mean 382.1) | LTSmin full: 95.2-3025.1 MB (mean 850.6) | LTSmin onthefly: 54.1-2983.9 MB (mean 809.6) | construction: DSS-Checker 379.3 MB, LTSmin full 438.2 MB
+   courbes/memoire_SM5-4ML-A4/memory-plots/SM5-4ML-A4-m4.pdf / .png
+[SM5-4ML-A4-all] 80 formulas | DSS-Checker: 378.8-387.6 MB (mean 380.9) | LTSmin full: 95.1-3025.5 MB (mean 873.1) | LTSmin onthefly: 54.1-2983.9 MB (mean 831.8) | construction: DSS-Checker 379.7 MB, LTSmin full 438.3 MB
+   courbes/memoire_SM5-4ML-A4/memory-plots/SM5-4ML-A4-all.pdf / .png
+   courbes/memoire_SM5-4ML-A4/memoire.csv

@@ -1,1 +1,1 @@
-[](Req_Ext_Acc_4 -> X(!Req_Ext_Acc_4 W (Begin_Ext_Acc_4_1 || Begin_Ext_Acc_4_2 || Begin_Ext_Acc_4_3 || Begin_Ext_Acc_4_5)))
+[]((Ext_Mem_Acc_4_1 >= 1) -> (Active_4 == 0))

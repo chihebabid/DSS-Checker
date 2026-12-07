@@ -1,1 +1,1 @@
-!(action == "Begin_Ext_Acc_2_1") W (action == "Req_Ext_Acc_2")
+[]!((Active_2 >= 1) && (OwnMemAcc_2 >= 1))

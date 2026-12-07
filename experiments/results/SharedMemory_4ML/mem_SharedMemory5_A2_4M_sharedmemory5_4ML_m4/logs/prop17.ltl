@@ -1,1 +1,1 @@
-[]!Req_Ext_Acc_5
+[]((Queue_5 >= 1) -> <>(Ext_Mem_Acc_5_1 >= 1))

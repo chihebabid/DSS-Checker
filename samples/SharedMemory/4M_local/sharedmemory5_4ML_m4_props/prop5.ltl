@@ -1,1 +1,1 @@
-[]((action == "Req_Ext_Acc_5") -> X(!(action == "Req_Ext_Acc_5") W ((action == "Begin_Ext_Acc_5_1") || (action == "Begin_Ext_Acc_5_2") || (action == "Begin_Ext_Acc_5_3") || (action == "Begin_Ext_Acc_5_4"))))
+[]((Ext_Mem_Acc_5_1 >= 1) -> (Active_5 == 0))

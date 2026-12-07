@@ -1,1 +1,1 @@
-[]<>(action == "Begin_Own_Acc_3") -> []<>(action == "Req_Ext_Acc_3")
+[]((OwnMemAcc_3 >= 1) -> (Memory_3 == 0))

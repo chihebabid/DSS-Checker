@@ -1,1 +1,1 @@
-[]((action == "Req_Ext_Acc_5") -> <>(action == "Begin_Ext_Acc_5_1"))
+[]((Active_5 >= 1) -> (Memory_5 >= 1))

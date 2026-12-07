@@ -1,1 +1,1 @@
-[]((action == "End_Ext_Acc_5_1") -> X(!(action == "End_Ext_Acc_5_1") W ((action == "Begin_Own_Acc_5") || (action == "Req_Ext_Acc_5"))))
+(OwnMemAcc_5 == 0) W (Active_5 == 0)

@@ -1,20 +1,20 @@
-!End_Own_Acc_5_5 W Begin_Own_Acc_5
-!Begin_Ext_Acc_5_1 W Req_Ext_Acc_5
-[](Begin_Own_Acc_5 -> X(!Begin_Own_Acc_5 W End_Own_Acc_5_5))
-[](End_Own_Acc_5_5 -> X(!End_Own_Acc_5_5 W Begin_Own_Acc_5))
-[](Req_Ext_Acc_5 -> X(!Req_Ext_Acc_5 W (Begin_Ext_Acc_5_1 || Begin_Ext_Acc_5_2 || Begin_Ext_Acc_5_3 || Begin_Ext_Acc_5_4)))
-[](Req_Ext_Acc_5 -> X(!Begin_Own_Acc_5 W (Begin_Ext_Acc_5_1 || Begin_Ext_Acc_5_2 || Begin_Ext_Acc_5_3 || Begin_Ext_Acc_5_4)))
-[](End_Ext_Acc_5_1 -> X(!End_Ext_Acc_5_1 W (Begin_Own_Acc_5 || Req_Ext_Acc_5)))
-(<>End_Own_Acc_5_5) -> (<>Begin_Own_Acc_5)
-(<>End_Ext_Acc_5_1) -> (<>Req_Ext_Acc_5)
-[](End_Own_Acc_5_5 -> (End_Own_Acc_5_5 U (!End_Own_Acc_5_5 W Begin_Own_Acc_5)))
-[](Begin_Ext_Acc_2_5 -> X(!Begin_Own_Acc_5 W End_Ext_Acc_2_5))
-[](Begin_Own_Acc_5 -> X(!Begin_Ext_Acc_2_5 W End_Own_Acc_5_5))
-[]<>Begin_Own_Acc_5
-[]<>Req_Ext_Acc_5
-<>[]!Begin_Own_Acc_5
-[]!Begin_Own_Acc_5
-[]!Req_Ext_Acc_5
-[](Req_Ext_Acc_5 -> <>Begin_Ext_Acc_5_1)
-[](Begin_Own_Acc_5 -> <>End_Own_Acc_5_5)
-[]<>Begin_Own_Acc_5 -> []<>Req_Ext_Acc_5
+[](Active_5 <= 1)
+[]!((Active_5 >= 1) && (OwnMemAcc_5 >= 1))
+[]!((Queue_5 >= 1) && (Active_5 >= 1))
+[]((OwnMemAcc_5 >= 1) -> (Queue_5 == 0))
+[]((Ext_Mem_Acc_5_1 >= 1) -> (Active_5 == 0))
+[]((Ext_Mem_Acc_5_4 >= 1) -> (OwnMemAcc_5 == 0))
+(OwnMemAcc_5 == 0) W (Active_5 == 0)
+(Ext_Mem_Acc_5_1 == 0) W (Queue_5 >= 1)
+[]((OwnMemAcc_5 >= 1) -> ((OwnMemAcc_5 >= 1) W (Active_5 >= 1)))
+[]((Active_5 >= 1) || (OwnMemAcc_5 >= 1) || (Queue_5 >= 1) || (Ext_Mem_Acc_5_1 >= 1) || (Ext_Mem_Acc_5_2 >= 1) || (Ext_Mem_Acc_5_3 >= 1) || (Ext_Mem_Acc_5_4 >= 1))
+[](Active_5 >= 1)
+[](Memory_5 >= 1)
+[](Queue_5 == 0)
+[]<>(OwnMemAcc_5 >= 1)
+<>[](Active_5 >= 1)
+<>(Ext_Mem_Acc_5_1 >= 1)
+[]((Queue_5 >= 1) -> <>(Ext_Mem_Acc_5_1 >= 1))
+[]((Active_5 >= 1) -> (Memory_5 >= 1))
+(Queue_5 == 0) U (OwnMemAcc_5 >= 1)
+[]((OwnMemAcc_5 >= 1) -> (Memory_5 == 0))

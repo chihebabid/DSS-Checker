@@ -1,1 +1,1 @@
-[]((action == "End_Own_Acc_5_5") -> X(!(action == "End_Own_Acc_5_5") W (action == "Begin_Own_Acc_5")))
+[]((OwnMemAcc_5 >= 1) -> (Queue_5 == 0))

@@ -1,1 +1,1 @@
-[]((action == "Begin_Own_Acc_4") -> <>(action == "End_Own_Acc_4_4"))
+(Queue_4 == 0) U (OwnMemAcc_4 >= 1)

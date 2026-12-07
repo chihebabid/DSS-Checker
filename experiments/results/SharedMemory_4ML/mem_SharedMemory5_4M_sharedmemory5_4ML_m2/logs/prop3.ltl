@@ -1,1 +1,1 @@
-[](Begin_Own_Acc_3 -> X(!Begin_Own_Acc_3 W End_Own_Acc_3_3))
+[]!((Queue_3 >= 1) && (Active_3 >= 1))

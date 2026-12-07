@@ -1,1 +1,1 @@
-!Begin_Ext_Acc_3_1 W Req_Ext_Acc_3
+[]!((Active_3 >= 1) && (OwnMemAcc_3 >= 1))

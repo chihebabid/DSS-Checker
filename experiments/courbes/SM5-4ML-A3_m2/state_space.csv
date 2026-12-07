@@ -1,0 +1,3 @@
+case,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,ltsmin_states,ltsmin_arcs,ltsmin_kind,ltsmin_states/dss_stored_states
+SM5-4ML-A3-m2 (LTSmin onthefly),589,3613,4332,21948,8680,3505,2024000,>= 20347200,max explored,577
+SM5-4ML-A3-m2 (LTSmin complet),589,3613,4332,21948,8680,3505,1300000,13020000,full,371

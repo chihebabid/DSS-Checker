@@ -1,0 +1,19 @@
+cfg | tool | completed / total | statuses
+cfg5 | DSS-Checker | 80/80 | DONE=80
+cfg5 | LTSmin full | 67/80 | DONE=67, TRUNCATED=13
+cfg5 | LTSmin onthefly | 67/80 | DONE=67, TRUNCATED=13
+cfg6 | DSS-Checker | 0/80 | TIMEOUT=80
+cfg6 | LTSmin full | 66/80 | DONE=66, TRUNCATED=14
+cfg6 | LTSmin onthefly | 66/80 | DONE=66, SKIPPED=13, TRUNCATED=1
+cfg7 | DSS-Checker | 0/80 | SKIPPED=80
+cfg7 | LTSmin full | 66/80 | DONE=66, TRUNCATED=14
+cfg7 | LTSmin onthefly | 66/80 | DONE=66, SKIPPED=14
+cfg8 | DSS-Checker | 0/80 | SKIPPED=80
+cfg8 | LTSmin full | 66/80 | DONE=66, TRUNCATED=14
+cfg8 | LTSmin onthefly | 66/80 | DONE=66, SKIPPED=14
+cfg9 | DSS-Checker | 0/80 | SKIPPED=80
+cfg9 | LTSmin full | 65/80 | DONE=65, TRUNCATED=15
+cfg9 | LTSmin onthefly | 65/80 | DONE=65, SKIPPED=14, TRUNCATED=1
+cfg10 | DSS-Checker | 0/80 | SKIPPED=80
+cfg10 | LTSmin full | 66/80 | DONE=66, TRUNCATED=14
+cfg10 | LTSmin onthefly | 65/80 | DONE=65, SKIPPED=15

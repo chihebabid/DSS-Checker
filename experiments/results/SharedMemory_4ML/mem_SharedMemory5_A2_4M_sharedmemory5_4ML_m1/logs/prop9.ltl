@@ -1,1 +1,1 @@
-!Begin_Ext_Acc_1_2 W Req_Ext_Acc_1
+[]((Ext_Mem_Acc_1_3 >= 1) -> (Ext_Bus == 0))

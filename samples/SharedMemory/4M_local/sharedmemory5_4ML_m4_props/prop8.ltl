@@ -1,1 +1,1 @@
-(<>(action == "End_Own_Acc_5_5")) -> (<>(action == "Begin_Own_Acc_5"))
+(Ext_Mem_Acc_5_1 == 0) W (Queue_5 >= 1)
