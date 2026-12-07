@@ -8,7 +8,7 @@ Usage:
   ./cfg_race.py --root samples/tring/tring10 --name tring10 --splits 3,4,5 --cfgs 2-10 \
                 --out results/tring/cfgs_tring10 [--mem 5G] [--timeout 1800]
 
-Layout expected (as made by tring_to_pn.py):
+Layout expected (as made by tring_to_pn.py; other layouts via --split-dir / --ltl templates):
   <root>/<name>_<k>M/cfg<c>/*.pn, *.pnml   (same pnml for every split)
   <root>/<name>_<k>M/<name>_<k>M_m<j>.ltl            (DSS formulas)
   <root>/<name>_<k>M/<name>_<k>M_m<j>_props/prop<i>.ltl  (same formulas for LTSmin)
@@ -105,23 +105,28 @@ def ltsmin_verdict(st, rc, text):
     return f"ERROR(rc{rc})", "", states
 
 
+SPLIT_DIR = "{root}/{name}_{k}M"
+LTL_NAME = "{name}_{k}M_m{j}"
+
+
 def load_formulas(root, name, splits):
     """{split: [(module, idx, formula, ltsmin_prop_file)]}"""
     out = {}
     for k in splits:
-        d = Path(root) / f"{name}_{k}M"
+        d = Path(SPLIT_DIR.format(root=root, name=name, k=k))
         lst = []
         for j in range(1, k + 1):
-            ltl = d / f"{name}_{k}M_m{j}.ltl"
+            base = LTL_NAME.format(name=name, k=k, j=j)
+            ltl = d / f"{base}.ltl"
             lines = [x.rstrip("\r\n") for x in ltl.read_text().splitlines() if x.strip()]
             for i, f in enumerate(lines, 1):
-                lst.append((j, i, f, d / f"{name}_{k}M_m{j}_props" / f"prop{i}.ltl"))
+                lst.append((j, i, f, d / f"{base}_props" / f"prop{i}.ltl"))
         out[k] = lst
     return out
 
 
 def cfg_files(root, name, k, c):
-    d = Path(root) / f"{name}_{k}M" / f"cfg{c}"
+    d = Path(SPLIT_DIR.format(root=root, name=name, k=k)) / f"cfg{c}"
     return next(d.glob("*.pn")), next(d.glob("*.pnml"))
 
 
@@ -135,7 +140,10 @@ def main():
     ap.add_argument("--mem", default="5G")
     ap.add_argument("--timeout", type=int, default=1800)
     ap.add_argument("--tools", default="dss,full,onthefly")
+    ap.add_argument("--split-dir", default=SPLIT_DIR, help="folder of a split (default: %(default)s)")
+    ap.add_argument("--ltl", default=LTL_NAME, help="formula file name of module j, no .ltl (default: %(default)s)")
     a = ap.parse_args()
+    globals().update(SPLIT_DIR=a.split_dir, LTL_NAME=a.ltl)
 
     splits = parse_range(a.splits)
     cfgs = parse_range(a.cfgs)

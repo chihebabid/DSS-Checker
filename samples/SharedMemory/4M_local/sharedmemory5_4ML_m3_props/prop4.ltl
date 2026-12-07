@@ -1,0 +1,1 @@
+[]((action == "End_Own_Acc_4_4") -> X(!(action == "End_Own_Acc_4_4") W (action == "Begin_Own_Acc_4")))
