@@ -1,0 +1,33 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg2/SharedMemory5_A2.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg2/sharedmemory5_5M_m1_props | Mode: complet | 2026-12-08 23:17:14
+
+Full construction: 85536 states, 719280 arcs, 0.207 s, 417.0 MB
+
+State-based formulas: 18 state label(s) added to resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.637 |       85536 |      719280 |     475.8 | VERIFIED
+prop2        |     0.599 |       85536 |      719280 |     475.7 | VERIFIED
+prop3        |     0.571 |       85536 |      719280 |     476.0 | VERIFIED
+prop4        |     0.309 |       34992 |      104976 |     285.2 | VERIFIED
+prop5        |     0.697 |       85536 |      719280 |     475.6 | VERIFIED
+prop6        |     0.417 |       58320 |      309744 |     375.3 | VERIFIED
+prop7        |     0.865 |      137376 |     1170288 |     653.1 | VERIFIED
+prop8        |     0.580 |       85536 |      719280 |     475.7 | VERIFIED
+prop9        |     0.575 |       85536 |      719280 |     475.9 | VERIFIED
+prop10       |     0.630 |       85536 |      719280 |     476.0 | VERIFIED
+prop11       |     0.048 |          15 |         128 |     123.7 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop11.gcf)
+prop12       |     0.030 |           3 |          31 |      68.3 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop12.gcf)
+prop13       |     0.036 |           2 |          10 |      83.5 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop13.gcf)
+prop14       |     0.060 |         405 |        4401 |     140.9 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop14.gcf)
+prop15       |     0.033 |           2 |          10 |      83.5 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop15.gcf)
+prop16       |     0.029 |           3 |          31 |      68.3 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop16.gcf)
+prop17       |     0.048 |          12 |         109 |     123.9 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop17.gcf)
+prop18       |     0.060 |         304 |        3641 |     139.3 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop18.gcf)
+prop19       |     0.030 |           3 |          31 |      68.4 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop19.gcf)
+prop20       |     0.048 |          15 |         136 |     123.9 | NOT VERIFIED (counterexample: resultats/SharedMemory5_A2_sharedmemory5_5M_m1_props_complet/contre_exemples/ce_prop20.gcf)
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 7.344 s
