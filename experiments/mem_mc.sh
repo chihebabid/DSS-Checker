@@ -7,6 +7,9 @@
 # Usage: ./mem_mc.sh <model.pn> <properties.ltl> [additional options...]
 #   Options are forwarded to distributedstatespace (e.g. --fairness).
 #   Environment variable BIN: path of distributedstatespace (default: ./distributedstatespace)
+#   Environment variable DSS_MEM_SHARED=1: instead of one run per formula, one run checks every
+#     formula and its peak is given to each formula (an upper bound for DSS: the construction is
+#     built once, not once per formula). For models where one construction takes minutes.
 #
 # Results in mem_<model>_<properties>/:
 #   mem.csv : propriete,verdict,dss_mem_mo,dss_temps_s  (propriete 0 = construction only, verdict "-")
@@ -38,6 +41,20 @@ mo() { awk -v k="$(tail -1 "$1" 2>/dev/null)" 'BEGIN{ if (k=="") print ""; else 
 build_ms=$(grep -oE '^DSS built in *[0-9]+' "$OUT/logs/construction.log" | grep -oE '[0-9]+$')
 echo "0,-,$(mo "$OUT/logs/construction.mem"),$(awk -v m="$build_ms" 'BEGIN{printf "%.3f", m/1000}')" >> "$CSV"
 echo "Construction only: $(mo "$OUT/logs/construction.mem") MB"
+
+if [[ "${DSS_MEM_SHARED:-0}" == 1 ]]; then
+    /usr/bin/time -f "%M" -o "$OUT/logs/all.mem" "$BIN" --file "$MODEL" --mc "$PROPS" "$@" > "$OUT/logs/all.log" 2>&1
+    awk -v mem="$(mo "$OUT/logs/all.mem")" '
+        /^Property #/ { n++ }
+        /^  Result *: *VERIFIED/ { v[n] = "verifiee" }
+        /^  Result *: *VIOLATED/ { v[n] = "violee" }
+        /^  Verification time *:/ { t = $(NF-1); if (t ~ /s$/) { t = $NF; sub(/s$/, "", t) }; tt[n] = t }
+        END { for (i = 1; i <= n; i++) printf "%d,%s,%s,%s\n", i, (v[i] != "" ? v[i] : "erreur"), mem, tt[i] }
+    ' "$OUT/logs/all.log" >> "$CSV"
+    echo "Shared run (all formulas): $(mo "$OUT/logs/all.mem") MB"
+    echo "Results in $OUT/"
+    exit 0
+fi
 
 # One run per formula (non-empty lines, numbered as ltl2action.sh / compare_times.py do)
 i=0

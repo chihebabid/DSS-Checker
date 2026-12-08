@@ -1,0 +1,11 @@
+[SM5-4ML-A4-m1] 20 formulas | DSS-Checker: 378.9-388.1 MB (mean 382.2) | LTSmin full: 97.9-3026.3 MB (mean 1585.1) | LTSmin onthefly: 54.3-2983.7 MB (mean 1541.9) | construction: DSS-Checker 378.8 MB, LTSmin full 438.7 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/4M_local/cfg4/memory/memory-plots/SM5-4ML-A4-m1.pdf / .png
+[SM5-4ML-A4-m2] 20 formulas | DSS-Checker: 378.8-388.0 MB (mean 380.9) | LTSmin full: 96.3-3025.6 MB (mean 1569.1) | LTSmin onthefly: 54.3-2984.0 MB (mean 1527.1) | construction: DSS-Checker 378.7 MB, LTSmin full 438.4 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/4M_local/cfg4/memory/memory-plots/SM5-4ML-A4-m2.pdf / .png
+[SM5-4ML-A4-m3] 20 formulas | DSS-Checker: 379.0-388.0 MB (mean 381.6) | LTSmin full: 96.3-3025.7 MB (mean 1643.7) | LTSmin onthefly: 54.2-2983.6 MB (mean 1601.7) | construction: DSS-Checker 379.1 MB, LTSmin full 438.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/4M_local/cfg4/memory/memory-plots/SM5-4ML-A4-m3.pdf / .png
+[SM5-4ML-A4-m4] 20 formulas | DSS-Checker: 378.5-388.0 MB (mean 381.4) | LTSmin full: 96.3-3025.8 MB (mean 1551.7) | LTSmin onthefly: 54.0-2983.7 MB (mean 1509.7) | construction: DSS-Checker 379.9 MB, LTSmin full 438.5 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/4M_local/cfg4/memory/memory-plots/SM5-4ML-A4-m4.pdf / .png
+[SM5-4ML-A4-all] 80 formulas | DSS-Checker: 378.5-388.1 MB (mean 381.5) | LTSmin full: 96.3-3026.3 MB (mean 1587.4) | LTSmin onthefly: 54.0-2984.0 MB (mean 1545.1) | construction: DSS-Checker 379.9 MB, LTSmin full 438.7 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/4M_local/cfg4/memory/memory-plots/SM5-4ML-A4-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/4M_local/cfg4/memory/memoire.csv

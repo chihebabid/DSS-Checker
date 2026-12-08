@@ -1,0 +1,3 @@
+cfg6 | DSS-Checker | 0/80 | TIMEOUT=80
+cfg6 | LTSmin full | 66/80 | DONE=66, TRUNCATED=14
+cfg6 | LTSmin onthefly | 66/80 | DONE=66, SKIPPED=13, TRUNCATED=1

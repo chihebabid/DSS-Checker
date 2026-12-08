@@ -1,0 +1,3 @@
+cfg7 | DSS-Checker | 0/80 | SKIPPED=80
+cfg7 | LTSmin full | 66/80 | DONE=66, TRUNCATED=14
+cfg7 | LTSmin onthefly | 66/80 | DONE=66, SKIPPED=14

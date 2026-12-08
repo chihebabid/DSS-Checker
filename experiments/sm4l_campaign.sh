@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SUPERSEDED (2026-12-08): the formulas now live per cfg (samples/SharedMemory/4M_local/cfg<k>/); use sm4l_cfg_campaign.sh.
 # SharedMemory5, 4-module split where every module has local transitions
 # (sm_to_pn.py --groups "1,2|3|4|5" --bus 1 --ext src).
 # cfg1-4: run_mc.sh + verif_all.sh (onthefly, complet) + mem_mc.sh, then compare_times / plot_results / compare_memory.
