@@ -1,0 +1,2 @@
+Command terminated by signal 6
+8231692 KB 173.88 s

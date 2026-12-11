@@ -99,3 +99,8 @@ ltsmin/
 paper/
 
 
+
+# editor swap files
+*.kate-swp
+*.swp
+contre_exemples/

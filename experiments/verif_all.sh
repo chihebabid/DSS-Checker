@@ -24,7 +24,7 @@ if [ ! -x /usr/bin/time ]; then echo "/usr/bin/time not found (package 'time')" 
 
 OUT="resultats/$(basename "$MODEL" .pnml)_$(basename "${DIR%/}")_$MODE"
 rm -rf "$OUT"
-mkdir -p "$OUT/logs" "$OUT/contre_exemples"
+mkdir -p "$OUT/logs"
 SUMMARY="$OUT/resume.txt"
 
 out() { printf "$@" | tee -a "$SUMMARY"; }
@@ -84,22 +84,21 @@ for f in $(ls "$DIR"/prop*.ltl | sort -V); do
     name=$(basename "$f" .ltl)
     log="$OUT/logs/$name.log"
     memf="$OUT/logs/$name.mem"
-    ce="$OUT/contre_exemples/ce_$name.gcf"
     t0=$(now)
     if [ "$MODE" = "complet" ]; then
-        run_mem "$memf" etf2lts-seq -v --ltl="${LTL_DIR:-$DIR}/$name.ltl" --strategy=scc --state=table --trace="$ce" "$ETF" > "$log" 2>&1
+        run_mem "$memf" etf2lts-seq -v --ltl="${LTL_DIR:-$DIR}/$name.ltl" --strategy=scc --state=table "$ETF" > "$log" 2>&1
     else
-        run_mem "$memf" pnml2lts-seq -v --ltl="$f" --strategy=scc --state=table --trace="$ce" "$MODEL" > "$log" 2>&1
+        run_mem "$memf" pnml2lts-seq -v --ltl="$f" --strategy=scc --state=table "$MODEL" > "$log" 2>&1
     fi
     t1=$(now)
     if grep -qi "accepting cycle found" "$log"; then
-        res="NOT VERIFIED (counterexample: $ce)"; ko=$((ko+1))
+        res="NOT VERIFIED"; ko=$((ko+1))
     elif grep -qiE "empty product|no accepting cycle" "$log"; then
-        res="VERIFIED"; ok=$((ok+1)); rm -f "$ce"
+        res="VERIFIED"; ok=$((ok+1))
     elif grep -qi "property is TRUE" "$log"; then
         # empty Büchi automaton for the negation: formula is always true,
         # LTSmin concludes without exploring the model
-        res="VERIFIED (tautology, no exploration)"; ok=$((ok+1)); rm -f "$ce"
+        res="VERIFIED (tautology, no exploration)"; ok=$((ok+1))
     elif grep -qi "property is FALSE" "$log"; then
         res="NOT VERIFIED (unsatisfiable formula, no exploration)"; ko=$((ko+1))
     else

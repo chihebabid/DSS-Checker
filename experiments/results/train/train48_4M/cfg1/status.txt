@@ -1,0 +1,8 @@
+m1 DSS FAIL: exit 134 after 174 s, 0/20 verdicts (bad_alloc)
+m1 LTSmin onthefly: 10 truncated at 2^24
+m1 LTSmin complet: only /20 results
+m2 DSS FAIL: exit 134 after 174 s, 0/20 verdicts (bad_alloc)
+m2 LTSmin onthefly: 10 truncated at 2^24
+m2 LTSmin complet: only /20 results
+m3 DSS FAIL: exit 134 after 174 s, 0/20 verdicts (bad_alloc)
+m3 LTSmin onthefly: 10 truncated at 2^24

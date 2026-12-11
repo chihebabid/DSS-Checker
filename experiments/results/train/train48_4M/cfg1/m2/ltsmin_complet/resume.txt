@@ -1,0 +1,3 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train48/train48_4M/cfg1/train48.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train48/train48_4M/train48_4M_m2_props | Mode: complet | 2026-12-09 14:09:41
+
+ERROR: state space construction failed (see resultats/train48_train48_4M_m2_props_complet/logs/construction.log)
