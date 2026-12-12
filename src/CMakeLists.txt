@@ -91,11 +91,22 @@ target_link_libraries(distributedstatespace
 )
 
 # jemalloc replaces the malloc of glibc: the construction frees many small allocations (metastates merged on the fly,
-# source products), which fragments the heap of glibc and makes it slow (malloc_consolidate)
-find_library(JEMALLOC_LIBRARY jemalloc)
-if (JEMALLOC_LIBRARY)
-    message(STATUS "Found jemalloc: ${JEMALLOC_LIBRARY}")
-    target_link_libraries(distributedstatespace ${JEMALLOC_LIBRARY})
+# source products), which fragments the heap of glibc and makes it slow (malloc_consolidate). Measured (Debug build):
+# jemalloc builds 21-34% faster, for a 3-11% higher memory peak (size classes). -DUSE_JEMALLOC=OFF uses glibc's malloc
+option(USE_JEMALLOC "Link jemalloc as the memory allocator (faster construction, slightly higher memory peak)" ON)
+if (USE_JEMALLOC)
+    # A cached path may be stale (e.g. libjemalloc-dev uninstalled): look it up again
+    if (JEMALLOC_LIBRARY AND NOT EXISTS "${JEMALLOC_LIBRARY}")
+        unset(JEMALLOC_LIBRARY CACHE)
+    endif ()
+    # libjemalloc.so.2: the runtime package alone has no unversioned libjemalloc.so
+    find_library(JEMALLOC_LIBRARY NAMES jemalloc libjemalloc.so.2)
+    if (JEMALLOC_LIBRARY)
+        message(STATUS "Allocator: jemalloc (${JEMALLOC_LIBRARY})")
+        target_link_libraries(distributedstatespace ${JEMALLOC_LIBRARY})
+    else ()
+        message(WARNING "jemalloc not found: the malloc of glibc is used (slower construction)")
+    endif ()
 else ()
-    message(WARNING "jemalloc not found: the malloc of glibc is used (slower construction)")
+    message(STATUS "Allocator: glibc malloc (USE_JEMALLOC=OFF)")
 endif ()

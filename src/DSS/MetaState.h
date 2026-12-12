@@ -104,7 +104,7 @@ public:
     [[nodiscard]] uint32_t getId() const;
     void setIdModule(const size_t id) { m_id_module = id;}
     [[nodiscard]] size_t getIdModule() const { return m_id_module;}
-    // Closed: all its sync arcs have been built (its frame is done, see DSSBuilder::buildInitialMS()). Only the
+    // Closed: all its sync arcs have been built (its frame has been expanded, see DSSBuilder::buildInitialMS()). Only the
     // closed metastates are merged by a reduction during the construction (see ModuleSS::reduceDuringConstruction())
     [[nodiscard]] bool isClosed() const { return m_closed; }
     void setClosed() { m_closed = true; }

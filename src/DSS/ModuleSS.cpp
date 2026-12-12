@@ -144,8 +144,12 @@ size_t ModuleSS::removeMerged(vector<MetaState *> *garbage) {
     std::erase_if(m_metastates, [this](const MetaState *ms) { return !contains(ms); });
     std::erase_if(m_name_index, [this](const auto &entry) { return !contains(entry.second); });
     std::erase_if(m_complete_index, [this](const auto &entry) { return !contains(entry.second); });
+    // Arcs redirected to the representatives: equal arcs are removed right away
     for (const auto ms: m_metastates) {
-        for (auto &arc: ms->getSyncSucc()) arc.setDestination(arc.getDestination()->getRepresentative());
+        const auto &arcs {ms->getSyncSucc()};
+        if (std::any_of(arcs.begin(), arcs.end(), [](const ArcSync &arc) {
+            return arc.getDestination()->getRepresentative() != arc.getDestination();
+        })) ms->compactSyncArcs();
     }
     return std::exchange(m_merged_count, 0);
 }
@@ -258,8 +262,19 @@ size_t ModuleSS::reduceByBisimulation() {
         if (!representative[block[i]]) representative[block[i]] = m_metastates[i];
     }
     // Redirect the arcs to the representatives
+    std::vector<bool> redirected(n, false);
     for (uint32_t i {}; i < n; ++i) {
-        for (auto &arc: m_metastates[i]->getSyncSucc()) arc.setDestination(representative[block[destination(arc)]]);
+        for (auto &arc: m_metastates[i]->getSyncSucc()) {
+            MetaState *target {representative[block[destination(arc)]]};
+            if (target != arc.getDestination()) {
+                arc.setDestination(target);
+                redirected[i] = true;
+            }
+        }
+    }
+    // Equal arcs are removed right away (only from the kept metastates: the merged ones lose their arcs)
+    for (uint32_t i {}; i < n; ++i) {
+        if (redirected[i] && representative[block[i]] == m_metastates[i]) m_metastates[i]->compactSyncArcs();
     }
     // Merge the other metastates into their representative. They stay alive (destroyed by the caller), but they lose
     // their arcs and leave the module

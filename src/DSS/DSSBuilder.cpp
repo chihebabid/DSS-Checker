@@ -9,6 +9,7 @@
 #include <iostream>
 #include <map>
 #include <set>
+#include <deque>
 #include <random>
 #include <sstream>
 #include <memory>
@@ -82,48 +83,21 @@ void DSSBuilder::buildInitialMS() {
         m_dss[module]->setInitialState(productscc, *list_metastates[module]->getListMarkings()[0]);
     }
 
-    // Depth-first search on the products of metastates. A frame is expanded (its enabled fusions are fired) when
-    // it reaches the top of the stack, and stays there until all the frames pushed after it are done: then all the
-    // metastates reachable from it have been built, and those that can be merged have been (post-order), so that
-    // its metastates can be merged on the fly with equivalent ones.
+    // Breadth-first search on the products of metastates (a frame: the metastates of one product, one per module).
+    // A frame is popped, then expanded (its enabled fusions are fired): the arcs of its metastates are then complete,
+    // since no other frame adds arcs to them, so that they are closed right away and may be merged on the fly. Only
+    // the frames not expanded yet, whose metastates have no arc, wait in the queue. Compared with a depth-first search
+    // keeping the expanded frames until post-order, the queue holds fewer frames (train24 4M cfg2: 74k against 388k)
+    // and the source products of the arcs are freed as soon as the frame is expanded.
     // The enabled fusions (and the products of markings enabling them) are only computed when a frame is
-    // expanded, and freed once fired: the stack does not keep them for all the pending products
-    struct Frame {
-        vector<MetaState *> metastates;
-        bool expanded {false};
-    };
+    // expanded, and freed once fired
     vector<RElement_dss> list_fusions;
-    vector<Frame> stack_frames;
-    stack_frames.push_back({std::move(list_metastates)});
+    std::deque<vector<MetaState *>> queue_frames;
+    queue_frames.push_back(std::move(list_metastates));
 
-    while (!stack_frames.empty()) {
-        if (stack_frames.back().expanded) {
-            // Post-order. A metastate is in a single frame: its arcs, all added when the frame was expanded, are
-            // complete. Its sync-closure can be computed (it only needs its arcs and the SCCs of the metastates of
-            // the frame), then its arcs compacted (the other components of their source products are no longer
-            // needed), which lowers the memory peak. Then on the fly reduction of the metastates of the frame
-            const auto &metastates {stack_frames.back().metastates};
-            for (size_t module {}; module < metastates.size(); ++module) {
-                m_dss[module]->computeSyncClosedSCC(metastates[module]);
-            }
-            for (const auto ms: metastates) {
-                ms->compactSyncArcs();
-                ms->setClosed();
-            }
-            if (m_reduction) {
-                for (size_t module {}; module < metastates.size(); ++module) {
-                    m_dss[module]->mergeIfEquivalent(metastates[module]);
-                }
-                // The metastates of the frame may be destroyed: the frame is popped right after
-                for (size_t module {}; module < metastates.size(); ++module) {
-                    m_dss[module]->reduceDuringConstruction();
-                }
-            }
-            stack_frames.pop_back();
-            continue;
-        }
-        stack_frames.back().expanded = true;
-        vector<MetaState *> source_metastates {stack_frames.back().metastates}; // copy: the stack may grow
+    while (!queue_frames.empty()) {
+        vector<MetaState *> source_metastates {std::move(queue_frames.front())};
+        queue_frames.pop_front();
         list_fusions.clear();
         m_petri->extractEnabledFusionReduced(source_metastates, list_fusions);
         for (const auto &elt: list_fusions) {
@@ -224,10 +198,28 @@ void DSSBuilder::buildInitialMS() {
                     delete computed[module]; // Its local graph is kept
                 }
 
-                if (!exist) stack_frames.push_back({std::move(list_dest_metastates)});
+                if (!exist) queue_frames.push_back(std::move(list_dest_metastates));
             }
         }
         for (const auto &elt: list_fusions) ModularPetriNet::freeGlobalStates(elt.m_gs);
+        // The arcs of the metastates of the frame are complete: sync-closure (it only needs these arcs and the SCCs
+        // of the metastates of the frame), then the arcs are compacted and the source products freed
+        for (size_t module {}; module < source_metastates.size(); ++module) {
+            m_dss[module]->computeSyncClosedSCC(source_metastates[module]);
+        }
+        for (const auto ms: source_metastates) {
+            ms->compactSyncArcs();
+            ms->setClosed();
+        }
+        if (m_reduction) {
+            for (size_t module {}; module < source_metastates.size(); ++module) {
+                m_dss[module]->mergeIfEquivalent(source_metastates[module]);
+            }
+            // The metastates of the frame may be destroyed: they are no longer referenced
+            for (size_t module {}; module < source_metastates.size(); ++module) {
+                m_dss[module]->reduceDuringConstruction();
+            }
+        }
     }
     // Metastates built (including the ones merged and destroyed during the construction), and the ones still alive,
     // before the final reduction merges some of them
