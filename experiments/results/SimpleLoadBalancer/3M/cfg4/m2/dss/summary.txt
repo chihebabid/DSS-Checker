@@ -1,0 +1,45 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/3M/cfg4/SimpleLoadBal2_A4_3M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/3M/action/simpleloadbal2_3M_act_m2.ltl
+Log        : mc_SimpleLoadBal2_A4_3M_simpleloadbal2_3M_act_m2_20261212_234444.log
+Running...
+
+==============================================================================
+DSS construction : 63394 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |        2977 |       6327 |     165389 |       3350 |         6327 |            34 |           14
+       1 |        2977 |       6327 |     165389 |       3350 |         6327 |            34 |           14
+       2 |       13264 |    1169580 |    2968008 |    2589804 |      1169580 |       1169580 |        13264
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |       19218 |    1182234 |    3298786 |    2596504 |      1182234 |       1169648 |        13292
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 211356 meta-states built, 192138 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     1       VERIFIED   4.08551        []<>client_send_2 -> []<>lb_receive_client_2
+1     1       VERIFIED   4.91753        <>[]!lb_receive_client_2 -> <>[]!client_receive_2
+2     1       VIOLATED   10.1162        [](lb_receive_client_2 -> (lb_receive_client_2 U (!lb_rec...
+3     1       VERIFIED   0.035223       <>client_receive_2 -> <>lb_receive_client_2
+4     1       VERIFIED   9.3e-05        !client_receive_2 W (lb_receive_client_2 || client_send_2)
+5     1       VERIFIED   4.1e-05        !lb_receive_client_2 W client_send_2
+6     1       VERIFIED   4.15898        []<>client_receive_2 -> []<>client_send_2
+7     1       VERIFIED   4.83528        <>[]!client_receive_2 -> <>[]!lb_receive_client_2
+8     1       VIOLATED   7.09687        [](client_receive_2 -> (client_receive_2 U (!client_recei...
+9     1       VERIFIED   8.3e-05        <>client_receive_2 -> <>client_send_2
+10    1       VIOLATED   0.013611       []<>client_send_2
+11    1       VIOLATED   0.000397       <>lb_receive_client_2
+12    1       VIOLATED   0.755801       []!client_receive_2
+13    1       VIOLATED   1.72604        <>[]!lb_receive_client_2
+14    1       VIOLATED   9.8e-05        !lb_receive_client_2 U client_send_2
+15    1       VIOLATED   0.706322       !lb_receive_client_2 W client_receive_2
+16    1       VIOLATED   0.593677       [](client_receive_2 -> <>client_send_2)
+17    1       VIOLATED   0.761381       [](client_receive_2 -> <>(client_send_2 || lb_receive_cli...
+18    1       VIOLATED   0.014467       []<>(client_receive_2 || client_send_2)
+19    1       VIOLATED   0.001691       <>client_send_2 -> <>client_receive_2
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 8  |  violated: 12  |  skipped: 0
+Total verification time: 39.8193 s

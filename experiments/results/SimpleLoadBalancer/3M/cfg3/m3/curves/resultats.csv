@@ -1,0 +1,41 @@
+cas,propriete,module,formule,dss_temps_s,dss_verdict,ltsmin_temps_s,ltsmin_verdict,ltsmin_etats,ltsmin_arcs,ltsmin_mem_mo,dss_construction_s,ltsmin_construction_s,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,dss_local_graphs,ltsmin_full_states,ltsmin_full_arcs
+SLB2-3M-A3-m3 (LTSmin onthefly),1,2,[](lb_no_balance_9 -> <>lb_route_to_1_5),7.30178,verifiee,0.151,verifiee,27476,127820,212.8,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),2,2,!lb_no_balance_8 W (server_notify_2 || lb_no_balance_2),0.728892,verifiee,0.079,verifiee,11042,45923,140.1,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),3,2,[](lb_no_balance_9 -> (lb_no_balance_9 U (!lb_no_balance_9 W lb_no_balance_8))),7.21117,verifiee,0.159,verifiee,27476,127820,212.6,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),4,2,<>[]!server_process_2 -> <>[]!lb_balance_to_1_5,5.25756,violee,0.077,violee,6939,29015,139.3,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),5,2,<>[]!lb_no_balance_9,7.29678,verifiee,0.146,verifiee,27476,127820,212.5,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),6,2,!lb_balance_to_1_5 W lb_receive_client_1,0.067998,verifiee,0.049,verifiee,4112,16877,100.2,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),7,2,[]!lb_no_balance_9,7.22367,verifiee,0.156,verifiee,27476,127820,212.6,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),8,2,[]<>lb_route_to_1_1 -> []<>client_receive_1,7.83773,verifiee,0.269,verifiee,55192,357756,317.4,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),9,2,!lb_route_to_1_6 W (lb_no_balance_6 || lb_idle_receive_notification_5),4.38787,verifiee,0.162,verifiee,24020,109232,198.4,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),10,2,[](lb_route_to_1_2 -> (lb_route_to_1_2 U (!lb_route_to_1_2 W lb_receive_client_1))),8.17758,verifiee,0.331,verifiee,69900,422616,370.4,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),11,2,[]<>lb_route_to_1_6,0.000744,violee,0.028,violee,10,33,70.5,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),12,2,<>server_notify_2,0.000236,violee,0.027,violee,9,28,64.0,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),13,2,[]!lb_route_to_1_6,10.7259,violee,0.067,violee,4319,20601,129.4,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),14,2,<>[]!server_process_2,0.001465,violee,0.031,violee,199,889,76.3,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),15,2,!lb_idle_receive_notification_5 U lb_route_to_1_5,0.000269,violee,0.032,violee,9,28,63.9,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),16,2,!server_notify_1 W lb_no_balance_1,0.000842,violee,0.028,violee,14,43,70.7,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),17,2,[]<>lb_balancing_receive_notification_3 -> []<>lb_idle_receive_notification_5,0.628112,violee,0.05,violee,1777,8198,102.4,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),18,2,<>[]!lb_route_to_1_15 -> <>[]!lb_route_to_2_4,1.14349,violee,0.04,violee,302,1320,78.3,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),19,2,[](lb_route_to_1_1 -> (lb_route_to_1_1 U (!lb_route_to_1_1 W lb_no_balance_5))),0.022514,violee,0.034,violee,81,287,73.1,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin onthefly),20,2,<>lb_balancing_receive_notification_5 -> <>lb_idle_receive_notification_2,0.831227,violee,0.039,violee,221,928,76.5,11.462,,9022,553895,1399386,1210608,553895,549399,6574,,
+SLB2-3M-A3-m3 (LTSmin complet),1,2,[](lb_no_balance_9 -> <>lb_route_to_1_5),7.30178,verifiee,0.222,verifiee,27476,127820,244.2,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),2,2,!lb_no_balance_8 W (server_notify_2 || lb_no_balance_2),0.728892,verifiee,0.117,verifiee,11042,45923,171.6,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),3,2,[](lb_no_balance_9 -> (lb_no_balance_9 U (!lb_no_balance_9 W lb_no_balance_8))),7.21117,verifiee,0.233,verifiee,27476,127820,244.0,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),4,2,<>[]!server_process_2 -> <>[]!lb_balance_to_1_5,5.25756,violee,0.107,violee,6939,29015,171.2,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),5,2,<>[]!lb_no_balance_9,7.29678,verifiee,0.222,verifiee,27476,127820,244.1,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),6,2,!lb_balance_to_1_5 W lb_receive_client_1,0.067998,verifiee,0.07,verifiee,4112,16877,131.8,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),7,2,[]!lb_no_balance_9,7.22367,verifiee,0.247,verifiee,27476,127820,244.0,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),8,2,[]<>lb_route_to_1_1 -> []<>client_receive_1,7.83773,verifiee,0.404,verifiee,55192,357756,349.1,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),9,2,!lb_route_to_1_6 W (lb_no_balance_6 || lb_idle_receive_notification_5),4.38787,verifiee,0.204,verifiee,24020,109232,230.3,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),10,2,[](lb_route_to_1_2 -> (lb_route_to_1_2 U (!lb_route_to_1_2 W lb_receive_client_1))),8.17758,verifiee,0.459,verifiee,69900,422616,402.3,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),11,2,[]<>lb_route_to_1_6,0.000744,violee,0.042,violee,10,33,102.0,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),12,2,<>server_notify_2,0.000236,violee,0.039,violee,9,28,95.6,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),13,2,[]!lb_route_to_1_6,10.7259,violee,0.083,violee,4319,20601,161.1,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),14,2,<>[]!server_process_2,0.001465,violee,0.058,violee,199,889,107.9,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),15,2,!lb_idle_receive_notification_5 U lb_route_to_1_5,0.000269,violee,0.039,violee,9,28,95.6,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),16,2,!server_notify_1 W lb_no_balance_1,0.000842,violee,0.048,violee,14,43,102.2,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),17,2,[]<>lb_balancing_receive_notification_3 -> []<>lb_idle_receive_notification_5,0.628112,violee,0.07,violee,1777,8198,134.1,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),18,2,<>[]!lb_route_to_1_15 -> <>[]!lb_route_to_2_4,1.14349,violee,0.046,violee,302,1320,109.9,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),19,2,[](lb_route_to_1_1 -> (lb_route_to_1_1 U (!lb_route_to_1_1 W lb_no_balance_5))),0.022514,violee,0.046,violee,81,287,104.8,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820
+SLB2-3M-A3-m3 (LTSmin complet),20,2,<>lb_balancing_receive_notification_5 -> <>lb_idle_receive_notification_2,0.831227,violee,0.049,violee,221,928,108.1,11.462,1.191,9022,553895,1399386,1210608,553895,549399,6574,27476,127820

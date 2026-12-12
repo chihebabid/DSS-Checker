@@ -1,0 +1,1 @@
+[](client_receive_2 -> (client_receive_2 U (!client_receive_2 W lb_receive_client_2)))
