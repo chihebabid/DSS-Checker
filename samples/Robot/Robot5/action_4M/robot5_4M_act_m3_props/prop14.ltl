@@ -1,0 +1,1 @@
+!(action == "p_start") U (action == "p_sop")

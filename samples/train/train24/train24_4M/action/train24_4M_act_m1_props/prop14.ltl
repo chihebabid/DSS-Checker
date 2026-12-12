@@ -1,0 +1,1 @@
+[]((action == "t6_to_7") -> ((action == "t6_to_7") U (!(action == "t6_to_7") W (action == "t4_to_5"))))

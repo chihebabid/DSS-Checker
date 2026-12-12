@@ -1,0 +1,1 @@
+[]((action == "OtherProcess_9_10_4") -> ((action == "OtherProcess_9_10_4") U (!(action == "OtherProcess_9_10_4") W (action == "OtherProcess_10_4_6"))))

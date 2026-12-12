@@ -144,10 +144,13 @@ size_t ModuleSS::removeMerged(vector<MetaState *> *garbage) {
     std::erase_if(m_metastates, [this](const MetaState *ms) { return !contains(ms); });
     std::erase_if(m_name_index, [this](const auto &entry) { return !contains(entry.second); });
     std::erase_if(m_complete_index, [this](const auto &entry) { return !contains(entry.second); });
-    // Arcs redirected to the representatives: equal arcs are removed right away
+    // Arcs redirected to the representatives: equal arcs of the closed metastates are removed right away. An open
+    // metastate keeps its arcs as they are (its source products are still needed by its sync-closure)
     for (const auto ms: m_metastates) {
-        const auto &arcs {ms->getSyncSucc()};
-        if (std::any_of(arcs.begin(), arcs.end(), [](const ArcSync &arc) {
+        auto &arcs {ms->getSyncSucc()};
+        if (!ms->isClosed()) {
+            for (auto &arc: arcs) arc.setDestination(arc.getDestination()->getRepresentative());
+        } else if (std::any_of(arcs.begin(), arcs.end(), [](const ArcSync &arc) {
             return arc.getDestination()->getRepresentative() != arc.getDestination();
         })) ms->compactSyncArcs();
     }
@@ -274,7 +277,7 @@ size_t ModuleSS::reduceByBisimulation() {
     }
     // Equal arcs are removed right away (only from the kept metastates: the merged ones lose their arcs)
     for (uint32_t i {}; i < n; ++i) {
-        if (redirected[i] && representative[block[i]] == m_metastates[i]) m_metastates[i]->compactSyncArcs();
+        if (redirected[i] && representative[block[i]] == m_metastates[i] && m_metastates[i]->isClosed()) m_metastates[i]->compactSyncArcs();
     }
     // Merge the other metastates into their representative. They stay alive (destroyed by the caller), but they lose
     // their arcs and leave the module

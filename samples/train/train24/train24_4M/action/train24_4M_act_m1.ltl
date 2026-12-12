@@ -1,0 +1,20 @@
+[]<>t3_to_4
+<>t8_to_9
+!t4_to_5 W t3_to_4
+[](t5_to_6 -> <>t2_to_3)
+[]<>t8_to_9 -> []<>t4_to_5
+<>[]!t4_to_5 -> <>[]!t2_to_3
+[](t8_to_9 -> (t8_to_9 U (!t8_to_9 W t7_to_8)))
+<>t4_to_5 -> <>t8_to_9
+[](t1_to_2 -> <>(t4_to_5 || t8_to_9))
+!t4_to_5 W (t3_to_4 || t7_to_8)
+[]!t7_to_8
+<>[]!t2_to_3
+!t4_to_5 U t5_to_6
+[](t6_to_7 -> (t6_to_7 U (!t6_to_7 W t4_to_5)))
+!t7_to_8 W t5_to_6
+!t6_to_7 W (t3_to_4 || t5_to_6)
+[]!t4_to_5
+<>[]!t3_to_4
+!t7_to_8 U t2_to_3
+[](t8_to_9 -> (t8_to_9 U (!t8_to_9 W t1_to_2)))

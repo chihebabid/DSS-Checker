@@ -1,0 +1,1 @@
+[]((action == "FF1a_2") -> ((action == "FF1a_2") U (!(action == "FF1a_2") W (action == "FF2a_2"))))

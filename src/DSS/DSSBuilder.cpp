@@ -9,7 +9,6 @@
 #include <iostream>
 #include <map>
 #include <set>
-#include <deque>
 #include <random>
 #include <sstream>
 #include <memory>
@@ -83,21 +82,49 @@ void DSSBuilder::buildInitialMS() {
         m_dss[module]->setInitialState(productscc, *list_metastates[module]->getListMarkings()[0]);
     }
 
-    // Breadth-first search on the products of metastates (a frame: the metastates of one product, one per module).
-    // A frame is popped, then expanded (its enabled fusions are fired): the arcs of its metastates are then complete,
-    // since no other frame adds arcs to them, so that they are closed right away and may be merged on the fly. Only
-    // the frames not expanded yet, whose metastates have no arc, wait in the queue. Compared with a depth-first search
-    // keeping the expanded frames until post-order, the queue holds fewer frames (train24 4M cfg2: 74k against 388k)
-    // and the source products of the arcs are freed as soon as the frame is expanded.
+    // Depth-first search on the products of metastates. A frame is expanded (its enabled fusions are fired) when
+    // it reaches the top of the stack, and stays there until all the frames pushed after it are done: then all the
+    // metastates reachable from it have been built, and those that can be merged have been (post-order), so that
+    // its metastates can be merged on the fly with equivalent ones.
+    // The sync-closure of the metastates of a frame only needs their arcs and the SCCs of the metastates of the frame:
+    // it is computed right after the expansion, and the source products are then freed (arcs compacted), instead of
+    // staying on the stack until post-order. On tring10 cfg1, closing and merging only in post-order keeps the memory
+    // 2-2.5x lower than a breadth-first search, which closes a metastate before its successors are built.
     // The enabled fusions (and the products of markings enabling them) are only computed when a frame is
-    // expanded, and freed once fired
+    // expanded, and freed once fired: the stack does not keep them for all the pending products
+    struct Frame {
+        vector<MetaState *> metastates;
+        bool expanded {false};
+    };
     vector<RElement_dss> list_fusions;
-    std::deque<vector<MetaState *>> queue_frames;
-    queue_frames.push_back(std::move(list_metastates));
+    vector<Frame> stack_frames;
+    stack_frames.push_back({std::move(list_metastates)});
 
-    while (!queue_frames.empty()) {
-        vector<MetaState *> source_metastates {std::move(queue_frames.front())};
-        queue_frames.pop_front();
+    while (!stack_frames.empty()) {
+        if (stack_frames.back().expanded) {
+            // Post-order: the metastates reachable from the frame are closed, and merged when they could be, so
+            // that the metastates of the frame can be merged on the fly with equivalent ones (their sync-closure has
+            // been computed when the frame was expanded). Their arcs are compacted again, since their destinations
+            // may have been merged since
+            const auto &metastates {stack_frames.back().metastates};
+            for (const auto ms: metastates) {
+                ms->compactSyncArcs();
+                ms->setClosed();
+            }
+            if (m_reduction) {
+                for (size_t module {}; module < metastates.size(); ++module) {
+                    m_dss[module]->mergeIfEquivalent(metastates[module]);
+                }
+                // The metastates of the frame may be destroyed: the frame is popped right after
+                for (size_t module {}; module < metastates.size(); ++module) {
+                    m_dss[module]->reduceDuringConstruction();
+                }
+            }
+            stack_frames.pop_back();
+            continue;
+        }
+        stack_frames.back().expanded = true;
+        vector<MetaState *> source_metastates {stack_frames.back().metastates}; // copy: the stack may grow
         list_fusions.clear();
         m_petri->extractEnabledFusionReduced(source_metastates, list_fusions);
         for (const auto &elt: list_fusions) {
@@ -198,28 +225,16 @@ void DSSBuilder::buildInitialMS() {
                     delete computed[module]; // Its local graph is kept
                 }
 
-                if (!exist) queue_frames.push_back(std::move(list_dest_metastates));
+                if (!exist) stack_frames.push_back({std::move(list_dest_metastates)});
             }
         }
         for (const auto &elt: list_fusions) ModularPetriNet::freeGlobalStates(elt.m_gs);
-        // The arcs of the metastates of the frame are complete: sync-closure (it only needs these arcs and the SCCs
-        // of the metastates of the frame), then the arcs are compacted and the source products freed
+        // The arcs of the metastates of the frame are complete: their sync-closure only needs them and the SCCs of the
+        // metastates of the frame, so it is computed now, and the source products freed (arcs compacted)
         for (size_t module {}; module < source_metastates.size(); ++module) {
             m_dss[module]->computeSyncClosedSCC(source_metastates[module]);
         }
-        for (const auto ms: source_metastates) {
-            ms->compactSyncArcs();
-            ms->setClosed();
-        }
-        if (m_reduction) {
-            for (size_t module {}; module < source_metastates.size(); ++module) {
-                m_dss[module]->mergeIfEquivalent(source_metastates[module]);
-            }
-            // The metastates of the frame may be destroyed: they are no longer referenced
-            for (size_t module {}; module < source_metastates.size(); ++module) {
-                m_dss[module]->reduceDuringConstruction();
-            }
-        }
+        for (const auto ms: source_metastates) ms->compactSyncArcs();
     }
     // Metastates built (including the ones merged and destroyed during the construction), and the ones still alive,
     // before the final reduction merges some of them
@@ -321,7 +336,7 @@ void DSSBuilder::writeDot(std::ostream &myfile, vector<SyncLoop> *loops) {
             for (const auto &arc: ms->getSyncSucc()) { // Build output edges of Metastate ms
                 MetaState *ms_dest = arc.getDestination();
                 const string destCluster {"cluster" + getProductSCCName(ms_dest->getProductSCCName()) + std::to_string(module)};
-                const string label {"(" + getSourceProductName(arc, module) + "," + arc.getFusion()->getName() + ")"};
+                const string label {"(" + getSourceProductName(ms, arc, module) + "," + arc.getFusion()->getName() + ")"};
                 if (destCluster == sourceCluster) {
                     // Graphviz cannot draw an edge from a cluster to itself: the loop goes through
                     // a helper node outside the metastate, which carries the label.
@@ -450,10 +465,28 @@ string DSSBuilder::getProductSCCName(const ProductSCC *pss) {
     return res;
 }
 
-string DSSBuilder::getSourceProductName(const ArcSync &arc, const int module) {
-    // Only the component of the module of the arc is kept
-    const auto scc {arc.getSourceSCC()};
-    return scc ? m_petri->getModule(module)->getSCCName(scc) : "-";
+string DSSBuilder::getSourceProductName(MetaState *ms, const ArcSync &arc, const int module) {
+    // Only the component of the module: the SCCs of ms from which the transition of the module leads to the initial
+    // SCC of the destination (recomputed: the arc does not store them)
+    if (!arc.isSynchronised()) return "-";
+    PetriNet *petri {m_petri->getModule(module)};
+    Transition *t {arc.getFusion()->getTransitionOfModule(module)};
+    if (!t) return "?";
+    MetaState *dest_ms {arc.getDestination()};
+    string res;
+    std::set<const SCC *> seen;
+    for (const auto marking: ms->getListMarkings()) {
+        if (seen.count(marking->getSCCContainer())) continue;
+        petri->setMarking(marking);
+        if (!t->isLocallyFirable()) continue;
+        t->fire();
+        const Marking reached {petri->getMarking()};
+        const Marking *dest {dest_ms->existMarking(&reached)};
+        if (!dest || dest->getSCCContainer() != dest_ms->getInitialSCC()) continue;
+        seen.insert(marking->getSCCContainer());
+        res += (seen.size() == 1 ? "" : "|") + petri->getSCCName(marking->getSCCContainer());
+    }
+    return seen.empty() ? "?" : res;
 }
 
 DSSBuilder::Stats DSSBuilder::computeStats() {

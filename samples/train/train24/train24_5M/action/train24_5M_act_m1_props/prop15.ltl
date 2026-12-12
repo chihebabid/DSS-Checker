@@ -1,0 +1,1 @@
+!(action == "t7_to_8") W ((action == "t1_to_2") || (action == "t2_to_3"))

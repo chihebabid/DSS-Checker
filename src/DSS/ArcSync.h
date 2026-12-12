@@ -9,41 +9,39 @@
 #define ARCSYNC_H_
 
 #include <cstdint>
+#include <utility>
 
 class MetaState;
-class SCC;
 class TransitionFusionSet;
 
 /*
- * A synchronisation arc leaving a metastate, stored by value in the arcs of that metastate
- * It only keeps the component of the module of its metastate in its source product:
- * the full source product is kept by the metastate until its arcs are compacted (see MetaState::getSourceProducts()).
+ * A synchronisation arc leaving a metastate, stored by value in the arcs of that metastate: its fusion and its
+ * destination (16 bytes). Its source SCCs are not stored: they are the SCCs of the markings of the metastate from which
+ * the transition of the module in the fusion leads to the initial SCC of the destination (see DSSKripke). The full
+ * source products are kept by the metastate until its arcs are compacted (see MetaState::getSourceProducts()).
  */
 class ArcSync {
 public:
-    // source_scc: SCC of the module in the source product; any: the module is not synchronised on the fusion (the
-    // component is "-")
-    ArcSync(TransitionFusionSet *fusion, MetaState *destination, SCC *source_scc, bool any)
-        : m_source {reinterpret_cast<std::uintptr_t>(source_scc) | static_cast<std::uintptr_t>(any)},
-          m_fusion {fusion}, m_destination {destination} {}
+    // any: the module is not synchronised on the fusion (its component in the source product is "-")
+    ArcSync(TransitionFusionSet *fusion, MetaState *destination, bool any)
+        : m_fusion {reinterpret_cast<std::uintptr_t>(fusion) | static_cast<std::uintptr_t>(any)},
+          m_destination {destination} {}
 
-    [[nodiscard]] TransitionFusionSet *getFusion() const { return m_fusion; }
+    [[nodiscard]] TransitionFusionSet *getFusion() const {
+        return reinterpret_cast<TransitionFusionSet *>(m_fusion & ~std::uintptr_t {1});
+    }
 
     [[nodiscard]] MetaState *getDestination() const { return m_destination; }
 
     void setDestination(MetaState *destination) { m_destination = destination; }
 
-    // True if the module of the metastate of the arc is synchronised on its fusion. If not, its component in the
-    // source product is "any": it stands for any SCC of the metastate
-    [[nodiscard]] bool isSynchronised() const { return !(m_source & 1); }
+    // True if the module of the metastate of the arc is synchronised on its fusion
+    [[nodiscard]] bool isSynchronised() const { return !(m_fusion & 1); }
 
-    // SCC of the module of the metastate in the source product, nullptr if the module is not synchronised
-    [[nodiscard]] SCC *getSourceSCC() const {
-        return isSynchronised() ? reinterpret_cast<SCC *>(m_source) : nullptr;
-    }
+    // Key of the arc: two arcs of a metastate with the same key are equal
+    [[nodiscard]] std::pair<std::uintptr_t, MetaState *> key() const { return {m_fusion, m_destination}; }
 private:
-    std::uintptr_t m_source; // SCC pointer; its lowest bit (always 0, SCCs being aligned) is set for "any"
-    TransitionFusionSet *m_fusion;
+    std::uintptr_t m_fusion; // Fusion pointer; its lowest bit (always 0, fusions being aligned) is set for "any"
     MetaState *m_destination;
 };
 

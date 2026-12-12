@@ -1,0 +1,1 @@
+!(action == "p_moved") W ((action == "p_started") || (action == "p_relSC"))

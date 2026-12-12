@@ -1,0 +1,1 @@
+!(action == "MainProcess_3") W ((action == "OtherProcess_1_3_4") || (action == "OtherProcess_2_2_5"))

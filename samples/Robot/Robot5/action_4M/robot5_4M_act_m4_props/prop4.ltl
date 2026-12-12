@@ -1,0 +1,1 @@
+[]((action == "r_end_move") -> <>((action == "r_stops") || (action == "p_relSC")))

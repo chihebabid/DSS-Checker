@@ -1,0 +1,97 @@
+Module : 5
+Places
+  Marquage : 10;
+   r_stopped
+End
+Transitions
+   r_starts,r_stops;
+End
+Input
+   r_starts [ r_stopped ]
+End
+Output
+   r_stops [ r_stopped ]
+End
+Places
+  Marquage : 0;
+   initialized
+End
+Transitions
+   r_starts,p_started;
+End
+Input
+   p_started [ initialized ]
+End
+Output
+   r_starts [ initialized ]
+End
+Places
+  Marquage : 0;
+   off
+End
+Transitions
+   r_stops,p_sop;
+End
+Input
+   r_stops [ off ]
+End
+Output
+   p_sop [ off ]
+End
+Places
+  Marquage : 11;
+   p_i1
+  Marquage : 0;
+   initialize,p_i2
+End
+Transitions
+   r_starts,p_sop,p_started,p_start;
+End
+Input
+   r_starts [ initialize ]
+   p_started [ p_i2 ]
+   p_start [ p_i1 ]
+End
+Output
+   p_sop [ p_i1 ]
+   p_start [ p_i2 ]
+   p_start [ initialize ]
+End
+Places
+  Marquage : 10;
+   access
+  Marquage : 0;
+   move,moved,p_m,p_rdy,p_rel,r_active,r_moving,rp_sc
+End
+Transitions
+   r_starts,r_stops,p_sop,p_started,r_begin_move,r_end_move,p_intoSC,p_relSC,p_move,p_moved;
+End
+Input
+   r_stops [ r_active ]
+   p_sop [ p_rdy ]
+   r_begin_move [ move ]
+   r_begin_move [ r_active ]
+   r_end_move [ r_moving ]
+   p_intoSC [ p_rdy ]
+   p_intoSC [ access ]
+   p_relSC [ p_rel ]
+   p_move [ rp_sc ]
+   p_moved [ moved ]
+   p_moved [ p_m ]
+End
+Output
+   r_starts [ r_active ]
+   p_started [ p_rdy ]
+   r_begin_move [ r_moving ]
+   r_end_move [ moved ]
+   r_end_move [ r_active ]
+   p_intoSC [ rp_sc ]
+   p_relSC [ access ]
+   p_relSC [ p_rdy ]
+   p_move [ p_m ]
+   p_move [ move ]
+   p_moved [ p_rel ]
+End
+Sync
+   r_starts,r_stops,p_sop,p_started
+End

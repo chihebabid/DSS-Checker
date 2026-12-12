@@ -1,0 +1,1 @@
+[]((action == "p_start") -> ((action == "p_start") U (!(action == "p_start") W (action == "p_started"))))

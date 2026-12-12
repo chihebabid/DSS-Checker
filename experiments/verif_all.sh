@@ -6,7 +6,9 @@
 #   mode = complet           : 1) full state space construction
 #                                 (pnml2lts-sym -> ETF file)
 #                              2) verification of each property on the
-#                                 constructed state space (etf2lts-seq)
+#                                 constructed state space (etf2lts-seq; an action that never
+#                                 fires is not an ETF edge: --allow-undefined-edges reads it as
+#                                 never taken)
 # For each property: time, explored states and transitions (product with
 # the Büchi automaton), and peak memory usage (RSS) of the process.
 # Results are saved in resultats/<model>_<props_dir>_<mode>/
@@ -31,7 +33,9 @@ out() { printf "$@" | tee -a "$SUMMARY"; }
 now() { date +%s.%N; }
 elapsed() { awk -v a="$1" -v b="$2" 'BEGIN{printf "%.3f", b-a}'; }
 # runs a command while measuring peak memory (KB) into file $1
-run_mem() { local memf="$1"; shift; /usr/bin/time -f "%M" -o "$memf" "$@"; }
+# Optional environment variable VERIF_TIMEOUT (seconds): each LTSmin process is killed after it
+# (the property is then reported as ERROR, like a crash).
+run_mem() { local memf="$1"; shift; /usr/bin/time -f "%M" -o "$memf" ${VERIF_TIMEOUT:+timeout "$VERIF_TIMEOUT"} "$@"; }
 mo() { awk -v k="$(tail -1 "$1" 2>/dev/null)" 'BEGIN{ if (k=="") print "?"; else printf "%.1f", k/1024 }'; }
 # number of explored states / transitions, parsed from a verbose (-v) LTSmin log
 stats() {
@@ -86,7 +90,7 @@ for f in $(ls "$DIR"/prop*.ltl | sort -V); do
     memf="$OUT/logs/$name.mem"
     t0=$(now)
     if [ "$MODE" = "complet" ]; then
-        run_mem "$memf" etf2lts-seq -v --ltl="${LTL_DIR:-$DIR}/$name.ltl" --strategy=scc --state=table "$ETF" > "$log" 2>&1
+        run_mem "$memf" etf2lts-seq -v --allow-undefined-edges --ltl="${LTL_DIR:-$DIR}/$name.ltl" --strategy=scc --state=table "$ETF" > "$log" 2>&1
     else
         run_mem "$memf" pnml2lts-seq -v --ltl="$f" --strategy=scc --state=table "$MODEL" > "$log" 2>&1
     fi

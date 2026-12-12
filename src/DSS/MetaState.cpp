@@ -69,47 +69,21 @@ void MetaState::clearSyncArcs() {
 }
 
 void MetaState::addSyncArc(const ProductSCC &source, TransitionFusionSet *fusion, MetaState *destination) {
-    m_sync_arcs.emplace_back(fusion, destination, source.getSCC(m_id_module), source.isAny(m_id_module));
+    m_sync_arcs.emplace_back(fusion, destination, source.isAny(m_id_module));
     m_source_products.push_back(source);
 }
 
 size_t MetaState::compactSyncArcs() {
     vector<ProductSCC>().swap(m_source_products);
-    // Two arcs are equal if they have the same label, the same destination and equal source SCCs (by content: the
-    // SCC may belong to another copy of the local graph). The hashed set holds positions in m_sync_arcs
-    struct Hash {
-        const vector<ArcSync> *arcs;
-        size_t operator()(const size_t pos) const {
-            const ArcSync &arc {(*arcs)[pos]};
-            const SCC *scc {arc.getSourceSCC()};
-            size_t hash {scc ? scc->contentHash() : 0x9e3779b97f4a7c15ULL};
-            hash = (hash ^ reinterpret_cast<std::uintptr_t>(arc.getFusion())) * 1099511628211ULL;
-            return (hash ^ reinterpret_cast<std::uintptr_t>(arc.getDestination())) * 1099511628211ULL;
-        }
-    };
-    struct Equal {
-        const vector<ArcSync> *arcs;
-        bool operator()(const size_t pos_a, const size_t pos_b) const {
-            const ArcSync &a {(*arcs)[pos_a]}, &b {(*arcs)[pos_b]};
-            if (a.getFusion() != b.getFusion() || a.getDestination() != b.getDestination()) return false;
-            const SCC *scc_a {a.getSourceSCC()}, *scc_b {b.getSourceSCC()};
-            return scc_a == scc_b || (scc_a && scc_b && scc_a->isEqual(*scc_b));
-        }
-    };
+    // Two arcs are equal if they have the same label and the same destination
     const size_t before {m_sync_arcs.size()};
-    std::unordered_set<size_t, Hash, Equal> seen(before, Hash {&m_sync_arcs}, Equal {&m_sync_arcs});
-    // In place: the kept arcs are moved to the front, at positions kept < read, which are no longer read
-    size_t kept {};
-    for (size_t read {}; read < before; ++read) {
-        ArcSync arc {m_sync_arcs[read]};
-        // Destinations merged on the fly are replaced by their representative now (and not only by finishMerges())
-        arc.setDestination(arc.getDestination()->getRepresentative());
-        m_sync_arcs[kept] = arc;
-        if (seen.insert(kept).second) ++kept;
-    }
-    m_sync_arcs.erase(m_sync_arcs.begin() + static_cast<std::ptrdiff_t>(kept), m_sync_arcs.end());
+    for (auto &arc: m_sync_arcs) arc.setDestination(arc.getDestination()->getRepresentative());
+    std::sort(m_sync_arcs.begin(), m_sync_arcs.end(), [](const ArcSync &a, const ArcSync &b) { return a.key() < b.key(); });
+    m_sync_arcs.erase(std::unique(m_sync_arcs.begin(), m_sync_arcs.end(),
+                                  [](const ArcSync &a, const ArcSync &b) { return a.key() == b.key(); }),
+                      m_sync_arcs.end());
     m_sync_arcs.shrink_to_fit();
-    return before - kept;
+    return before - m_sync_arcs.size();
 }
 
 uint32_t MetaState::getId() const {

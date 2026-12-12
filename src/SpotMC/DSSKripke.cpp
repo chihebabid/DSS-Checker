@@ -140,19 +140,32 @@ const DSSKripke::Successors &DSSKripke::getSuccessors(const DSSStateKey &state) 
         for (const auto &[t, dest]: m->getListSucc()) {
             successors.push_back({{ms, dest}, t});
         }
-        // Synchronisations of the module: sync arcs of the metastate whose source SCC (for this module)
-        // is the SCC of m, and whose transition can be fired from m itself
+        // Synchronisations of the module: synchronised arcs of the metastate whose transition can be fired from m
+        // itself and leads to the initial SCC of the destination (the arc then has the SCC of m among its sources)
+        // The arcs are sorted by fusion (see MetaState::compactSyncArcs()): the transition is fired once per fusion
+        const TransitionFusionSet *fusion {nullptr};
+        Transition *t {nullptr};
+        bool fired {false};
+        Marking reached {0};
         for (const auto &arc: ms->getSyncSucc()) {
-            if (arc.getSourceSCC() != scc) continue;
-            Transition *t {arc.getFusion()->getTransitionOfModule(static_cast<int>(module))};
-            if (t == nullptr) continue;
-            petri->setMarking(m);
-            if (!t->isLocallyFirable()) continue;
-            // The reached marking, in the destination metastate
-            t->fire();
-            const Marking reached {petri->getMarking()};
+            if (!arc.isSynchronised()) continue;
+            if (arc.getFusion() != fusion) {
+                fusion = arc.getFusion();
+                t = fusion->getTransitionOfModule(static_cast<int>(module));
+                fired = false;
+                if (t) {
+                    petri->setMarking(m);
+                    if (t->isLocallyFirable()) {
+                        // The reached marking, in the destination metastate
+                        t->fire();
+                        reached = petri->getMarking();
+                        fired = true;
+                    }
+                }
+            }
+            if (!fired) continue;
             MetaState *dest_ms {arc.getDestination()};
-            if (Marking *dest {dest_ms->existMarking(&reached)}; dest) {
+            if (Marking *dest {dest_ms->existMarking(&reached)}; dest && dest->getSCCContainer() == dest_ms->getInitialSCC()) {
                 successors.push_back({{dest_ms, dest}, t});
             }
         }

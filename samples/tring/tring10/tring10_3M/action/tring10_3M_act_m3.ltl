@@ -1,0 +1,20 @@
+<>[]!OtherProcess_9_9_3
+[](OtherProcess_8_4_10 -> <>OtherProcess_8_4_7)
+[]<>OtherProcess_10_0_10 -> []<>OtherProcess_10_2_7
+<>[]!OtherProcess_9_5_8 -> <>[]!OtherProcess_8_0_8
+[](OtherProcess_10_9_1 -> (OtherProcess_10_9_1 U (!OtherProcess_10_9_1 W OtherProcess_10_6_4)))
+<>OtherProcess_7_6_9 -> <>OtherProcess_8_3_4
+[](OtherProcess_8_4_0 -> <>(OtherProcess_8_2_3 || OtherProcess_9_6_9))
+[]<>OtherProcess_8_8_9
+!OtherProcess_9_0_6 W OtherProcess_8_10_3
+[]<>(OtherProcess_9_3_0 || OtherProcess_10_5_6)
+[]<>OtherProcess_10_5_4
+<>OtherProcess_9_1_0
+[]!OtherProcess_10_7_6
+!OtherProcess_9_6_3 U OtherProcess_8_2_1
+!OtherProcess_9_9_1 W OtherProcess_10_2_4
+!OtherProcess_10_6_1 W (OtherProcess_9_1_0 || OtherProcess_8_4_3)
+[]<>(OtherProcess_9_3_0 || OtherProcess_9_3_10)
+[](OtherProcess_7_9_10 -> <>(OtherProcess_8_5_7 || OtherProcess_10_9_4))
+<>[]!OtherProcess_9_7_9 -> <>[]!OtherProcess_9_3_4
+[](OtherProcess_8_5_3 -> <>OtherProcess_9_3_6)

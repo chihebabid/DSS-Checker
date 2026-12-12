@@ -1,0 +1,20 @@
+<>p_started
+[]<>p_sop -> []<>p_started
+<>[]!p_sop -> <>[]!r_stops
+<>p_sop -> <>r_starts
+!r_stops W (p_started || r_starts)
+!r_stops U p_started
+!p_sop W p_started
+[]<>p_started -> []<>r_stops
+<>[]!p_started -> <>[]!r_starts
+<>r_stops -> <>p_started
+[]<>p_started
+[]!p_started
+<>[]!p_started
+!r_starts U p_sop
+!p_started W r_stops
+[](r_starts -> <>p_sop)
+[](r_stops -> (r_stops U (!r_stops W p_sop)))
+[](p_started -> <>(p_sop || r_stops))
+[]<>(p_started || p_sop)
+<>p_sop

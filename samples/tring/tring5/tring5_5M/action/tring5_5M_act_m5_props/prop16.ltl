@@ -1,0 +1,1 @@
+[]((action == "MainProcess_1") -> <>((action == "OtherProcess_4_3_0") || (action == "OtherProcess_5_0_4")))

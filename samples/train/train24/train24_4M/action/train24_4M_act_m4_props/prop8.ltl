@@ -1,0 +1,1 @@
+[]((action == "t21_to_22") -> <>((action == "t22_to_23") || (action == "t2_to_3")))
