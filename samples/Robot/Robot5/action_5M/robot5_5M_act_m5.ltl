@@ -1,0 +1,20 @@
+[]<>r_end_move -> []<>p_intoSC
+!p_relSC W (r_starts || r_stops)
+!r_end_move W p_started
+<>[]!p_moved -> <>[]!p_intoSC
+[](r_begin_move -> <>(r_end_move || r_starts))
+[]<>(r_starts || p_intoSC)
+<>p_moved -> <>r_starts
+!r_begin_move U p_started
+[]<>p_moved -> []<>p_intoSC
+!p_moved W (p_started || r_begin_move)
+[]<>p_move
+<>r_end_move
+[]!p_intoSC
+<>[]!r_begin_move
+!r_starts U r_begin_move
+!p_intoSC W r_stops
+[](p_sop -> <>r_begin_move)
+<>[]!p_sop -> <>[]!p_moved
+[](p_move -> (p_move U (!p_move W r_stops)))
+<>p_started -> <>p_relSC

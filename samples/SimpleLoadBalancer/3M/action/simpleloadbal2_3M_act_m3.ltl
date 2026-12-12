@@ -1,0 +1,20 @@
+[](lb_no_balance_9 -> <>lb_route_to_1_5)
+!lb_no_balance_8 W (server_notify_2 || lb_no_balance_2)
+[](lb_no_balance_9 -> (lb_no_balance_9 U (!lb_no_balance_9 W lb_no_balance_8)))
+<>[]!server_process_2 -> <>[]!lb_balance_to_1_5
+<>[]!lb_no_balance_9
+!lb_balance_to_1_5 W lb_receive_client_1
+[]!lb_no_balance_9
+[]<>lb_route_to_1_1 -> []<>client_receive_1
+!lb_route_to_1_6 W (lb_no_balance_6 || lb_idle_receive_notification_5)
+[](lb_route_to_1_2 -> (lb_route_to_1_2 U (!lb_route_to_1_2 W lb_receive_client_1)))
+[]<>lb_route_to_1_6
+<>server_notify_2
+[]!lb_route_to_1_6
+<>[]!server_process_2
+!lb_idle_receive_notification_5 U lb_route_to_1_5
+!server_notify_1 W lb_no_balance_1
+[]<>lb_balancing_receive_notification_3 -> []<>lb_idle_receive_notification_5
+<>[]!lb_route_to_1_15 -> <>[]!lb_route_to_2_4
+[](lb_route_to_1_1 -> (lb_route_to_1_1 U (!lb_route_to_1_1 W lb_no_balance_5)))
+<>lb_balancing_receive_notification_5 -> <>lb_idle_receive_notification_2

@@ -1,0 +1,47 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo5/5M/cfg3/Philo5_A3_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo5/5M/action/philo5_5M_act_m4.ltl
+Log        : mc_Philo5_A3_5M_philo5_5M_act_m4_20261212_232720.log
+Running...
+
+==============================================================================
+DSS construction : 2 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+       1 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+       2 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+       3 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+       4 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |         695 |        990 |       2670 |        295 |          990 |            45 |           30
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 760 meta-states built, 65 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     3       VERIFIED   0.001364       []<>"FF2b_5" -> []<>End_5
+1     3       VERIFIED   0.000646       !"FF2b_4" W "FF1b_4"
+2     3       VERIFIED   0.00131        <>[]!"FF1a_4" -> <>[]!"FF2a_4"
+3     3       VERIFIED   0.001166       []("FF1a_5" -> ("FF1a_5" U (!"FF1a_5" W End_5)))
+4     3       VERIFIED   0.000649       !"FF2b_4" W ("FF2b_5" || "FF1b_4")
+5     3       VERIFIED   0.00071        <>"FF2b_4" -> <>"FF1b_4"
+6     3       VERIFIED   0.001234       []<>"FF1a_4" -> []<>"FF2a_4"
+7     3       VERIFIED   0.000645       !"FF2a_4" W "FF1a_4"
+8     3       VERIFIED   0.001138       <>[]!End_5 -> <>[]!"FF1a_5"
+9     3       VERIFIED   0.001364       []("FF2b_4" -> ("FF2b_4" U (!"FF2b_4" W "FF1b_4")))
+10    3       VIOLATED   0.000109       []<>"FF2b_5"
+11    3       VIOLATED   4.6e-05        <>"FF1b_4"
+12    3       VIOLATED   0.001049       []!"FF2a_4"
+13    3       VIOLATED   0.000347       <>[]!End_5
+14    3       VIOLATED   8.4e-05        !"FF1a_4" U "FF1b_4"
+15    3       VIOLATED   7.1e-05        !"FF1b_4" W End_4
+16    3       VIOLATED   0.000771       [](End_4 -> <>"FF1b_4")
+17    3       VIOLATED   0.000766       <>[]!End_5 -> <>[]!End_4
+18    3       VIOLATED   0.002191       []("FF1a_4" -> ("FF1a_4" U (!"FF1a_4" W "FF1b_4")))
+19    3       VIOLATED   0.000102       <>"FF1a_5" -> <>"FF2b_5"
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 10  |  violated: 10  |  skipped: 0
+Total verification time: 0.015762 s

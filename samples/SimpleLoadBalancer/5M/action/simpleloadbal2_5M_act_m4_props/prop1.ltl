@@ -1,0 +1,1 @@
+!(action == "lb_idle_receive_notification_6") W ((action == "server_process_4") || (action == "server_notify_2"))

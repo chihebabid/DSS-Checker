@@ -1,0 +1,20 @@
+<>[]!End_Ext_Acc_3_4 -> <>[]!Begin_Ext_Acc_3_4
+!End_Ext_Acc_3_5 W (End_Ext_Acc_4_2 || Begin_Ext_Acc_3_5)
+[]<>Begin_Ext_Acc_4_1 -> []<>Req_Ext_Acc_4
+!Begin_Ext_Acc_3_5 W Req_Ext_Acc_3
+<>End_Own_Acc_3_3 -> <>Begin_Own_Acc_3
+[](End_Ext_Acc_4_2 -> (End_Ext_Acc_4_2 U (!End_Ext_Acc_4_2 W Begin_Ext_Acc_4_2)))
+<>[]!Begin_Ext_Acc_4_1 -> <>[]!End_Ext_Acc_4_1
+!End_Ext_Acc_4_2 W (Begin_Ext_Acc_4_2 || Begin_Ext_Acc_3_1)
+[]<>Begin_Ext_Acc_2_4 -> []<>End_Ext_Acc_2_4
+!End_Ext_Acc_3_4 W Begin_Ext_Acc_3_4
+[]<>Begin_Own_Acc_4
+<>End_Ext_Acc_1_4
+[]!Begin_Ext_Acc_3_1
+<>[]!End_Ext_Acc_1_3
+!Begin_Ext_Acc_2_4 U End_Ext_Acc_1_3
+!Begin_Ext_Acc_4_3 W Begin_Ext_Acc_2_3
+[](End_Ext_Acc_4_3 -> <>End_Ext_Acc_4_1)
+[]<>End_Ext_Acc_3_5 -> []<>Begin_Ext_Acc_4_2
+<>[]!Begin_Ext_Acc_1_4 -> <>[]!Begin_Ext_Acc_5_3
+[](Begin_Ext_Acc_1_3 -> (Begin_Ext_Acc_1_3 U (!Begin_Ext_Acc_1_3 W Begin_Ext_Acc_2_4)))

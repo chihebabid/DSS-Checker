@@ -1,0 +1,20 @@
+[]<>client_send_2 -> []<>lb_receive_client_2
+<>[]!lb_receive_client_2 -> <>[]!client_receive_2
+[](lb_receive_client_2 -> (lb_receive_client_2 U (!lb_receive_client_2 W client_receive_2)))
+<>client_receive_2 -> <>lb_receive_client_2
+!client_receive_2 W (lb_receive_client_2 || client_send_2)
+!lb_receive_client_2 W client_send_2
+[]<>client_receive_2 -> []<>client_send_2
+<>[]!client_receive_2 -> <>[]!lb_receive_client_2
+[](client_receive_2 -> (client_receive_2 U (!client_receive_2 W lb_receive_client_2)))
+<>client_receive_2 -> <>client_send_2
+[]<>client_send_2
+<>lb_receive_client_2
+[]!client_receive_2
+<>[]!lb_receive_client_2
+!lb_receive_client_2 U client_send_2
+!lb_receive_client_2 W client_receive_2
+[](client_receive_2 -> <>client_send_2)
+[](client_receive_2 -> <>(client_send_2 || lb_receive_client_2))
+[]<>(client_receive_2 || client_send_2)
+<>client_send_2 -> <>client_receive_2

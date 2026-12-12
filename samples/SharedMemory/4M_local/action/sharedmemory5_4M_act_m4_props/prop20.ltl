@@ -1,0 +1,1 @@
+[]((action == "Req_Ext_Acc_5") -> ((action == "Req_Ext_Acc_5") U (!(action == "Req_Ext_Acc_5") W (action == "End_Ext_Acc_3_5"))))

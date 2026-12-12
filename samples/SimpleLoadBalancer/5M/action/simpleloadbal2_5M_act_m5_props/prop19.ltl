@@ -1,0 +1,1 @@
+[]((action == "lb_balance_to_2_13") -> ((action == "lb_balance_to_2_13") U (!(action == "lb_balance_to_2_13") W (action == "lb_no_balance_8"))))
