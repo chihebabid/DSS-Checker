@@ -1,0 +1,4 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_4M/cfg4/train24_A4_4M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_4M/action/train24_4M_act_m4.ltl
+Log        : mc_train24_A4_4M_train24_4M_act_m4_20261213_232112.log
+Running...
