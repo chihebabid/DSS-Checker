@@ -1,0 +1,13 @@
+[SM5-5M-A4-m1] 20 formulas | DSS-Checker: 611.4-611.4 MB (mean 611.4) | LTSmin full: 84.6-3026.3 MB (mean 1978.2) | LTSmin onthefly: 45.7-2987.5 MB (mean 1939.3) | construction: DSS-Checker 610.7 MB, LTSmin full 438.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/5M/cfg4/memory/memory-plots/SM5-5M-A4-m1.pdf / .png
+[SM5-5M-A4-m2] 20 formulas | DSS-Checker: 609.7-609.7 MB (mean 609.7) | LTSmin full: 84.6-2902.4 MB (mean 1540.4) | LTSmin onthefly: 45.7-2863.7 MB (mean 1501.5) | construction: DSS-Checker 610.0 MB, LTSmin full 438.5 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/5M/cfg4/memory/memory-plots/SM5-5M-A4-m2.pdf / .png
+[SM5-5M-A4-m3] 20 formulas | DSS-Checker: 609.2-609.2 MB (mean 609.2) | LTSmin full: 84.6-2902.3 MB (mean 1615.8) | LTSmin onthefly: 45.6-2863.5 MB (mean 1576.9) | construction: DSS-Checker 610.0 MB, LTSmin full 438.4 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/5M/cfg4/memory/memory-plots/SM5-5M-A4-m3.pdf / .png
+[SM5-5M-A4-m4] 20 formulas | DSS-Checker: 609.6-609.6 MB (mean 609.6) | LTSmin full: 75.6-2902.6 MB (mean 1580.0) | LTSmin onthefly: 36.8-2863.5 MB (mean 1541.1) | construction: DSS-Checker 606.8 MB, LTSmin full 438.4 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/5M/cfg4/memory/memory-plots/SM5-5M-A4-m4.pdf / .png
+[SM5-5M-A4-m5] 20 formulas | DSS-Checker: 610.4-610.4 MB (mean 610.4) | LTSmin full: 84.5-2904.5 MB (mean 1658.6) | LTSmin onthefly: 45.7-2865.4 MB (mean 1619.8) | construction: DSS-Checker 610.1 MB, LTSmin full 438.4 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/5M/cfg4/memory/memory-plots/SM5-5M-A4-m5.pdf / .png
+[SM5-5M-A4-all] 100 formulas | DSS-Checker: 609.2-611.4 MB (mean 610.1) | LTSmin full: 75.6-3026.3 MB (mean 1674.6) | LTSmin onthefly: 36.8-2987.5 MB (mean 1635.7) | construction: DSS-Checker 610.7 MB, LTSmin full 438.5 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/5M/cfg4/memory/memory-plots/SM5-5M-A4-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SharedMemory/5M/cfg4/memory/memoire.csv

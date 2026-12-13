@@ -1,0 +1,41 @@
+cas,propriete,module,formule,dss_temps_s,dss_verdict,ltsmin_temps_s,ltsmin_verdict,ltsmin_etats,ltsmin_arcs,ltsmin_mem_mo,dss_construction_s,ltsmin_construction_s,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,dss_local_graphs,ltsmin_full_states,ltsmin_full_arcs
+TRING10-3M-A1-m2 (LTSmin onthefly),1,1,[]<>OtherProcess_7_10_0,0.000288,verifiee,2.053,verifiee,117808,882137,612.7,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),2,1,[]!OtherProcess_7_4_6,0.000157,verifiee,0.888,verifiee,58905,294050,367.9,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),3,1,<>[]!OtherProcess_7_3_1,0.000151,verifiee,0.906,verifiee,59565,296990,370.5,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),4,1,!OtherProcess_7_3_9 W OtherProcess_7_2_0,0.000149,verifiee,0.888,verifiee,58905,293896,367.9,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),5,1,[]<>OtherProcess_7_5_4 -> []<>OtherProcess_7_6_2,0.000181,verifiee,1.829,verifiee,122129,907516,630.8,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),6,1,<>[]!OtherProcess_7_10_0 -> <>[]!OtherProcess_6_9_2,0.000151,verifiee,1.761,verifiee,117808,882137,612.9,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),7,1,[](OtherProcess_6_8_7 -> (OtherProcess_6_8_7 U (!OtherProcess_6_8_7 W OtherProcess_7_7_2))),0.000152,verifiee,0.874,verifiee,58905,294050,368.2,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),8,1,[](OtherProcess_6_9_0 -> <>(OtherProcess_7_3_8 || OtherProcess_6_5_10)),0.000159,verifiee,0.89,verifiee,58905,294050,367.9,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),9,1,!OtherProcess_7_0_7 W (OtherProcess_7_5_2 || OtherProcess_7_8_1),0.000152,verifiee,1.005,verifiee,58905,293090,367.7,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),10,1,[]<>(OtherProcess_6_7_8 || OtherProcess_7_0_10),0.000241,verifiee,1.762,verifiee,117808,882137,613.2,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),11,1,<>OtherProcess_7_10_7,7.4e-05,violee,0.048,violee,148,217,83.1,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),12,1,!OtherProcess_7_2_1 U OtherProcess_7_0_3,6.6e-05,violee,0.044,violee,148,217,83.1,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),13,1,[](OtherProcess_7_3_0 -> <>OtherProcess_7_9_7),0.000206,violee,0.066,violee,148,217,93.8,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),14,1,<>OtherProcess_7_7_0 -> <>OtherProcess_6_1_0,0.00016,violee,0.048,violee,297,599,85.7,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),15,1,[]<>OtherProcess_7_0_2,8.7e-05,violee,0.041,violee,148,227,83.1,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),16,1,[]!OtherProcess_7_6_7,0.000235,violee,0.045,violee,222,292,83.6,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),17,1,[](OtherProcess_7_7_5 -> <>(OtherProcess_6_6_9 || OtherProcess_7_6_5)),0.000329,violee,0.057,violee,148,221,87.1,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),18,1,[]<>(OtherProcess_7_7_1 || OtherProcess_7_6_10),9.3e-05,violee,0.043,violee,143,224,83.1,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),19,1,!OtherProcess_7_9_10 W OtherProcess_7_6_5,0.000269,violee,0.044,violee,255,325,83.9,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin onthefly),20,1,<>[]!OtherProcess_7_3_0 -> <>[]!OtherProcess_6_1_2,0.000243,violee,0.043,violee,148,228,83.2,2.412,,4206,43837,33533,61830,43837,9810,824,,
+TRING10-3M-A1-m2 (LTSmin complet),1,1,[]<>OtherProcess_7_10_0,0.000288,verifiee,6.153,verifiee,117808,882137,2002.0,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),2,1,[]!OtherProcess_7_4_6,0.000157,verifiee,3.182,verifiee,58905,294050,1757.4,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),3,1,<>[]!OtherProcess_7_3_1,0.000151,verifiee,3.209,verifiee,59565,296990,1760.3,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),4,1,!OtherProcess_7_3_9 W OtherProcess_7_2_0,0.000149,verifiee,3.099,verifiee,58905,293896,1757.5,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),5,1,[]<>OtherProcess_7_5_4 -> []<>OtherProcess_7_6_2,0.000181,verifiee,6.29,verifiee,122129,907516,2019.8,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),6,1,<>[]!OtherProcess_7_10_0 -> <>[]!OtherProcess_6_9_2,0.000151,verifiee,5.71,verifiee,117808,882137,2002.6,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),7,1,[](OtherProcess_6_8_7 -> (OtherProcess_6_8_7 U (!OtherProcess_6_8_7 W OtherProcess_7_7_2))),0.000152,verifiee,3.067,verifiee,58905,294050,1757.4,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),8,1,[](OtherProcess_6_9_0 -> <>(OtherProcess_7_3_8 || OtherProcess_6_5_10)),0.000159,verifiee,3.278,verifiee,58905,294050,1757.2,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),9,1,!OtherProcess_7_0_7 W (OtherProcess_7_5_2 || OtherProcess_7_8_1),0.000152,verifiee,3.093,verifiee,58905,293090,1757.5,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),10,1,[]<>(OtherProcess_6_7_8 || OtherProcess_7_0_10),0.000241,verifiee,5.72,verifiee,117808,882137,2002.2,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),11,1,<>OtherProcess_7_10_7,7.4e-05,violee,0.51,violee,148,217,1474.5,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),12,1,!OtherProcess_7_2_1 U OtherProcess_7_0_3,6.6e-05,violee,0.511,violee,148,217,1474.4,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),13,1,[](OtherProcess_7_3_0 -> <>OtherProcess_7_9_7),0.000206,violee,0.577,violee,148,217,1485.4,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),14,1,<>OtherProcess_7_7_0 -> <>OtherProcess_6_1_0,0.00016,violee,0.521,violee,297,599,1477.1,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),15,1,[]<>OtherProcess_7_0_2,8.7e-05,violee,0.507,violee,148,227,1474.6,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),16,1,[]!OtherProcess_7_6_7,0.000235,violee,0.517,violee,222,292,1474.9,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),17,1,[](OtherProcess_7_7_5 -> <>(OtherProcess_6_6_9 || OtherProcess_7_6_5)),0.000329,violee,0.532,violee,148,221,1478.6,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),18,1,[]<>(OtherProcess_7_7_1 || OtherProcess_7_6_10),9.3e-05,violee,0.506,violee,143,224,1474.6,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),19,1,!OtherProcess_7_9_10 W OtherProcess_7_6_5,0.000269,violee,0.542,violee,255,325,1475.2,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
+TRING10-3M-A1-m2 (LTSmin complet),20,1,<>[]!OtherProcess_7_3_0 -> <>[]!OtherProcess_6_1_2,0.000243,violee,0.632,violee,148,228,1474.0,2.412,10.86,4206,43837,33533,61830,43837,9810,824,58905,294050
