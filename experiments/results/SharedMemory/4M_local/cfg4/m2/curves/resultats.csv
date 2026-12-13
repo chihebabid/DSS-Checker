@@ -1,0 +1,41 @@
+cas,propriete,module,formule,dss_temps_s,dss_verdict,ltsmin_temps_s,ltsmin_verdict,ltsmin_etats,ltsmin_arcs,ltsmin_mem_mo,dss_construction_s,ltsmin_construction_s,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,dss_local_graphs,ltsmin_full_states,ltsmin_full_arcs
+SM5-4M-A4-m2 (LTSmin onthefly),1,1,[]<>Begin_Ext_Acc_3_5 -> []<>Req_Ext_Acc_3,0.004265,verifiee,46.412,verifiee,16777188,227768929,2863.4,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),2,1,<>[]!Req_Ext_Acc_3 -> <>[]!Begin_Ext_Acc_3_2,0.00066,verifiee,46.208,verifiee,16777177,227768698,2863.7,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),3,1,!End_Ext_Acc_3_4 W Req_Ext_Acc_3,8.3e-05,verifiee,8.418,verifiee,2953125,31320000,2818.6,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),4,1,!Begin_Ext_Acc_3_1 W (Req_Ext_Acc_3 || Begin_Ext_Acc_2_3),6e-05,verifiee,8.596,verifiee,2784375,29531250,2806.9,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),5,1,[](End_Ext_Acc_3_2 -> (End_Ext_Acc_3_2 U (!End_Ext_Acc_3_2 W Req_Ext_Acc_3))),0.001371,violee,9.015,violee,2009951,21954627,2848.0,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),6,1,<>End_Ext_Acc_3_4 -> <>Req_Ext_Acc_3,8.1e-05,verifiee,9.008,verifiee,2953125,31320000,2818.1,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),7,1,[]<>Begin_Ext_Acc_3_1 -> []<>Req_Ext_Acc_3,0.000644,verifiee,46.379,verifiee,16777159,227768310,2863.4,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),8,1,<>[]!Req_Ext_Acc_3 -> <>[]!End_Ext_Acc_3_4,0.000637,verifiee,47.846,verifiee,16777176,234417391,2863.6,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),9,1,!End_Ext_Acc_3_5 W Req_Ext_Acc_3,7.2e-05,verifiee,8.888,verifiee,2953125,31320000,2818.5,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),10,1,!End_Ext_Acc_3_1 W (Begin_Ext_Acc_5_3 || Req_Ext_Acc_3),6e-05,verifiee,8.3,verifiee,2784375,29531250,2808.0,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),11,1,[]<>End_Own_Acc_3_3,3e-05,violee,0.023,violee,3,31,47.8,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),12,1,<>End_Own_Acc_3_3,0.000239,violee,0.02,violee,2,10,45.6,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),13,1,[]!Req_Ext_Acc_3,0.000206,violee,0.124,violee,4278,60002,242.3,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),14,1,<>[]!Begin_Own_Acc_3,0.000109,violee,0.04,violee,15,142,72.6,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),15,1,!Begin_Own_Acc_3 U End_Own_Acc_3_3,0.000632,violee,0.025,violee,2,11,45.7,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),16,1,!End_Own_Acc_3_3 W Req_Ext_Acc_3,0.000282,violee,0.029,violee,15,133,72.7,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),17,1,[](End_Ext_Acc_5_3 -> <>Req_Ext_Acc_3),0.000511,violee,0.273,violee,13164,168269,457.5,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),18,1,[]<>Req_Ext_Acc_3 -> []<>Begin_Ext_Acc_3_5,0.000494,violee,0.309,violee,17199,224212,571.4,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),19,1,<>[]!Begin_Ext_Acc_3_2 -> <>[]!End_Own_Acc_3_3,0.000988,violee,0.048,violee,14,142,68.5,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin onthefly),20,1,[](Begin_Ext_Acc_1_3 -> (Begin_Ext_Acc_1_3 U (!Begin_Ext_Acc_1_3 W Req_Ext_Acc_3))),0.000851,violee,0.407,violee,30740,404627,851.7,58.502,,979,9601,2598,82600,28065,11405,404,,
+SM5-4M-A4-m2 (LTSmin complet),1,1,[]<>Begin_Ext_Acc_3_5 -> []<>Req_Ext_Acc_3,0.004265,verifiee,88.897,verifiee,16777188,227768929,2902.3,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),2,1,<>[]!Req_Ext_Acc_3 -> <>[]!Begin_Ext_Acc_3_2,0.00066,verifiee,88.955,verifiee,16777177,227768698,2902.0,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),3,1,!End_Ext_Acc_3_4 W Req_Ext_Acc_3,8.3e-05,verifiee,16.448,verifiee,2953125,31320000,2857.4,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),4,1,!Begin_Ext_Acc_3_1 W (Req_Ext_Acc_3 || Begin_Ext_Acc_2_3),6e-05,verifiee,15.94,verifiee,2784375,29531250,2845.8,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),5,1,[](End_Ext_Acc_3_2 -> (End_Ext_Acc_3_2 U (!End_Ext_Acc_3_2 W Req_Ext_Acc_3))),0.001371,violee,17.578,violee,2009951,21954627,2886.8,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),6,1,<>End_Ext_Acc_3_4 -> <>Req_Ext_Acc_3,8.1e-05,verifiee,16.316,verifiee,2953125,31320000,2857.7,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),7,1,[]<>Begin_Ext_Acc_3_1 -> []<>Req_Ext_Acc_3,0.000644,verifiee,88.204,verifiee,16777159,227768310,2902.5,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),8,1,<>[]!Req_Ext_Acc_3 -> <>[]!End_Ext_Acc_3_4,0.000637,verifiee,90.275,verifiee,16777176,234417391,2902.4,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),9,1,!End_Ext_Acc_3_5 W Req_Ext_Acc_3,7.2e-05,verifiee,16.182,verifiee,2953125,31320000,2857.4,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),10,1,!End_Ext_Acc_3_1 W (Begin_Ext_Acc_5_3 || Req_Ext_Acc_3),6e-05,verifiee,15.755,verifiee,2784375,29531250,2847.1,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),11,1,[]<>End_Own_Acc_3_3,3e-05,violee,0.037,violee,3,31,86.7,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),12,1,<>End_Own_Acc_3_3,0.000239,violee,0.035,violee,2,10,84.5,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),13,1,[]!Req_Ext_Acc_3,0.000206,violee,0.13,violee,4278,60002,281.3,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),14,1,<>[]!Begin_Own_Acc_3,0.000109,violee,0.043,violee,15,142,111.4,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),15,1,!Begin_Own_Acc_3 U End_Own_Acc_3_3,0.000632,violee,0.037,violee,2,11,84.5,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),16,1,!End_Own_Acc_3_3 W Req_Ext_Acc_3,0.000282,violee,0.045,violee,15,133,111.4,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),17,1,[](End_Ext_Acc_5_3 -> <>Req_Ext_Acc_3),0.000511,violee,0.243,violee,13164,168269,496.7,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),18,1,[]<>Req_Ext_Acc_3 -> []<>Begin_Ext_Acc_3_5,0.000494,violee,0.308,violee,17199,224212,610.4,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),19,1,<>[]!Begin_Ext_Acc_3_2 -> <>[]!End_Own_Acc_3_3,0.000988,violee,0.043,violee,14,142,107.6,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
+SM5-4M-A4-m2 (LTSmin complet),20,1,[](Begin_Ext_Acc_1_3 -> (Begin_Ext_Acc_1_3 U (!Begin_Ext_Acc_1_3 W Req_Ext_Acc_3))),0.000851,violee,0.491,violee,30740,404627,890.7,58.502,0.355,979,9601,2598,82600,28065,11405,404,10884375,120318750
