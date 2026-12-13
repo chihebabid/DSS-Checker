@@ -1,0 +1,31 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/cfg1/SimpleLoadBal2.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/action/simpleloadbal2_5M_act_m4_props | Mode: complet | 2026-12-13 07:24:08
+
+Full construction: 832 states, 2650 arcs, 0.187 s, 334.6 MB
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.047 |         356 |         859 |     100.5 | VERIFIED
+prop2        |     0.054 |        1872 |        8313 |     111.9 | VERIFIED
+prop3        |     0.046 |         996 |        3194 |     105.5 | VERIFIED
+prop4        |     0.040 |         356 |         893 |     100.6 | VERIFIED
+prop5        |     0.050 |        1689 |        7615 |     110.7 | VERIFIED
+prop6        |     0.040 |         356 |         893 |     100.6 | VERIFIED
+prop7        |     0.041 |         356 |         893 |     100.5 | VERIFIED
+prop8        |     0.050 |        1867 |        8392 |     111.8 | VERIFIED
+prop9        |     0.058 |        1520 |        5431 |     109.1 | VERIFIED
+prop10       |     0.042 |         356 |         893 |     100.7 | VERIFIED
+prop11       |     0.038 |          10 |          25 |      91.1 | NOT VERIFIED
+prop12       |     0.037 |           9 |          21 |      89.1 | NOT VERIFIED
+prop13       |     0.043 |         551 |        1709 |     103.0 | NOT VERIFIED
+prop14       |     0.040 |         314 |         938 |     101.2 | NOT VERIFIED
+prop15       |     0.035 |           9 |          21 |      89.1 | NOT VERIFIED
+prop16       |     0.038 |          50 |         129 |      98.7 | NOT VERIFIED
+prop17       |     0.038 |          49 |         124 |      98.7 | NOT VERIFIED
+prop18       |     0.039 |          68 |         149 |      98.9 | NOT VERIFIED
+prop19       |     0.040 |          68 |         149 |      98.9 | NOT VERIFIED
+prop20       |     0.043 |          86 |         229 |      99.3 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 1.422 s

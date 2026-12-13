@@ -32,7 +32,9 @@ case $model in
 esac
 if [[ $model == robot5 ]]; then AD=$SD/action_$split; else AD=$SD/action; fi
 P=${model}_${split}_act
-nmod=$(ls -d $AD/${P}_m*_props | wc -l)
+# modules with formulas (Robot5 3M: module 2 owns no transition of its own, so no formula is assigned to it)
+mods=$(ls -d $AD/${P}_m*_props | sed 's/.*_m\([0-9]*\)_props$/\1/' | sort -n | tr '\n' ' ')
+nmod=$(echo $mods | wc -w)
 mkdir -p $RS
 log() { echo "[$(date '+%F %T')] $*" | tee -a $RS/campaign.log; }
 
@@ -67,13 +69,13 @@ for c in $(seq $first $last); do
   C=$RS/cfg$c; rm -rf $C; mkdir -p $C
   log "cfg$c: $pn"
   fail=(); memargs=(); dss_dead=0; status=()
-  for m in $(seq 1 $nmod); do
+  for m in $mods; do
     L=$LBL-A$c-m$m; ltl=$AD/${P}_m$m.ltl; props=$AD/${P}_m${m}_props
     n=$(grep -c . $ltl)
     D=$C/m$m; mkdir -p $D/work $D/dss; cd $D/work
     # --- DSS
     if (( dss_dead )); then
-      dss="DSS not run (construction failed on m1)"
+      dss="DSS not run (construction failed on the first module)"
     else
       t0=$(date +%s.%N); $EXP/run_mc.sh $pn $ltl > $D/dss/summary.txt 2>&1; rc=$?
       mv mc_*.log $D/dss/ 2>/dev/null

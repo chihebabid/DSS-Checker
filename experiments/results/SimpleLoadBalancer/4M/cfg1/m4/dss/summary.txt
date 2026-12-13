@@ -1,0 +1,46 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/4M/cfg1/SimpleLoadBal2_4M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/4M/action/simpleloadbal2_4M_act_m4.ltl
+Log        : mc_SimpleLoadBal2_4M_simpleloadbal2_4M_act_m4_20261213_032019.log
+Running...
+
+==============================================================================
+DSS construction : 3 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |          40 |         74 |        114 |         34 |           74 |             6 |            3
+       1 |          40 |         74 |        114 |         34 |           74 |             6 |            3
+       2 |         131 |        351 |        679 |        267 |          351 |            33 |           13
+       3 |          59 |        107 |        206 |         48 |          107 |           107 |           59
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |         270 |        606 |       1113 |        383 |          606 |           152 |           78
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 944 meta-states built, 674 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     3       VERIFIED   0.000146       <>[]!lb_balancing_receive_notification_2 -> <>[]!lb_no_ba...
+1     3       VERIFIED   3.8e-05        !lb_route_to_2_17 W (server_process_3 || lb_route_to_2_13)
+2     3       VERIFIED   9.9e-05        [](lb_no_balance_9 -> <>lb_balance_to_2_13)
+3     3       VERIFIED   8.7e-05        <>[]!lb_no_balance_9
+4     3       VERIFIED   8.8e-05        <>lb_no_balance_9 -> <>lb_balance_to_2_14
+5     3       VERIFIED   0.000125       [](lb_no_balance_9 -> <>(lb_route_to_1_2 || lb_balancing_...
+6     3       VERIFIED   0.000112       []!lb_no_balance_9
+7     3       VERIFIED   0.000139       []<>lb_route_to_1_15 -> []<>lb_no_balance_6
+8     3       VERIFIED   2.6e-05        !lb_balance_to_1_5 W lb_receive_client_1
+9     3       VERIFIED   0.000131       [](lb_no_balance_9 -> (lb_no_balance_9 U (!lb_no_balance_...
+10    3       VIOLATED   0.000126       []<>lb_no_balance_9
+11    3       VIOLATED   5e-05          <>lb_route_to_1_15
+12    3       VIOLATED   8.9e-05        []!lb_route_to_2_13
+13    3       VIOLATED   0.000234       <>[]!lb_route_to_1_6
+14    3       VIOLATED   0.000215       !lb_balancing_receive_notification_3 U lb_balance_to_2_13
+15    3       VIOLATED   6.4e-05        !lb_route_to_1_1 W lb_route_to_1_15
+16    3       VIOLATED   0.000132       [](lb_route_to_1_10 -> <>server_process_4)
+17    3       VIOLATED   0.000174       []<>lb_route_to_1_1 -> []<>lb_balance_to_2_13
+18    3       VIOLATED   0.000519       <>[]!lb_no_balance_8 -> <>[]!lb_route_to_1_6
+19    3       VIOLATED   0.000637       [](lb_no_balance_1 -> (lb_no_balance_1 U (!lb_no_balance_...
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 10  |  violated: 10  |  skipped: 0
+Total verification time: 0.003231 s

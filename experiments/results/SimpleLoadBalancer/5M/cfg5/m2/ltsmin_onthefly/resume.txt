@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/cfg5/SimpleLoadBal2_A5_idle.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/action/simpleloadbal2_5M_act_m2_props | Mode: onthefly | 2026-12-13 07:31:33
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     1.364 |      417928 |     3024500 |    1271.4 | VERIFIED
+prop2        |     1.608 |      503322 |     3816416 |    1414.9 | VERIFIED
+prop3        |     0.042 |        2864 |       10772 |      92.5 | VERIFIED
+prop4        |     0.068 |        8160 |       35902 |     128.6 | NOT VERIFIED
+prop5        |     0.043 |        2864 |       10772 |      92.3 | VERIFIED
+prop6        |     0.041 |        2864 |       10772 |      92.5 | VERIFIED
+prop7        |     1.601 |      503352 |     3596040 |    1414.9 | VERIFIED
+prop8        |     1.607 |      503352 |     3611464 |    1414.6 | VERIFIED
+prop9        |     0.093 |       17184 |       78953 |     168.2 | VERIFIED
+prop10       |     0.043 |        2456 |        9207 |      95.6 | NOT VERIFIED
+prop11       |     0.028 |          12 |          38 |      71.5 | NOT VERIFIED
+prop12       |     0.030 |           9 |          20 |      71.4 | NOT VERIFIED
+prop13       |     0.027 |          18 |          64 |      71.8 | NOT VERIFIED
+prop14       |     0.056 |        2667 |       15985 |     132.3 | NOT VERIFIED
+prop15       |     0.029 |          10 |          32 |      71.5 | NOT VERIFIED
+prop16       |     0.028 |          18 |          64 |      71.7 | NOT VERIFIED
+prop17       |     0.027 |          13 |          40 |      71.7 | NOT VERIFIED
+prop18       |     0.028 |          19 |          74 |      72.0 | NOT VERIFIED
+prop19       |     0.028 |          18 |          64 |      71.8 | NOT VERIFIED
+prop20       |     0.028 |          18 |          56 |      71.7 | NOT VERIFIED
+
+Summary: 8 verified, 12 not verified, 0 error(s).
+Total time: 7.233 s
