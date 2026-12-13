@@ -1,0 +1,13 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg3/SharedMemory5_A3.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/action/sharedmemory5_3M_act_m2_props | Mode: complet | 2026-12-13 15:02:06
+
+Full construction: 1300000 states, 13020000 arcs, 0.294 s, 429.7 MB
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    16.620 |     2660000 |    39486000 |    2808.2 | VERIFIED
+prop2        |     7.466 |     1240000 |    12354000 |    2444.0 | VERIFIED
+prop3        |    16.710 |     2660000 |    38124000 |    2807.6 | VERIFIED
+prop4        |     2.858 |      424000 |     4096800 |    1425.4 | VERIFIED
+prop5        |     3.388 |      544000 |     4962800 |    1664.0 | VERIFIED

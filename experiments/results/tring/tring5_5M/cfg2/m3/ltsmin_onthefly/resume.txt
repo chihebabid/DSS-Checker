@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_5M/cfg2/tring5_A2.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_5M/action/tring5_5M_act_m3_props | Mode: onthefly | 2026-12-13 14:54:12
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.036 |         155 |        1065 |      77.4 | NOT VERIFIED
+prop2        |     0.035 |          81 |         421 |      74.4 | NOT VERIFIED
+prop3        |     0.045 |         868 |        5255 |      96.1 | NOT VERIFIED
+prop4        |     0.035 |         229 |        1461 |      79.8 | NOT VERIFIED
+prop5        |     0.033 |         193 |        1223 |      78.4 | NOT VERIFIED
+prop6        |     0.030 |          67 |         302 |      73.9 | NOT VERIFIED
+prop7        |     0.047 |        1192 |        7723 |     103.7 | NOT VERIFIED
+prop8        |     0.027 |          16 |          56 |      66.2 | NOT VERIFIED
+prop9        |     0.034 |         155 |        1065 |      77.4 | NOT VERIFIED
+prop10       |     0.038 |         155 |        1064 |      77.4 | NOT VERIFIED
+prop11       |     0.030 |          16 |          56 |      66.2 | NOT VERIFIED
+prop12       |     0.029 |          16 |          51 |      68.3 | NOT VERIFIED
+prop13       |     0.033 |          27 |         111 |      68.7 | NOT VERIFIED
+prop14       |     0.041 |         663 |        4182 |      91.2 | NOT VERIFIED
+prop15       |     0.028 |          16 |          53 |      68.5 | NOT VERIFIED
+prop16       |     0.035 |          81 |         421 |      74.4 | NOT VERIFIED
+prop17       |     0.038 |         370 |        1989 |      82.0 | NOT VERIFIED
+prop18       |     0.035 |          56 |         224 |      73.4 | NOT VERIFIED
+prop19       |     0.028 |          16 |          56 |      66.5 | NOT VERIFIED
+prop20       |     0.036 |         197 |        1257 |      78.4 | NOT VERIFIED
+
+Summary: 0 verified, 20 not verified, 0 error(s).
+Total time: 0.995 s

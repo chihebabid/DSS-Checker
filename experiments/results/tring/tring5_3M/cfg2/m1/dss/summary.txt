@@ -1,0 +1,15 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_3M/cfg2/tring5_A2_3M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_3M/action/tring5_3M_act_m1.ltl
+Log        : mc_tring5_A2_3M_tring5_3M_act_m1_20261213_143634.log
+Running...
+/home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/run_mc.sh : ligne 36 : 1284863 Processus arrêté      "$BIN" --file "$MODEL" --mc "$PROPS" "$@" > "$LOG" 2>&1
+
+==============================================================================
+DSS construction : n/a
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+------------------------------------------------------------------------------
+Properties: 0  |  verified: 0  |  violated: 0  |  skipped: 0
+Total verification time: 0 s
+WARNING: the program exited with code 137 (see the log)
