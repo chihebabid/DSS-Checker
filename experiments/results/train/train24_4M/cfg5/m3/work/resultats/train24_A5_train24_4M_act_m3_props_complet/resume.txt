@@ -1,0 +1,16 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_4M/cfg5/train24_A5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_4M/action/train24_4M_act_m3_props | Mode: complet | 2026-12-14 00:26:21
+
+Full construction: 1262067 states, 6742032 arcs, 20.077 s, 2195.7 MB
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    11.025 |     2524133 |    19664462 |    3182.5 | VERIFIED
+prop2        |     0.282 |       60168 |      259850 |     366.3 | VERIFIED
+prop3        |     9.352 |     2523924 |    13483512 |    3182.2 | VERIFIED
+prop4        |    11.932 |     2805102 |    21352948 |    3218.3 | VERIFIED
+prop5        |    11.661 |     2805102 |    21353270 |    3218.0 | VERIFIED
+prop6        |     0.896 |      220440 |     1077028 |     913.0 | VERIFIED
+prop7        |     7.655 |     1742970 |     9223277 |    2975.2 | VERIFIED
+prop8        |     0.319 |       59460 |      288850 |     364.0 | VERIFIED
