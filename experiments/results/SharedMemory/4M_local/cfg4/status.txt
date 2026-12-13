@@ -1,0 +1,6 @@
+m1: DSS 20/20 (exit 0, build 58214 ms, 59.2 s) | onthefly 16/20 proved (errors 0, truncated 4) | complet 16/20 proved (errors 0, truncated 4) | disagreements 0
+m2: DSS 20/20 (exit 0, build 58502 ms, 58.6 s) | onthefly 16/20 proved (errors 0, truncated 4) | complet 16/20 proved (errors 0, truncated 4) | disagreements 0
+m3: DSS 20/20 (exit 0, build 58784 ms, 58.9 s) | onthefly 17/20 proved (errors 0, truncated 3) | complet 17/20 proved (errors 0, truncated 3) | disagreements 0
+m4: DSS 20/20 (exit 0, build 58767 ms, 58.8 s) | onthefly 17/20 proved (errors 0, truncated 3) | complet 17/20 proved (errors 0, truncated 3) | disagreements 0
+
+FAILED: LTSmin onthefly m1 LTSmin complet m1 LTSmin onthefly m2 LTSmin complet m2 LTSmin onthefly m3 LTSmin complet m3 LTSmin onthefly m4 LTSmin complet m4

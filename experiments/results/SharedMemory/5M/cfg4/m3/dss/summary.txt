@@ -1,0 +1,47 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg4/SharedMemory5_A4_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/action/sharedmemory5_5M_act_m3.ltl
+Log        : mc_SharedMemory5_A4_5M_sharedmemory5_5M_act_m3_20261213_184621.log
+Running...
+
+==============================================================================
+DSS construction : 63129 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |         141 |        515 |        736 |       1180 |          815 |           220 |           41
+       1 |          86 |        350 |        386 |        520 |          430 |           185 |           36
+       2 |          86 |        350 |        386 |        520 |          430 |           185 |           36
+       3 |          86 |        350 |        386 |        520 |          430 |           185 |           36
+       4 |          86 |        350 |        386 |        520 |          430 |           185 |           36
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |         485 |       1915 |       2280 |       3260 |         2535 |           960 |          185
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 765620 meta-states built, 765135 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     2       VERIFIED   0.00011        !Begin_Ext_Acc_3_4 W (Begin_Ext_Acc_1_3 || Req_Ext_Acc_3)
+1     2       VERIFIED   0.040056       <>[]!End_Own_Acc_3_3 -> <>[]!Begin_Own_Acc_3
+2     2       VERIFIED   9.7e-05        <>End_Ext_Acc_3_5 -> <>Req_Ext_Acc_3
+3     2       VIOLATED   0.001409       [](Begin_Ext_Acc_3_1 -> (Begin_Ext_Acc_3_1 U (!Begin_Ext_...
+4     2       VERIFIED   8.2e-05        !Begin_Ext_Acc_3_5 W Req_Ext_Acc_3
+5     2       VERIFIED   0.000752       []<>Begin_Ext_Acc_3_1 -> []<>Req_Ext_Acc_3
+6     2       VERIFIED   7.6e-05        !End_Ext_Acc_3_4 W (Req_Ext_Acc_3 || End_Ext_Acc_3_5)
+7     2       VERIFIED   0.000634       <>[]!Req_Ext_Acc_3 -> <>[]!End_Ext_Acc_3_1
+8     2       VERIFIED   7.8e-05        <>End_Ext_Acc_3_1 -> <>Req_Ext_Acc_3
+9     2       VIOLATED   0.001301       [](End_Ext_Acc_3_1 -> (End_Ext_Acc_3_1 U (!End_Ext_Acc_3_...
+10    2       VIOLATED   3e-05          []<>Req_Ext_Acc_3
+11    2       VIOLATED   0.000199       <>End_Own_Acc_3_3
+12    2       VIOLATED   0.000205       []!Req_Ext_Acc_3
+13    2       VIOLATED   0.000265       <>[]!Req_Ext_Acc_3
+14    2       VIOLATED   0.000252       !End_Own_Acc_3_3 U End_Ext_Acc_3_5
+15    2       VIOLATED   0.000871       !End_Ext_Acc_3_4 W End_Own_Acc_3_3
+16    2       VIOLATED   0.000856       [](End_Own_Acc_3_3 -> <>Begin_Ext_Acc_3_5)
+17    2       VIOLATED   0.000561       []<>Req_Ext_Acc_3 -> []<>Begin_Ext_Acc_3_2
+18    2       VIOLATED   0.000513       <>[]!Begin_Own_Acc_3 -> <>[]!End_Ext_Acc_3_5
+19    2       VIOLATED   0.001176       [](Req_Ext_Acc_3 -> (Req_Ext_Acc_3 U (!Req_Ext_Acc_3 W En...
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 8  |  violated: 12  |  skipped: 0
+Total verification time: 0.049523 s
