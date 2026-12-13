@@ -1,0 +1,47 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_5M/cfg1/tring10_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_5M/action/tring10_5M_act_m5.ltl
+Log        : mc_tring10_5M_tring10_5M_act_m5_20261213_202028.log
+Running...
+
+==============================================================================
+DSS construction : 2426 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |         395 |       3767 |       2760 |       5476 |         3767 |           482 |           63
+       1 |         312 |        312 |       1185 |          0 |          312 |            11 |           11
+       2 |         523 |        523 |       2007 |          0 |          523 |            11 |           11
+       3 |         898 |        898 |       3465 |          0 |          898 |            11 |           11
+       4 |        6922 |      30494 |      36246 |      28480 |        30494 |          1001 |          231
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |        9050 |      35994 |      45663 |      33956 |        35994 |          1516 |          327
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 95125 meta-states built, 86075 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     4       VERIFIED   0.272447       <>[]!OtherProcess_9_7_10
+1     4       VERIFIED   0.225141       []<>OtherProcess_10_9_0 -> []<>OtherProcess_8_6_3
+2     4       VERIFIED   0.222855       <>[]!OtherProcess_8_4_5 -> <>[]!OtherProcess_9_0_6
+3     4       VERIFIED   0.224566       [](OtherProcess_10_4_7 -> (OtherProcess_10_4_7 U (!OtherP...
+4     4       VERIFIED   0.225575       <>OtherProcess_10_2_8 -> <>OtherProcess_8_10_7
+5     4       VERIFIED   0.22609        !OtherProcess_8_9_5 W (OtherProcess_8_8_0 || OtherProcess...
+6     4       VERIFIED   0.219527       []!OtherProcess_9_4_7
+7     4       VERIFIED   0.224931       [](OtherProcess_8_9_1 -> <>(OtherProcess_9_2_3 || OtherPr...
+8     4       VERIFIED   0.221529       [](OtherProcess_10_1_3 -> <>OtherProcess_10_7_3)
+9     4       VERIFIED   0.314964       []<>OtherProcess_9_10_0
+10    4       VIOLATED   0.22291        []<>OtherProcess_9_9_0
+11    4       VIOLATED   0.100943       <>OtherProcess_9_0_5
+12    4       VIOLATED   0.335021       []!OtherProcess_10_9_1
+13    4       VIOLATED   0.112558       !OtherProcess_8_3_5 U OtherProcess_9_5_9
+14    4       VIOLATED   0.316955       !OtherProcess_9_3_2 W OtherProcess_10_2_5
+15    4       VIOLATED   0.321674       [](OtherProcess_9_4_5 -> <>OtherProcess_9_2_9)
+16    4       VIOLATED   0.293958       [](OtherProcess_8_8_6 -> <>(OtherProcess_8_3_10 || OtherP...
+17    4       VIOLATED   0.229613       []<>(OtherProcess_9_9_2 || OtherProcess_10_7_1)
+18    4       VIOLATED   0.330639       <>OtherProcess_9_9_3 -> <>OtherProcess_9_10_4
+19    4       VIOLATED   0.296684       !OtherProcess_10_0_1 W (OtherProcess_8_0_9 || OtherProces...
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 10  |  violated: 10  |  skipped: 0
+Total verification time: 4.93858 s

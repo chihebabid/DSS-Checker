@@ -1,0 +1,3 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_4M/cfg2/tring10_A2.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_4M/action/tring10_4M_act_m1_props | Mode: complet | 2026-12-13 20:06:27
+
+ERROR: state space construction failed (see resultats/tring10_A2_tring10_4M_act_m1_props_complet/logs/construction.log)

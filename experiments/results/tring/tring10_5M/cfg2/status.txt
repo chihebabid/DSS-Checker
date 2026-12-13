@@ -1,0 +1,7 @@
+m1: DSS 0/20 (exit 137, build n/a ms, 1016.6 s) | onthefly 20/20 proved (errors 0, truncated 0) | complet 0/20 proved (errors 1, truncated 0)
+m2: DSS not run (construction failed on the first module) | onthefly 20/20 proved (errors 0, truncated 0) | complet 0/20 proved (errors 1, truncated 0)
+m3: DSS not run (construction failed on the first module) | onthefly 20/20 proved (errors 0, truncated 0) | complet 0/20 proved (errors 1, truncated 0)
+m4: DSS not run (construction failed on the first module) | onthefly 19/20 proved (errors 1, truncated 0) | complet 0/20 proved (errors 1, truncated 0)
+m5: DSS not run (construction failed on the first module) | onthefly 20/20 proved (errors 0, truncated 0) | complet 0/20 proved (errors 1, truncated 0)
+
+FAILED: DSS m1 LTSmin complet m1 LTSmin complet m2 LTSmin complet m3 LTSmin onthefly m4 LTSmin complet m4 LTSmin complet m5
