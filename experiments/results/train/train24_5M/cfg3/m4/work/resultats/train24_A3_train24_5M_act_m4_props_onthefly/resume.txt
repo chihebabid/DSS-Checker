@@ -5,3 +5,23 @@ Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
 prop1        |     7.075 |     2256229 |    17816614 |    3105.6 | VERIFIED
 prop2        |     0.333 |      113658 |      553935 |     536.4 | VERIFIED
 prop3        |     5.443 |     1898021 |    10397249 |    3006.6 | VERIFIED
+prop4        |     8.913 |     2511865 |    19370560 |    3152.2 | VERIFIED
+prop5        |     8.366 |     2511865 |    19452809 |    3152.4 | VERIFIED
+prop6        |     0.283 |       94560 |      425439 |     468.1 | VERIFIED
+prop7        |     4.964 |     1568915 |     8409576 |    2865.4 | VERIFIED
+prop8        |     0.129 |       28647 |      125982 |     217.8 | VERIFIED
+prop9        |     7.140 |     2256221 |    17305324 |    3105.1 | VERIFIED
+prop10       |     0.032 |          81 |         337 |      73.2 | NOT VERIFIED
+prop11       |     0.031 |          81 |         330 |      73.2 | NOT VERIFIED
+prop12       |     0.030 |         103 |         413 |      73.7 | NOT VERIFIED
+prop13       |     0.035 |          99 |         396 |      73.6 | NOT VERIFIED
+prop14       |     0.041 |          81 |         306 |      73.1 | NOT VERIFIED
+prop15       |     0.032 |          81 |         328 |      73.2 | NOT VERIFIED
+prop16       |     0.030 |          99 |         372 |      73.6 | NOT VERIFIED
+prop17       |     0.030 |          81 |         330 |      73.2 | NOT VERIFIED
+prop18       |     0.036 |         692 |        2776 |      86.5 | NOT VERIFIED
+prop19       |     0.031 |          81 |         319 |      72.9 | NOT VERIFIED
+prop20       |     0.028 |          99 |         344 |      73.2 | NOT VERIFIED
+
+Summary: 9 verified, 11 not verified, 0 error(s).
+Total time: 44.052 s
