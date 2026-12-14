@@ -1,0 +1,8 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/cfg3/train24_A3.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/action/train24_5M_act_m2_props | Mode: onthefly | 2026-12-14 21:45:24
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     9.153 |     2256229 |    17816614 |    3104.9 | VERIFIED
+prop2        |     0.426 |      113658 |      553935 |     536.5 | VERIFIED
+prop3        |     0.221 |       56829 |      248553 |     328.3 | VERIFIED
+prop4        |     6.707 |     2245759 |    12175193 |    3103.0 | VERIFIED
