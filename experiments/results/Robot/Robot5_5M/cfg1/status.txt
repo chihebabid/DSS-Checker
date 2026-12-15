@@ -1,7 +1,0 @@
-m1: DSS 20/20 (exit 0, build 614 ms, 0.7 s) | onthefly 20/20 proved (errors 0, truncated 0) | complet 20/20 proved (errors 0, truncated 0) | disagreements 4
-m2: DSS 19/19 (exit 0, build 615 ms, 0.7 s) | onthefly 19/19 proved (errors 0, truncated 0) | complet 19/19 proved (errors 0, truncated 0) | disagreements 4
-m3: DSS 18/18 (exit 0, build 589 ms, 0.6 s) | onthefly 18/18 proved (errors 0, truncated 0) | complet 18/18 proved (errors 0, truncated 0) | disagreements 4
-m4: DSS 20/20 (exit 0, build 613 ms, 1.2 s) | onthefly 20/20 proved (errors 0, truncated 0) | complet 20/20 proved (errors 0, truncated 0) | disagreements 0
-m5: DSS 20/20 (exit 0, build 586 ms, 2.0 s) | onthefly 20/20 proved (errors 0, truncated 0) | complet 20/20 proved (errors 0, truncated 0) | disagreements 0
-
-ALL SETTLED

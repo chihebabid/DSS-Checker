@@ -1,3 +1,0 @@
-case,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,ltsmin_states,ltsmin_arcs,ltsmin_kind,ltsmin_states/dss_stored_states
-TRAIN24-5M-A1-m5 (LTSmin onthefly),17285,35215,80849,18106,35215,228,191512,1305592,max explored,840
-TRAIN24-5M-A1-m5 (LTSmin complet),17285,35215,80849,18106,35215,228,86515,411680,full,379

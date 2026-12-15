@@ -1,3 +1,0 @@
-case,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,ltsmin_states,ltsmin_arcs,ltsmin_kind,ltsmin_states/dss_stored_states
-ROBOT5-5M-A1-m5 (LTSmin onthefly),3135,10142,24598,152867,53614,20833,466751,3936502,max explored,22.4
-ROBOT5-5M-A1-m5 (LTSmin complet),3135,10142,24598,152867,53614,20833,184756,1137708,full,8.87

@@ -1,3 +1,0 @@
-Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_5M/cfg2/tring5_A2.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_5M/action/tring5_5M_act_m5_props | Mode: complet | 2026-12-13 14:55:13
-
-ERROR: state space construction failed (see resultats/tring5_A2_tring5_5M_act_m5_props_complet/logs/construction.log)

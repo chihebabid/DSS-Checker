@@ -14,7 +14,7 @@
 [](r_stops -> <>r_starts)
 <>r_starts -> <>r_stops
 []<>(r_stops || r_starts)
-<>r_stops
+<>r_stop
 !r_starts U r_stops
 !r_starts W r_stops
 []<>r_stops

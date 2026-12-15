@@ -1,3 +1,0 @@
-case,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,ltsmin_states,ltsmin_arcs,ltsmin_kind,ltsmin_states/dss_stored_states
-SLB2-3M-A1-m1 (LTSmin onthefly),324,12286,15012,24338,12286,12286,1830,8212,max explored,0.149
-SLB2-3M-A1-m1 (LTSmin complet),324,12286,15012,24338,12286,12286,832,2650,full,0.0677

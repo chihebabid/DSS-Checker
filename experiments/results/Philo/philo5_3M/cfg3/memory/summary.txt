@@ -1,9 +1,0 @@
-[PHILO5-3M-A3-m1] 20 formulas | DSS-Checker: 18.4-19.0 MB (mean 18.8) | LTSmin full: 83.7-96.3 MB (mean 90.7) | LTSmin onthefly: 64.8-77.4 MB (mean 71.8) | construction: DSS-Checker 6.3 MB, LTSmin full 305.0 MB
-   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_3M/cfg3/memory/memory-plots/PHILO5-3M-A3-m1.pdf / .png
-[PHILO5-3M-A3-m2] 20 formulas | DSS-Checker: 18.5-19.1 MB (mean 18.7) | LTSmin full: 83.6-96.3 MB (mean 90.2) | LTSmin onthefly: 64.8-77.4 MB (mean 71.4) | construction: DSS-Checker 6.3 MB, LTSmin full 304.7 MB
-   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_3M/cfg3/memory/memory-plots/PHILO5-3M-A3-m2.pdf / .png
-[PHILO5-3M-A3-m3] 20 formulas | DSS-Checker: 18.5-19.1 MB (mean 18.8) | LTSmin full: 83.7-96.3 MB (mean 90.9) | LTSmin onthefly: 64.9-77.6 MB (mean 72.0) | construction: DSS-Checker 6.3 MB, LTSmin full 304.6 MB
-   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_3M/cfg3/memory/memory-plots/PHILO5-3M-A3-m3.pdf / .png
-[PHILO5-3M-A3-all] 60 formulas | DSS-Checker: 18.4-19.1 MB (mean 18.8) | LTSmin full: 83.6-96.3 MB (mean 90.6) | LTSmin onthefly: 64.8-77.6 MB (mean 71.7) | construction: DSS-Checker 6.3 MB, LTSmin full 305.0 MB
-   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_3M/cfg3/memory/memory-plots/PHILO5-3M-A3-all.pdf / .png
-   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_3M/cfg3/memory/memoire.csv
