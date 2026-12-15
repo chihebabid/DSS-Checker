@@ -103,7 +103,7 @@ def robot_pool(places):
         for lst in (pool_t, pool_f):
             if i < len(lst) and lst[i] not in seen:
                 seen.add(lst[i]); out.append(lst[i])
-    return out
+    return out[:60]                                   # enough for 10 + 10 agreed formulas
 
 
 # ---------------------------------------------------------------- screening
