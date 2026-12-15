@@ -1,0 +1,25 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Robot/Robot5/Robot5_3M.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Robot/Robot5/action_5M/robot5_5M_act_m3_props | Mode: onthefly | 2026-12-15 07:44:33
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.180 |       63206 |      329758 |     323.9 | VERIFIED
+prop2        |     1.201 |      491060 |     4113818 |     978.0 | VERIFIED
+prop3        |     1.187 |      491060 |     4113818 |     978.2 | VERIFIED
+prop4        |     0.028 |          25 |          52 |      69.9 | NOT VERIFIED
+prop5        |     0.175 |       63206 |      329758 |     323.8 | VERIFIED
+prop6        |     1.164 |      466751 |     3850703 |     963.5 | VERIFIED
+prop7        |     1.164 |      466751 |     3850703 |     963.4 | VERIFIED
+prop8        |     0.136 |        3186 |       12652 |     244.8 | NOT VERIFIED
+prop9        |     0.030 |          19 |          35 |      69.7 | NOT VERIFIED
+prop10       |     0.030 |          19 |          34 |      69.7 | NOT VERIFIED
+prop11       |     0.028 |          19 |          36 |      69.6 | NOT VERIFIED
+prop12       |     0.028 |          52 |         145 |      70.2 | NOT VERIFIED
+prop13       |     0.028 |          19 |          36 |      69.5 | NOT VERIFIED
+prop14       |     0.030 |          57 |         103 |      71.0 | NOT VERIFIED
+prop15       |     0.027 |          19 |          35 |      69.7 | NOT VERIFIED
+prop16       |     0.029 |          19 |          36 |      69.7 | NOT VERIFIED
+prop17       |     0.029 |          57 |         103 |      71.0 | NOT VERIFIED
+prop18       |     0.027 |          19 |          34 |      69.6 | NOT VERIFIED
+
+Summary: 6 verified, 12 not verified, 0 error(s).
+Total time: 5.928 s

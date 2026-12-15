@@ -1,0 +1,1 @@
+[](r_stops -> (r_stops U (!r_stops W r_starts)))

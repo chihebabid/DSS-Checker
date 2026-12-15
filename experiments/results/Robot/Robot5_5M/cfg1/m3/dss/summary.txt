@@ -1,0 +1,45 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Robot/Robot5/Robot5_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Robot/Robot5/action_5M/robot5_5M_act_m3.ltl
+Log        : mc_Robot5_5M_robot5_5M_act_m3_20261215_074433.log
+Running...
+
+==============================================================================
+DSS construction : 589 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |         286 |        286 |        880 |          0 |          286 |            11 |           11
+       1 |         286 |        286 |        880 |          0 |          286 |            11 |           11
+       2 |         286 |        286 |        880 |          0 |          286 |            11 |           11
+       3 |        1991 |       8998 |      21078 |       7007 |         8998 |          1352 |          351
+       4 |         286 |        286 |        880 |     145860 |        43758 |         19448 |           66
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |        3135 |      10142 |      24598 |     152867 |        53614 |         20833 |          450
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 9955 meta-states built, 6820 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     2       VERIFIED   6.3e-05        !r_stops W p_sop
+1     2       VERIFIED   0.003073       []<>r_stops -> []<>p_sop
+2     2       VERIFIED   0.003203       <>[]!p_sop -> <>[]!r_stops
+3     2       VERIFIED   0.003242       [](p_sop -> (p_sop U (!p_sop W r_stops)))
+4     2       VERIFIED   2.3e-05        <>r_stops -> <>p_sop
+5     2       VERIFIED   0.003337       []<>p_sop -> []<>r_stops
+6     2       VERIFIED   0.003257       <>[]!r_stops -> <>[]!p_sop
+7     2       VERIFIED   0.003233       [](r_stops -> (r_stops U (!r_stops W p_sop)))
+8     2       VIOLATED   0.00054        []<>p_sop
+9     2       VIOLATED   2.1e-05        <>p_sop
+10    2       VIOLATED   2.2e-05        []!p_sop
+11    2       VIOLATED   0.003642       <>[]!p_sop
+12    2       VIOLATED   3e-05          !p_sop U r_stops
+13    2       VIOLATED   0.001807       [](p_sop -> <>r_stops)
+14    2       VIOLATED   0.000528       []<>(r_stops || p_sop)
+15    2       VIOLATED   2.6e-05        !p_sop W r_stops
+16    2       VIOLATED   0.000114       <>p_sop -> <>r_stops
+17    2       VIOLATED   2.9e-05        !r_stops U p_sop
+------------------------------------------------------------------------------
+Properties: 18  |  verified: 8  |  violated: 10  |  skipped: 0
+Total verification time: 0.02619 s

@@ -1,0 +1,41 @@
+cas,propriete,module,formule,dss_temps_s,dss_verdict,ltsmin_temps_s,ltsmin_verdict,ltsmin_etats,ltsmin_arcs,ltsmin_mem_mo,dss_construction_s,ltsmin_construction_s,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,dss_local_graphs,ltsmin_full_states,ltsmin_full_arcs
+ROBOT5-4M-A1-m1 (LTSmin onthefly),1,0,<>r_starts,2.8e-05,verifiee,0.029,verifiee,12,11,69.4,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),2,0,!r_stops U r_starts,5e-06,verifiee,0.029,verifiee,12,11,69.4,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),3,0,!r_stops W r_starts,3e-06,verifiee,0.027,verifiee,12,11,69.4,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),4,0,[]<>r_starts -> []<>r_stops,0.003059,verifiee,1.141,verifiee,466751,3875013,962.7,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),5,0,<>[]!r_stops -> <>[]!r_starts,0.00308,verifiee,1.173,verifiee,466751,3875013,963.0,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),6,0,[](r_stops -> (r_stops U (!r_stops W r_starts))),0.003544,verifiee,0.029,violee,85,236,71.7,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),7,0,<>r_stops -> <>r_starts,9e-06,verifiee,0.027,verifiee,12,11,69.6,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),8,0,[]<>r_stops -> []<>r_starts,0.003255,verifiee,1.205,verifiee,491061,4078072,978.2,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),9,0,<>[]!r_starts -> <>[]!r_stops,0.00311,verifiee,1.222,verifiee,491061,4078072,978.1,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),10,0,[](r_starts -> (r_starts U (!r_starts W r_stops))),0.00308,verifiee,0.032,violee,21,58,69.8,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),11,0,[]<>r_starts,0.000738,violee,0.026,violee,32,55,69.7,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),12,0,[]!r_stops,0.00218,violee,0.028,violee,21,43,69.9,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),13,0,<>[]!r_starts,0.001411,violee,0.067,violee,4582,26440,148.0,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),14,0,[](r_stops -> <>r_starts),0.000865,violee,0.028,violee,88,230,70.7,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),15,0,<>r_starts -> <>r_stops,6.7e-05,violee,0.027,violee,57,113,71.5,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),16,0,[]<>(r_stops || r_starts),0.000748,violee,0.031,violee,32,53,69.7,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),17,0,<>r_stops,5.3e-05,violee,0.03,violee,57,102,70.2,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),18,0,!r_starts U r_stops,0.000713,violee,0.031,violee,17,43,69.6,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),19,0,!r_starts W r_stops,0.000684,violee,0.026,violee,17,43,69.8,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin onthefly),20,0,[]<>r_stops,0.000705,violee,0.029,violee,57,103,71.2,0.475,,2849,9856,23718,152867,53328,20877,494,,
+ROBOT5-4M-A1-m1 (LTSmin complet),1,0,<>r_starts,2.8e-05,verifiee,0.037,verifiee,12,11,76.9,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),2,0,!r_stops U r_starts,5e-06,verifiee,0.035,verifiee,12,11,76.9,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),3,0,!r_stops W r_starts,3e-06,verifiee,0.038,verifiee,12,11,76.9,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),4,0,[]<>r_starts -> []<>r_stops,0.003059,verifiee,1.444,verifiee,466751,3875013,970.3,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),5,0,<>[]!r_stops -> <>[]!r_starts,0.00308,verifiee,1.416,verifiee,466751,3875013,970.2,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),6,0,[](r_stops -> (r_stops U (!r_stops W r_starts))),0.003544,verifiee,0.036,violee,85,236,79.1,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),7,0,<>r_stops -> <>r_starts,9e-06,verifiee,0.035,verifiee,12,11,76.9,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),8,0,[]<>r_stops -> []<>r_starts,0.003255,verifiee,1.532,verifiee,491061,4078072,985.2,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),9,0,<>[]!r_starts -> <>[]!r_stops,0.00311,verifiee,1.562,verifiee,491061,4078072,985.6,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),10,0,[](r_starts -> (r_starts U (!r_starts W r_stops))),0.00308,verifiee,0.036,violee,21,58,77.3,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),11,0,[]<>r_starts,0.000738,violee,0.039,violee,32,55,77.0,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),12,0,[]!r_stops,0.00218,violee,0.034,violee,21,43,77.2,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),13,0,<>[]!r_starts,0.001411,violee,0.126,violee,4582,26440,155.1,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),14,0,[](r_stops -> <>r_starts),0.000865,violee,0.038,violee,88,230,77.9,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),15,0,<>r_starts -> <>r_stops,6.7e-05,violee,0.041,violee,57,113,78.6,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),16,0,[]<>(r_stops || r_starts),0.000748,violee,0.038,violee,32,53,76.9,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),17,0,<>r_stops,5.3e-05,violee,0.039,violee,57,102,77.5,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),18,0,!r_starts U r_stops,0.000713,violee,0.048,violee,17,43,77.0,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),19,0,!r_starts W r_stops,0.000684,violee,0.063,violee,17,43,77.1,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
+ROBOT5-4M-A1-m1 (LTSmin complet),20,0,[]<>r_stops,0.000705,violee,0.061,violee,57,103,78.5,0.475,0.425,2849,9856,23718,152867,53328,20877,494,184756,1137708
