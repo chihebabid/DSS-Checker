@@ -1,0 +1,47 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo5/5M/cfg9/Philo5_A9_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo5/5M/philo5_5M_m4.ltl
+Log        : mc_Philo5_A9_5M_philo5_5M_m4_20261216_001327.log
+Running...
+
+==============================================================================
+DSS construction : 1 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+       1 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+       2 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+       3 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+       4 |         139 |        198 |        534 |         59 |          198 |             9 |            6
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |         695 |        990 |       2670 |        295 |          990 |            45 |           30
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 760 meta-states built, 65 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     3       VIOLATED   0.000626       [](Think_4 <= 1)
+1     3       VERIFIED   0.00081        []!((Think_4 == 1) && (Eat_4 == 1))
+2     3       VIOLATED   0.000558       []((Think_4 == 1) || (Catch1_4 == 1) || (Catch2_4 == 1) |...
+3     3       VIOLATED   0.000517       (Think_4 == 1) && (Eat_4 == 0)
+4     3       VIOLATED   0.001454       []((Eat_4 == 1) -> ((Eat_4 == 1) W (Think_4 == 1)))
+5     3       VERIFIED   0.000864       []((Catch1_4 == 1) -> ((Catch1_4 == 1) W (Eat_4 == 1)))
+6     3       VERIFIED   0.000796       []((Catch2_4 == 1) -> ((Catch2_4 == 1) W (Eat_4 == 1)))
+7     3       VERIFIED   0.000899       []((Think_4 == 1) -> ((Think_4 == 1) W ((Catch1_4 == 1) |...
+8     3       VERIFIED   0.000505       (Eat_4 == 0) W ((Catch1_4 == 1) || (Catch2_4 == 1))
+9     3       VERIFIED   0.000785       []((Think_4 == 0) -> ((Think_4 == 0) W (Eat_4 == 1)))
+10    3       VIOLATED   0.000697       []<>(Eat_4 == 1) -> []<>(Think_4 == 1)
+11    3       VIOLATED   0.000539       <>(Eat_4 == 1)
+12    3       VIOLATED   0.00106        []<>(Eat_4 == 1)
+13    3       VIOLATED   0.000663       []((Catch1_4 == 1) -> <>(Eat_4 == 1))
+14    3       VERIFIED   0.000776       []((Think_4 == 1) -> <>(Think_4 == 0))
+15    3       VIOLATED   0.000576       <>[](Think_4 == 1)
+16    3       VIOLATED   0.0005         (Catch2_4 == 0) U (Catch1_4 == 1)
+17    3       VIOLATED   0.001604       []((Eat_4 == 1) -> <>(Think_4 == 1))
+18    3       VIOLATED   0.000544       (Think_4 == 1) U (Eat_4 == 1)
+19    3       VIOLATED   0.000664       []<>(Catch1_4 == 1) -> []<>(Eat_4 == 1)
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 7  |  violated: 13  |  skipped: 0
+Total verification time: 0.015437 s

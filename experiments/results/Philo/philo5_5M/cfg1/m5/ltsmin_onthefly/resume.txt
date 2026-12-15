@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo5/5M/cfg1/Philo5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo5/5M/philo5_5M_m5_props | Mode: onthefly | 2026-12-16 00:08:41
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.030 |         243 |         947 |      72.6 | VERIFIED
+prop2        |     0.029 |         243 |         947 |      72.4 | VERIFIED
+prop3        |     0.030 |         243 |         947 |      72.4 | VERIFIED
+prop4        |     0.023 |           1 |           0 |      59.8 | VERIFIED
+prop5        |     0.030 |         297 |        1121 |      72.9 | VERIFIED
+prop6        |     0.032 |         324 |        1315 |      73.1 | VERIFIED
+prop7        |     0.029 |         324 |        1315 |      73.1 | VERIFIED
+prop8        |     0.029 |         459 |        1931 |      74.2 | VERIFIED
+prop9        |     0.028 |         216 |         492 |      72.1 | VERIFIED
+prop10       |     0.030 |         378 |        1683 |      73.4 | VERIFIED
+prop11       |     0.026 |          13 |          58 |      69.3 | NOT VERIFIED
+prop12       |     0.029 |           5 |          24 |      59.8 | NOT VERIFIED
+prop13       |     0.027 |           5 |          34 |      59.9 | NOT VERIFIED
+prop14       |     0.033 |          17 |          89 |      71.1 | NOT VERIFIED
+prop15       |     0.032 |          32 |         149 |      69.6 | NOT VERIFIED
+prop16       |     0.029 |           4 |          40 |      59.8 | NOT VERIFIED
+prop17       |     0.028 |           5 |          43 |      60.0 | NOT VERIFIED
+prop18       |     0.031 |          10 |          41 |      68.8 | NOT VERIFIED
+prop19       |     0.023 |           5 |          43 |      59.9 | NOT VERIFIED
+prop20       |     0.030 |          52 |         140 |      72.0 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 0.886 s

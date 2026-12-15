@@ -1,0 +1,13 @@
+[PHILO5-5M-A7-m1] 20 formulas | DSS-Checker: 18.8-19.3 MB (mean 19.0) | LTSmin full: 70.8-94.8 MB (mean 85.5) | LTSmin onthefly: 50.7-74.8 MB (mean 65.5) | construction: DSS-Checker 6.5 MB, LTSmin full 305.8 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_5M/cfg7/memory/memory-plots/PHILO5-5M-A7-m1.pdf / .png
+[PHILO5-5M-A7-m2] 20 formulas | DSS-Checker: 18.8-19.3 MB (mean 19.0) | LTSmin full: 70.9-94.8 MB (mean 84.6) | LTSmin onthefly: 50.8-74.9 MB (mean 64.6) | construction: DSS-Checker 6.6 MB, LTSmin full 305.9 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_5M/cfg7/memory/memory-plots/PHILO5-5M-A7-m2.pdf / .png
+[PHILO5-5M-A7-m3] 20 formulas | DSS-Checker: 18.7-19.3 MB (mean 19.0) | LTSmin full: 70.8-94.9 MB (mean 84.6) | LTSmin onthefly: 50.8-74.8 MB (mean 64.6) | construction: DSS-Checker 6.7 MB, LTSmin full 306.7 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_5M/cfg7/memory/memory-plots/PHILO5-5M-A7-m3.pdf / .png
+[PHILO5-5M-A7-m4] 20 formulas | DSS-Checker: 18.8-19.3 MB (mean 19.1) | LTSmin full: 70.8-94.7 MB (mean 84.4) | LTSmin onthefly: 50.6-74.8 MB (mean 64.4) | construction: DSS-Checker 6.4 MB, LTSmin full 306.0 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_5M/cfg7/memory/memory-plots/PHILO5-5M-A7-m4.pdf / .png
+[PHILO5-5M-A7-m5] 20 formulas | DSS-Checker: 18.8-19.4 MB (mean 19.1) | LTSmin full: 71.0-94.8 MB (mean 84.3) | LTSmin onthefly: 51.0-75.0 MB (mean 64.3) | construction: DSS-Checker 6.4 MB, LTSmin full 305.6 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_5M/cfg7/memory/memory-plots/PHILO5-5M-A7-m5.pdf / .png
+[PHILO5-5M-A7-all] 100 formulas | DSS-Checker: 18.7-19.4 MB (mean 19.0) | LTSmin full: 70.8-94.9 MB (mean 84.7) | LTSmin onthefly: 50.6-75.0 MB (mean 64.7) | construction: DSS-Checker 6.7 MB, LTSmin full 306.7 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_5M/cfg7/memory/memory-plots/PHILO5-5M-A7-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo5_5M/cfg7/memory/memoire.csv
