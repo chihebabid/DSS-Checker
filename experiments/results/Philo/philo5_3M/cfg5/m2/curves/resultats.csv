@@ -1,0 +1,41 @@
+cas,propriete,module,formule,dss_temps_s,dss_verdict,ltsmin_temps_s,ltsmin_verdict,ltsmin_etats,ltsmin_arcs,ltsmin_mem_mo,dss_construction_s,ltsmin_construction_s,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,dss_local_graphs,ltsmin_full_states,ltsmin_full_arcs
+PHILO5-3M-A5-m2 (LTSmin onthefly),1,1,[](Think_2 <= 1),0.00081,violee,0.021,violee,4,36,61.0,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),2,1,[]!((Think_2 == 1) && (Eat_2 == 1)),0.000678,verifiee,0.03,verifiee,393,1617,73.6,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),3,1,[]((Think_2 == 1) || (Catch1_2 == 1) || (Catch2_2 == 1) || (Eat_2 == 1)),0.000438,violee,0.023,violee,4,36,60.8,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),4,1,(Think_2 == 1) && (Eat_2 == 0),0.0004,violee,0.022,violee,4,26,61.0,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),5,1,[]((Eat_2 == 1) -> ((Eat_2 == 1) W (Think_2 == 1))),0.00083,violee,0.041,violee,15,71,71.3,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),6,1,[]((Catch1_2 == 1) -> ((Catch1_2 == 1) W (Eat_2 == 1))),0.000449,verifiee,0.032,verifiee,535,2393,74.6,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),7,1,[]((Catch2_2 == 1) -> ((Catch2_2 == 1) W (Eat_2 == 1))),0.000387,verifiee,0.029,verifiee,535,2393,75.0,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),8,1,[]((Think_2 == 1) -> ((Think_2 == 1) W ((Catch1_2 == 1) || (Catch2_2 == 1)))),0.0004,verifiee,0.028,verifiee,393,1617,73.5,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),9,1,(Eat_2 == 0) W ((Catch1_2 == 1) || (Catch2_2 == 1)),0.000301,verifiee,0.028,verifiee,327,816,73.2,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),10,1,[]((Think_2 == 0) -> ((Think_2 == 0) W (Eat_2 == 1))),0.0004,verifiee,0.028,verifiee,393,1617,73.5,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),11,1,[]<>(Eat_2 == 1) -> []<>(Think_2 == 1),0.000784,violee,0.025,violee,13,74,67.0,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),12,1,<>(Eat_2 == 1),0.000392,violee,0.028,violee,3,19,66.8,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),13,1,[]<>(Eat_2 == 1),0.000753,violee,0.023,violee,4,36,60.8,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),14,1,[]((Catch1_2 == 1) -> <>(Eat_2 == 1)),0.000462,violee,0.027,violee,10,56,67.0,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),15,1,[]((Think_2 == 1) -> <>(Think_2 == 0)),0.000406,verifiee,0.029,verifiee,393,1617,73.7,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),16,1,<>[](Think_2 == 1),0.000397,violee,0.026,violee,4,52,67.0,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),17,1,(Catch2_2 == 0) U (Catch1_2 == 1),0.00021,violee,0.029,violee,3,19,66.8,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),18,1,[]((Eat_2 == 1) -> <>(Think_2 == 1)),0.00082,violee,0.029,violee,15,67,71.0,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),19,1,(Think_2 == 1) U (Eat_2 == 1),0.00041,violee,0.025,violee,4,36,60.9,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin onthefly),20,1,[]<>(Catch1_2 == 1) -> []<>(Eat_2 == 1),0.000483,violee,0.028,violee,10,69,68.9,0.001,,296,563,1176,522,663,82,34,,
+PHILO5-3M-A5-m2 (LTSmin complet),1,1,[](Think_2 <= 1),0.00081,violee,0.037,violee,4,36,80.9,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),2,1,[]!((Think_2 == 1) && (Eat_2 == 1)),0.000678,verifiee,0.039,verifiee,393,1617,93.7,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),3,1,[]((Think_2 == 1) || (Catch1_2 == 1) || (Catch2_2 == 1) || (Eat_2 == 1)),0.000438,violee,0.032,violee,4,36,80.8,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),4,1,(Think_2 == 1) && (Eat_2 == 0),0.0004,violee,0.031,violee,4,26,80.9,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),5,1,[]((Eat_2 == 1) -> ((Eat_2 == 1) W (Think_2 == 1))),0.00083,violee,0.037,violee,15,71,91.2,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),6,1,[]((Catch1_2 == 1) -> ((Catch1_2 == 1) W (Eat_2 == 1))),0.000449,verifiee,0.059,verifiee,535,2393,94.8,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),7,1,[]((Catch2_2 == 1) -> ((Catch2_2 == 1) W (Eat_2 == 1))),0.000387,verifiee,0.041,verifiee,535,2393,94.8,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),8,1,[]((Think_2 == 1) -> ((Think_2 == 1) W ((Catch1_2 == 1) || (Catch2_2 == 1)))),0.0004,verifiee,0.04,verifiee,393,1617,93.7,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),9,1,(Eat_2 == 0) W ((Catch1_2 == 1) || (Catch2_2 == 1)),0.000301,verifiee,0.04,verifiee,327,816,93.2,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),10,1,[]((Think_2 == 0) -> ((Think_2 == 0) W (Eat_2 == 1))),0.0004,verifiee,0.04,verifiee,393,1617,93.8,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),11,1,[]<>(Eat_2 == 1) -> []<>(Think_2 == 1),0.000784,violee,0.033,violee,13,74,87.1,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),12,1,<>(Eat_2 == 1),0.000392,violee,0.032,violee,3,19,86.8,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),13,1,[]<>(Eat_2 == 1),0.000753,violee,0.031,violee,4,36,80.9,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),14,1,[]((Catch1_2 == 1) -> <>(Eat_2 == 1)),0.000462,violee,0.031,violee,10,56,86.9,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),15,1,[]((Think_2 == 1) -> <>(Think_2 == 0)),0.000406,verifiee,0.041,verifiee,393,1617,93.5,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),16,1,<>[](Think_2 == 1),0.000397,violee,0.038,violee,4,52,87.0,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),17,1,(Catch2_2 == 0) U (Catch1_2 == 1),0.00021,violee,0.043,violee,3,19,86.6,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),18,1,[]((Eat_2 == 1) -> <>(Think_2 == 1)),0.00082,violee,0.045,violee,15,67,91.1,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),19,1,(Think_2 == 1) U (Eat_2 == 1),0.00041,violee,0.037,violee,4,36,80.9,0.001,0.172,296,563,1176,522,663,82,34,393,1617
+PHILO5-3M-A5-m2 (LTSmin complet),20,1,[]<>(Catch1_2 == 1) -> []<>(Eat_2 == 1),0.000483,violee,0.037,violee,10,69,89.1,0.001,0.172,296,563,1176,522,663,82,34,393,1617
