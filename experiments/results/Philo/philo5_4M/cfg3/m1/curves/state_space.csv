@@ -1,0 +1,3 @@
+case,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,ltsmin_states,ltsmin_arcs,ltsmin_kind,ltsmin_states/dss_stored_states
+PHILO5-4M-A3-m1 (LTSmin onthefly),376,550,1348,564,712,69,535,2393,max explored,7.75
+PHILO5-4M-A3-m1 (LTSmin complet),376,550,1348,564,712,69,393,1617,full,5.7
