@@ -2,3 +2,46 @@ Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBal
 Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/simpleloadbal2_5M_m3.ltl
 Log        : mc_SimpleLoadBal2_A9_5M_simpleloadbal2_5M_m3_20261216_093807.log
 Running...
+
+==============================================================================
+DSS construction : 924487 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |        4622 |      86002 |     127928 |     125650 |        86002 |          3167 |          191
+       1 |        4622 |      86002 |     127928 |     125650 |        86002 |          3167 |          191
+       2 |         178 |        303 |        777 |        125 |          303 |             5 |            3
+       3 |         187 |        310 |        824 |        123 |          310 |             5 |            3
+       4 |         240 |        390 |       1106 |        150 |          390 |           390 |          240
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |        9849 |     173007 |     258563 |     251698 |       173007 |          6734 |          628
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 3477360 meta-states built, 3467511 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     2       VERIFIED   0.002412       [](server_idle_1 <= 1)
+1     2       VERIFIED   0.002341       []!((server_idle_1 >= 1) && (server_processed_1 >= 1))
+2     2       VERIFIED   0.002363       []((server_idle_1 >= 1) || (server_processed_1 >= 1) || (...
+3     2       VERIFIED   0.002357       []((server_processed_1 >= 1) -> ((server_processed_1 >= 1...
+4     2       VERIFIED   0.002375       []((server_waiting_1 >= 1) -> (server_idle_1 == 0))
+5     2       VERIFIED   0.002445       []((server_notification_1 >= 1) -> (server_waiting_1 >= 1))
+6     2       VERIFIED   0.002448       []((server_notification_ack_1 >= 1) -> (server_waiting_1 ...
+7     2       VERIFIED   2.8e-05        (server_idle_1 == 1) && (server_processed_1 == 0)
+8     2       VERIFIED   0.000194       (server_waiting_1 == 0) W (server_processed_1 >= 1)
+9     2       VERIFIED   0.002392       [](server_processed_1 <= 1)
+10    2       VIOLATED   0.00045        [](server_idle_1 >= 1)
+11    2       VIOLATED   0.001078       []((server_processed_1 >= 1) -> <>(server_idle_1 >= 1))
+12    2       VIOLATED   0.001147       []((server_notification_1 >= 1) -> <>(server_notification...
+13    2       VIOLATED   0.001199       []<>(server_processed_1 >= 1)
+14    2       VIOLATED   0.000377       (server_idle_1 == 0)
+15    2       VIOLATED   0.000217       (server_idle_1 >= 1) U (server_processed_1 >= 1)
+16    2       VIOLATED   0.001324       [](server_notification_1 == 0)
+17    2       VIOLATED   0.000182       <>(server_processed_1 >= 1)
+18    2       VIOLATED   0.000454       <>[](server_idle_1 == 0)
+19    2       VIOLATED   0.000438       [](server_processed_1 == 0)
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 10  |  violated: 10  |  skipped: 0
+Total verification time: 0.026221 s
