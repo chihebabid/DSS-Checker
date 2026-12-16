@@ -1,0 +1,4 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/cfg10/SimpleLoadBal2_A10_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/simpleloadbal2_5M_m1.ltl
+Log        : mc_SimpleLoadBal2_A10_5M_simpleloadbal2_5M_m1_20261216_230749.log
+Running...

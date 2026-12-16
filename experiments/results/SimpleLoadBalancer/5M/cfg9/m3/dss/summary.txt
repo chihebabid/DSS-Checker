@@ -1,10 +1,10 @@
 Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/cfg9/SimpleLoadBal2_A9_5M.pn
 Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/simpleloadbal2_5M_m3.ltl
-Log        : mc_SimpleLoadBal2_A9_5M_simpleloadbal2_5M_m3_20261216_093807.log
+Log        : mc_SimpleLoadBal2_A9_5M_simpleloadbal2_5M_m3_20261216_204600.log
 Running...
 
 ==============================================================================
-DSS construction : 924487 ms
+DSS construction : 902336 ms
 ==============================================================================
 DSS statistics
   Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
@@ -22,26 +22,26 @@ DSS statistics
 ==============================================================================
 #     Module  Result     Time (s)       Formula
 ------------------------------------------------------------------------------
-0     2       VERIFIED   0.002412       [](server_idle_1 <= 1)
-1     2       VERIFIED   0.002341       []!((server_idle_1 >= 1) && (server_processed_1 >= 1))
+0     2       VERIFIED   0.002399       [](server_idle_1 <= 1)
+1     2       VERIFIED   0.002296       []!((server_idle_1 >= 1) && (server_processed_1 >= 1))
 2     2       VERIFIED   0.002363       []((server_idle_1 >= 1) || (server_processed_1 >= 1) || (...
-3     2       VERIFIED   0.002357       []((server_processed_1 >= 1) -> ((server_processed_1 >= 1...
-4     2       VERIFIED   0.002375       []((server_waiting_1 >= 1) -> (server_idle_1 == 0))
-5     2       VERIFIED   0.002445       []((server_notification_1 >= 1) -> (server_waiting_1 >= 1))
-6     2       VERIFIED   0.002448       []((server_notification_ack_1 >= 1) -> (server_waiting_1 ...
-7     2       VERIFIED   2.8e-05        (server_idle_1 == 1) && (server_processed_1 == 0)
-8     2       VERIFIED   0.000194       (server_waiting_1 == 0) W (server_processed_1 >= 1)
-9     2       VERIFIED   0.002392       [](server_processed_1 <= 1)
-10    2       VIOLATED   0.00045        [](server_idle_1 >= 1)
-11    2       VIOLATED   0.001078       []((server_processed_1 >= 1) -> <>(server_idle_1 >= 1))
-12    2       VIOLATED   0.001147       []((server_notification_1 >= 1) -> <>(server_notification...
-13    2       VIOLATED   0.001199       []<>(server_processed_1 >= 1)
-14    2       VIOLATED   0.000377       (server_idle_1 == 0)
-15    2       VIOLATED   0.000217       (server_idle_1 >= 1) U (server_processed_1 >= 1)
-16    2       VIOLATED   0.001324       [](server_notification_1 == 0)
-17    2       VIOLATED   0.000182       <>(server_processed_1 >= 1)
-18    2       VIOLATED   0.000454       <>[](server_idle_1 == 0)
-19    2       VIOLATED   0.000438       [](server_processed_1 == 0)
+3     2       VERIFIED   0.002522       []((server_processed_1 >= 1) -> ((server_processed_1 >= 1...
+4     2       VERIFIED   0.002551       []((server_waiting_1 >= 1) -> (server_idle_1 == 0))
+5     2       VERIFIED   0.002504       []((server_notification_1 >= 1) -> (server_waiting_1 >= 1))
+6     2       VERIFIED   0.002542       []((server_notification_ack_1 >= 1) -> (server_waiting_1 ...
+7     2       VERIFIED   2.3e-05        (server_idle_1 == 1) && (server_processed_1 == 0)
+8     2       VERIFIED   0.000193       (server_waiting_1 == 0) W (server_processed_1 >= 1)
+9     2       VERIFIED   0.002408       [](server_processed_1 <= 1)
+10    2       VIOLATED   0.00046        [](server_idle_1 >= 1)
+11    2       VIOLATED   0.001123       []((server_processed_1 >= 1) -> <>(server_idle_1 >= 1))
+12    2       VIOLATED   0.001223       []((server_notification_1 >= 1) -> <>(server_notification...
+13    2       VIOLATED   0.001257       []<>(server_processed_1 >= 1)
+14    2       VIOLATED   0.000369       (server_idle_1 == 0)
+15    2       VIOLATED   0.000213       (server_idle_1 >= 1) U (server_processed_1 >= 1)
+16    2       VIOLATED   0.001318       [](server_notification_1 == 0)
+17    2       VIOLATED   0.000188       <>(server_processed_1 >= 1)
+18    2       VIOLATED   0.000439       <>[](server_idle_1 == 0)
+19    2       VIOLATED   0.000442       [](server_processed_1 == 0)
 ------------------------------------------------------------------------------
 Properties: 20  |  verified: 10  |  violated: 10  |  skipped: 0
-Total verification time: 0.026221 s
+Total verification time: 0.026833 s
