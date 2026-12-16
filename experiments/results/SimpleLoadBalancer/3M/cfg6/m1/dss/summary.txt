@@ -1,0 +1,14 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/3M/cfg6/SimpleLoadBal2_A6_3M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/3M/simpleloadbal2_3M_m1.ltl
+Log        : mc_SimpleLoadBal2_A6_3M_simpleloadbal2_3M_m1_20261216_012406.log
+Running...
+
+==============================================================================
+DSS construction : n/a
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+------------------------------------------------------------------------------
+Properties: 0  |  verified: 0  |  violated: 0  |  skipped: 0
+Total verification time: 0 s
+WARNING: the program exited with code 124 (see the log)

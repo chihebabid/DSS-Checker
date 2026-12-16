@@ -1,0 +1,41 @@
+cas,propriete,module,formule,dss_temps_s,dss_verdict,ltsmin_temps_s,ltsmin_verdict,ltsmin_etats,ltsmin_arcs,ltsmin_mem_mo,dss_construction_s,ltsmin_construction_s,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,dss_local_graphs,ltsmin_full_states,ltsmin_full_arcs
+SLB2-4M-A1-m1 (LTSmin onthefly),1,0,[](client_idle_1 <= 1),0.0002,verifiee,0.033,verifiee,832,2650,77.0,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),2,0,[]!((client_idle_1 >= 1) && (client_waiting_1 >= 1)),0.000149,verifiee,0.034,verifiee,832,2650,77.3,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),3,0,[]((client_idle_1 >= 1) || (client_waiting_1 >= 1)),0.000138,verifiee,0.033,verifiee,832,2650,77.0,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),4,0,[]((client_request_1 >= 1) -> (client_waiting_1 >= 1)),0.000138,verifiee,0.035,verifiee,832,2650,77.3,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),5,0,(client_idle_1 >= 1) && (client_waiting_1 == 0) && (client_request_1 == 0),6e-06,verifiee,0.027,verifiee,1,0,59.7,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),6,0,(client_request_1 == 0) W (client_waiting_1 >= 1),2.5e-05,verifiee,0.028,verifiee,296,530,73.2,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),7,0,[]((client_request_1 >= 1) -> ((client_waiting_1 >= 1) W (client_idle_1 >= 1))),0.000168,verifiee,0.034,verifiee,1662,5198,83.4,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),8,0,[]((client_ack_1 >= 1) -> (client_waiting_1 >= 1)),0.000142,verifiee,0.031,verifiee,832,2650,77.3,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),9,0,[]((client_request_1 >= 1) -> (client_ack_1 == 0)),0.000142,verifiee,0.031,verifiee,832,2650,77.2,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),10,0,[]<>((client_idle_1 >= 1) || (client_waiting_1 >= 1)),0.000139,verifiee,0.031,verifiee,832,2650,77.2,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),11,0,<>(client_waiting_1 >= 1),4.2e-05,violee,0.029,violee,9,21,61.9,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),12,0,[](client_idle_1 >= 1),9.9e-05,violee,0.026,violee,27,69,65.2,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),13,0,[](client_request_1 == 0),9.8e-05,violee,0.03,violee,27,69,65.2,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),14,0,(client_waiting_1 >= 1),9.1e-05,violee,0.024,violee,10,23,63.9,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),15,0,[]<>(client_idle_1 >= 1),0.000122,violee,0.028,violee,22,52,62.2,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),16,0,<>[](client_waiting_1 >= 1),9.5e-05,violee,0.023,violee,10,46,62.4,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),17,0,[]((client_waiting_1 >= 1) -> <>(client_idle_1 >= 1)),0.000124,violee,0.029,violee,22,52,62.1,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),18,0,(client_idle_1 >= 1) U (client_waiting_1 >= 1),3.4e-05,violee,0.025,violee,9,21,61.9,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),19,0,[]!((client_request_1 >= 1) && (client_waiting_1 >= 1)),0.000111,violee,0.03,violee,27,69,65.3,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin onthefly),20,0,<>(client_ack_1 >= 1),5.8e-05,violee,0.024,violee,9,21,62.1,0.002,,270,606,1113,383,606,152,78,,
+SLB2-4M-A1-m1 (LTSmin complet),1,0,[](client_idle_1 <= 1),0.0002,verifiee,0.044,verifiee,832,2650,105.2,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),2,0,[]!((client_idle_1 >= 1) && (client_waiting_1 >= 1)),0.000149,verifiee,0.043,verifiee,832,2650,105.3,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),3,0,[]((client_idle_1 >= 1) || (client_waiting_1 >= 1)),0.000138,verifiee,0.044,verifiee,832,2650,105.3,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),4,0,[]((client_request_1 >= 1) -> (client_waiting_1 >= 1)),0.000138,verifiee,0.042,verifiee,832,2650,105.2,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),5,0,(client_idle_1 >= 1) && (client_waiting_1 == 0) && (client_request_1 == 0),6e-06,verifiee,0.034,verifiee,1,0,87.9,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),6,0,(client_request_1 == 0) W (client_waiting_1 >= 1),2.5e-05,verifiee,0.042,verifiee,296,530,101.3,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),7,0,[]((client_request_1 >= 1) -> ((client_waiting_1 >= 1) W (client_idle_1 >= 1))),0.000168,verifiee,0.048,verifiee,1662,5198,111.4,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),8,0,[]((client_ack_1 >= 1) -> (client_waiting_1 >= 1)),0.000142,verifiee,0.045,verifiee,832,2650,105.2,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),9,0,[]((client_request_1 >= 1) -> (client_ack_1 == 0)),0.000142,verifiee,0.043,verifiee,832,2650,105.3,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),10,0,[]<>((client_idle_1 >= 1) || (client_waiting_1 >= 1)),0.000139,verifiee,0.043,verifiee,832,2650,105.3,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),11,0,<>(client_waiting_1 >= 1),4.2e-05,violee,0.033,violee,9,21,89.9,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),12,0,[](client_idle_1 >= 1),9.9e-05,violee,0.044,violee,27,69,93.5,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),13,0,[](client_request_1 == 0),9.8e-05,violee,0.035,violee,27,69,93.4,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),14,0,(client_waiting_1 >= 1),9.1e-05,violee,0.035,violee,10,23,92.1,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),15,0,[]<>(client_idle_1 >= 1),0.000122,violee,0.039,violee,22,52,90.3,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),16,0,<>[](client_waiting_1 >= 1),9.5e-05,violee,0.037,violee,10,46,90.2,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),17,0,[]((client_waiting_1 >= 1) -> <>(client_idle_1 >= 1)),0.000124,violee,0.035,violee,22,52,90.3,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),18,0,(client_idle_1 >= 1) U (client_waiting_1 >= 1),3.4e-05,violee,0.036,violee,9,21,90.1,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),19,0,[]!((client_request_1 >= 1) && (client_waiting_1 >= 1)),0.000111,violee,0.038,violee,27,69,93.5,0.002,0.17,270,606,1113,383,606,152,78,832,2650
+SLB2-4M-A1-m1 (LTSmin complet),20,0,<>(client_ack_1 >= 1),5.8e-05,violee,0.034,violee,9,21,90.0,0.002,0.17,270,606,1113,383,606,152,78,832,2650
