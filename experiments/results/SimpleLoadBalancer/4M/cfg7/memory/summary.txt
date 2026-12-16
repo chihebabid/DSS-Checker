@@ -1,0 +1,11 @@
+[SLB2-4M-A7-m1] 20 formulas | DSS-Checker: 1544.2-1544.2 MB (mean 1544.2) | LTSmin full: 82.9-1971.0 MB (mean 517.7) | LTSmin onthefly: 54.9-1942.8 MB (mean 489.5) | construction: DSS-Checker 1547.5 MB, LTSmin full 444.7 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/4M/cfg7/memory/memory-plots/SLB2-4M-A7-m1.pdf / .png
+[SLB2-4M-A7-m2] 20 formulas | DSS-Checker: 1546.6-1546.6 MB (mean 1546.6) | LTSmin full: 83.0-1719.5 MB (mean 424.3) | LTSmin onthefly: 54.9-1691.1 MB (mean 396.0) | construction: DSS-Checker 1545.9 MB, LTSmin full 444.1 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/4M/cfg7/memory/memory-plots/SLB2-4M-A7-m2.pdf / .png
+[SLB2-4M-A7-m3] 20 formulas | DSS-Checker: 1546.6-1546.6 MB (mean 1546.6) | LTSmin full: 83.9-1931.9 MB (mean 802.8) | LTSmin onthefly: 54.8-1902.8 MB (mean 773.6) | construction: DSS-Checker 1544.2 MB, LTSmin full 444.5 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/4M/cfg7/memory/memory-plots/SLB2-4M-A7-m3.pdf / .png
+[SLB2-4M-A7-m4] 20 formulas | DSS-Checker: 1542.6-1542.6 MB (mean 1542.6) | LTSmin full: 84.5-1972.9 MB (mean 631.4) | LTSmin onthefly: 54.6-1943.9 MB (mean 601.7) | construction: DSS-Checker 1547.5 MB, LTSmin full 444.5 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/4M/cfg7/memory/memory-plots/SLB2-4M-A7-m4.pdf / .png
+[SLB2-4M-A7-all] 80 formulas | DSS-Checker: 1542.6-1546.6 MB (mean 1545.0) | LTSmin full: 82.9-1972.9 MB (mean 594.1) | LTSmin onthefly: 54.6-1943.9 MB (mean 565.2) | construction: DSS-Checker 1547.5 MB, LTSmin full 444.7 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/4M/cfg7/memory/memory-plots/SLB2-4M-A7-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/4M/cfg7/memory/memoire.csv

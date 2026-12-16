@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/cfg4/SimpleLoadBal2_A4.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/5M/simpleloadbal2_5M_m1_props | Mode: onthefly | 2026-12-16 05:57:52
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.028 |          10 |          33 |      69.1 | NOT VERIFIED
+prop2        |     0.029 |          54 |         194 |      72.0 | NOT VERIFIED
+prop3        |     0.309 |       80696 |      410448 |     410.0 | VERIFIED
+prop4        |     0.310 |       80696 |      410448 |     409.9 | VERIFIED
+prop5        |     0.011 |           1 |           0 |      21.7 | VERIFIED
+prop6        |     0.043 |        3640 |        8352 |      96.9 | VERIFIED
+prop7        |     0.447 |      138060 |      678412 |     597.9 | VERIFIED
+prop8        |     0.304 |       80696 |      410448 |     409.9 | VERIFIED
+prop9        |     0.030 |         251 |        1101 |      76.9 | NOT VERIFIED
+prop10       |     0.299 |       80696 |      410448 |     410.2 | VERIFIED
+prop11       |     0.024 |           9 |          28 |      61.9 | NOT VERIFIED
+prop12       |     0.035 |         359 |        1606 |      79.7 | NOT VERIFIED
+prop13       |     0.032 |          54 |         194 |      72.1 | NOT VERIFIED
+prop14       |     0.025 |          10 |          31 |      69.0 | NOT VERIFIED
+prop15       |     0.030 |         355 |        1591 |      79.4 | NOT VERIFIED
+prop16       |     0.024 |          10 |          62 |      62.2 | NOT VERIFIED
+prop17       |     0.033 |         355 |        1591 |      79.4 | NOT VERIFIED
+prop18       |     0.023 |           9 |          28 |      62.0 | NOT VERIFIED
+prop19       |     0.026 |          54 |         194 |      72.0 | NOT VERIFIED
+prop20       |     0.024 |           9 |          28 |      61.9 | NOT VERIFIED
+
+Summary: 7 verified, 13 not verified, 0 error(s).
+Total time: 2.445 s

@@ -1,0 +1,33 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/4M/cfg7/SimpleLoadBal2_A7.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SimpleLoadBalancer/4M/simpleloadbal2_4M_m1_props | Mode: complet | 2026-12-16 02:24:32
+
+Full construction: 701444 states, 4059220 arcs, 0.738 s, 444.7 MB
+
+State-based formulas: 8 state label(s) added to resultats/SimpleLoadBal2_A7_simpleloadbal2_4M_m1_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.039 |          10 |          33 |      99.2 | NOT VERIFIED
+prop2        |     0.043 |          81 |         302 |     100.9 | NOT VERIFIED
+prop3        |     3.331 |      701444 |     4059228 |    1707.4 | VERIFIED
+prop4        |     3.310 |      701444 |     4059228 |    1707.4 | VERIFIED
+prop5        |     0.032 |           1 |           0 |      82.9 | VERIFIED
+prop6        |     0.099 |       11416 |       28452 |     169.5 | VERIFIED
+prop7        |     4.618 |     1037412 |     5802008 |    1971.0 | VERIFIED
+prop8        |     3.505 |      701444 |     4059228 |    1707.0 | VERIFIED
+prop9        |     0.043 |         332 |        1485 |     107.0 | NOT VERIFIED
+prop10       |     3.327 |      701444 |     4059228 |    1707.2 | VERIFIED
+prop11       |     0.034 |           9 |          28 |      83.2 | NOT VERIFIED
+prop12       |     0.050 |         737 |        3478 |     116.4 | NOT VERIFIED
+prop13       |     0.040 |          81 |         302 |     100.9 | NOT VERIFIED
+prop14       |     0.039 |          10 |          31 |      99.2 | NOT VERIFIED
+prop15       |     0.049 |         730 |        3454 |     116.2 | NOT VERIFIED
+prop16       |     0.037 |          10 |          62 |      95.4 | NOT VERIFIED
+prop17       |     0.051 |         730 |        3454 |     116.2 | NOT VERIFIED
+prop18       |     0.042 |           9 |          28 |      83.2 | NOT VERIFIED
+prop19       |     0.039 |          81 |         302 |     100.8 | NOT VERIFIED
+prop20       |     0.032 |           9 |          28 |      83.1 | NOT VERIFIED
+
+Summary: 7 verified, 13 not verified, 0 error(s).
+Total time: 22.731 s

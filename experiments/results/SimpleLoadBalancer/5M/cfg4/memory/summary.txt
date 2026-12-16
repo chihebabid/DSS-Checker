@@ -1,0 +1,13 @@
+[SLB2-5M-A4-m1] 20 formulas | DSS-Checker: 64.1-65.0 MB (mean 64.5) | LTSmin full: 49.9-626.2 MB (mean 191.9) | LTSmin onthefly: 21.7-597.9 MB (mean 163.7) | construction: DSS-Checker 52.6 MB, LTSmin full 427.2 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/5M/cfg4/memory/memory-plots/SLB2-5M-A4-m1.pdf / .png
+[SLB2-5M-A4-m2] 20 formulas | DSS-Checker: 63.7-64.9 MB (mean 64.5) | LTSmin full: 49.9-625.8 MB (mean 191.2) | LTSmin onthefly: 21.8-597.8 MB (mean 163.1) | construction: DSS-Checker 52.7 MB, LTSmin full 427.9 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/5M/cfg4/memory/memory-plots/SLB2-5M-A4-m2.pdf / .png
+[SLB2-5M-A4-m3] 20 formulas | DSS-Checker: 63.8-64.8 MB (mean 64.5) | LTSmin full: 50.5-551.1 MB (mean 243.1) | LTSmin onthefly: 21.7-522.2 MB (mean 214.4) | construction: DSS-Checker 52.6 MB, LTSmin full 427.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/5M/cfg4/memory/memory-plots/SLB2-5M-A4-m3.pdf / .png
+[SLB2-5M-A4-m4] 20 formulas | DSS-Checker: 64.0-64.8 MB (mean 64.4) | LTSmin full: 50.4-550.2 MB (mean 245.5) | LTSmin onthefly: 21.8-521.4 MB (mean 216.8) | construction: DSS-Checker 52.6 MB, LTSmin full 427.4 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/5M/cfg4/memory/memory-plots/SLB2-5M-A4-m4.pdf / .png
+[SLB2-5M-A4-m5] 20 formulas | DSS-Checker: 63.9-64.9 MB (mean 64.5) | LTSmin full: 51.4-589.2 MB (mean 224.3) | LTSmin onthefly: 21.7-559.4 MB (mean 194.6) | construction: DSS-Checker 52.7 MB, LTSmin full 427.0 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/5M/cfg4/memory/memory-plots/SLB2-5M-A4-m5.pdf / .png
+[SLB2-5M-A4-all] 100 formulas | DSS-Checker: 63.7-65.0 MB (mean 64.5) | LTSmin full: 49.9-626.2 MB (mean 219.2) | LTSmin onthefly: 21.7-597.9 MB (mean 190.5) | construction: DSS-Checker 52.7 MB, LTSmin full 427.9 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/5M/cfg4/memory/memory-plots/SLB2-5M-A4-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/SimpleLoadBalancer/5M/cfg4/memory/memoire.csv
