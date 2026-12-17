@@ -1,0 +1,4 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg5/SharedMemory5_A5_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg5/sharedmemory5_5M_m1.ltl
+Log        : mc_SharedMemory5_A5_5M_sharedmemory5_5M_m1_20261217_103118.log
+Running...
