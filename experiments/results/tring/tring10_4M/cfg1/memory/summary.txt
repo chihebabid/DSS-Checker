@@ -1,0 +1,11 @@
+[TRING10-4M-A1-m1] 20 formulas | DSS-Checker: 29.9-34.1 MB (mean 31.7) | LTSmin full: 1425.6-2008.6 MB (mean 1625.3) | LTSmin onthefly: 27.6-612.7 MB (mean 228.2) | construction: DSS-Checker 18.0 MB, LTSmin full 510.0 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_4M/cfg1/memory/memory-plots/TRING10-4M-A1-m1.pdf / .png
+[TRING10-4M-A1-m2] 20 formulas | DSS-Checker: 30.0-30.4 MB (mean 30.2) | LTSmin full: 1424.0-2007.1 MB (mean 1641.9) | LTSmin onthefly: 27.8-612.8 MB (mean 246.5) | construction: DSS-Checker 17.4 MB, LTSmin full 510.1 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_4M/cfg1/memory/memory-plots/TRING10-4M-A1-m2.pdf / .png
+[TRING10-4M-A1-m3] 20 formulas | DSS-Checker: 30.0-30.5 MB (mean 30.2) | LTSmin full: 1424.0-2007.0 MB (mean 1642.0) | LTSmin onthefly: 27.7-612.7 MB (mean 246.6) | construction: DSS-Checker 18.1 MB, LTSmin full 510.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_4M/cfg1/memory/memory-plots/TRING10-4M-A1-m3.pdf / .png
+[TRING10-4M-A1-m4] 20 formulas | DSS-Checker: 30.1-41.3 MB (mean 35.6) | LTSmin full: 1425.7-2008.4 MB (mean 1614.7) | LTSmin onthefly: 27.7-612.9 MB (mean 217.6) | construction: DSS-Checker 18.1 MB, LTSmin full 510.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_4M/cfg1/memory/memory-plots/TRING10-4M-A1-m4.pdf / .png
+[TRING10-4M-A1-all] 80 formulas | DSS-Checker: 29.9-41.3 MB (mean 32.0) | LTSmin full: 1424.0-2008.6 MB (mean 1631.0) | LTSmin onthefly: 27.6-612.9 MB (mean 234.7) | construction: DSS-Checker 18.1 MB, LTSmin full 510.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_4M/cfg1/memory/memory-plots/TRING10-4M-A1-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_4M/cfg1/memory/memoire.csv
