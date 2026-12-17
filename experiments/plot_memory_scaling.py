@@ -48,6 +48,8 @@ def ltsmin(resume):
             cons = float(m.group(1))
         if re.match(r"^prop\d+ ", line):
             f = [x.strip() for x in line.split("|")]
+            if f[5].startswith("ERROR"):
+                continue  # rejected formula / failed run: its memory is not a measurement
             if f[2].isdigit() and int(f[2]) >= CAP:
                 trunc = True
             try:

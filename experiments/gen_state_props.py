@@ -9,7 +9,7 @@ first 10 that both VIOLATE (in pool order) make the set, as in the other splits:
 The pools start with the formulas of the existing sets (philo5 4M, simpleloadbal2 4M) instantiated on the module's
 own places, so they come first wherever they apply.
 
-Usage: gen_state_props.py <model> <split> [workdir]     model: philo5 | simpleloadbal2 | robot5
+Usage: gen_state_props.py <model> <split> [workdir]     model: philo5 | simpleloadbal2 | robot5 | sharedmemory5
 """
 import os
 import re
@@ -28,7 +28,8 @@ def pn_modules(path):
     mods = []
     for blk in re.split(r'\n\s*Places\s*\n', '\n' + body)[1:]:
         places = []
-        for m in re.finditer(r'Marquage\s*:\s*(\d+);\s*([^M]*)', blk.split('End')[0]):
+        # each "Marquage : k;" is followed by its places, up to the next "Marquage" (a place name may contain "M")
+        for m in re.finditer(r'Marquage\s*:\s*(\d+);\s*(.*?)(?=Marquage|$)', blk.split('\nEnd')[0], re.S):
             places += [(p, int(m.group(1))) for p in re.split(r'[,\s]+', m.group(2).strip()) if p]
         mods.append(places)
     return mods
@@ -67,6 +68,16 @@ def slb_pool(places):
              f'<>({P} >= 1)', f'<>[]({I} == 0)', f'[]({P} == 0)', f'[]({W} == 0)', f'[]<>({I} >= 1)',
              f'[]((({I} >= 1)) -> <>({P} >= 1))', f'({I} >= 1) U ({W} >= 1)', f'<>({N} >= 1)']
     return base + extra
+
+
+def sm_pool(places):
+    """SharedMemory: the 5M cfg1 set of every process in the module (5M has one process per module, its formulas
+    were checked by both tools), then the generic per-place templates."""
+    procs = sorted(int(p.split('_')[1]) for p, _ in places if p.startswith('Active_'))
+    base = []
+    for i in procs:
+        base += [f for f in open(f'{S}/SharedMemory/5M/cfg1/sharedmemory5_5M_m{i}.ltl').read().split('\n') if f.strip()]
+    return base + [f for f in robot_pool(places) if f not in base]
 
 
 def robot_pool(places):
@@ -156,6 +167,9 @@ def main():
         D = f'{S}/SimpleLoadBalancer/{split}'; pn = f'{D}/cfg1/SimpleLoadBal2_{split}.pn'
         pnml = [f'{D}/cfg1/{f}' for f in os.listdir(f'{D}/cfg1') if f.endswith('.pnml') and '_idle' not in f][0]
         pool_of = slb_pool
+    elif model == 'sharedmemory5':
+        D = f'{S}/SharedMemory/{split}'; pn = f'{D}/cfg1/SharedMemory5_{split}.pn'; pnml = f'{D}/cfg1/SharedMemory5.pnml'
+        pool_of = sm_pool
     elif model == 'robot5':
         R = f'{S}/Robot/Robot5'; D = f'{R}/state_{split}'; pn = f'{R}/Robot5_{split}.pn'; pnml = f'{R}/Robot5_3M.pnml'
         pool_of = robot_pool
