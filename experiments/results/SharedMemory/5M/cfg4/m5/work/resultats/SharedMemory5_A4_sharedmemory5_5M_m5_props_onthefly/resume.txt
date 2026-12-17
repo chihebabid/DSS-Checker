@@ -2,3 +2,26 @@ Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg
 
 Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
 -------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    34.268 |    10884375 |   120318750 |    2983.5 | VERIFIED
+prop2        |    32.949 |    10884375 |   120318750 |    2983.5 | VERIFIED
+prop3        |    32.352 |    10884375 |   120318750 |    2983.4 | VERIFIED
+prop4        |     3.718 |     1771875 |     6608250 |    2624.4 | VERIFIED
+prop5        |    31.643 |    10884375 |   120318750 |    2983.6 | VERIFIED
+prop6        |    10.946 |     5315625 |    33682500 |    2850.8 | VERIFIED
+prop7        |    50.348 |    16284375 |   179934750 |    2983.2 | VERIFIED
+prop8        |    31.403 |    10884375 |   120318750 |    2983.4 | VERIFIED
+prop9        |    33.869 |    10884375 |   120318750 |    2983.5 | VERIFIED
+prop10       |    33.228 |    10884375 |   120318750 |    2983.4 | VERIFIED
+prop11       |     0.032 |          15 |         140 |      72.5 | NOT VERIFIED
+prop12       |     0.023 |           3 |          31 |      47.8 | NOT VERIFIED
+prop13       |     0.025 |           2 |          10 |      45.5 | NOT VERIFIED
+prop14       |     0.040 |         651 |        6917 |      96.6 | NOT VERIFIED
+prop15       |     0.020 |           2 |          10 |      45.8 | NOT VERIFIED
+prop16       |     0.020 |           3 |          31 |      48.0 | NOT VERIFIED
+prop17       |     0.030 |          12 |         117 |      72.6 | NOT VERIFIED
+prop18       |     0.091 |        3420 |       47736 |     217.3 | NOT VERIFIED
+prop19       |     0.023 |           3 |          31 |      47.8 | NOT VERIFIED
+prop20       |     0.031 |          15 |         149 |      72.4 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 297.548 s
