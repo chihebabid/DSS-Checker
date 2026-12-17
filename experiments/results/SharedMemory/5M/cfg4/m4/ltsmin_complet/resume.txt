@@ -1,0 +1,33 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg4/SharedMemory5_A4.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg4/sharedmemory5_5M_m4_props | Mode: complet | 2026-12-17 09:59:49
+
+Full construction: 10884375 states, 120318750 arcs, 0.360 s, 438.7 MB
+
+State-based formulas: 18 state label(s) added to resultats/SharedMemory5_A4_sharedmemory5_5M_m4_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    61.006 |    10884375 |   120318750 |    3025.7 | VERIFIED
+prop2        |    61.456 |    10884375 |   120318750 |    3025.6 | VERIFIED
+prop3        |    60.635 |    10884375 |   120318750 |    3025.7 | VERIFIED
+prop4        |     8.449 |     1771875 |     6608250 |    2663.9 | VERIFIED
+prop5        |    64.704 |    10884375 |   120318750 |    3025.5 | VERIFIED
+prop6        |    26.094 |     5315625 |    33682500 |    2894.7 | VERIFIED
+prop7        |    99.325 |    16284375 |   179934750 |    3025.4 | VERIFIED
+prop8        |    62.440 |    10884375 |   120318750 |    3025.7 | VERIFIED
+prop9        |    61.761 |    10884375 |   120318750 |    3025.6 | VERIFIED
+prop10       |    65.038 |    10884375 |   120318750 |    3025.7 | VERIFIED
+prop11       |     0.038 |           7 |          71 |      94.1 | NOT VERIFIED
+prop12       |     0.059 |         490 |        5247 |     133.4 | NOT VERIFIED
+prop13       |     0.036 |           2 |          10 |      87.6 | NOT VERIFIED
+prop14       |     0.111 |        3122 |       42538 |     246.3 | NOT VERIFIED
+prop15       |     0.038 |           2 |          10 |      87.6 | NOT VERIFIED
+prop16       |     0.036 |           3 |          31 |      89.8 | NOT VERIFIED
+prop17       |     0.044 |           4 |          43 |     109.9 | NOT VERIFIED
+prop18       |     1.372 |      107277 |     1470952 |    1927.8 | NOT VERIFIED
+prop19       |     0.059 |         490 |        5247 |     133.5 | NOT VERIFIED
+prop20       |     0.047 |          15 |         223 |     115.1 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 626.566 s
