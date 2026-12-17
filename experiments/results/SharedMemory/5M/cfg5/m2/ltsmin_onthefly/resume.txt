@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg5/SharedMemory5_A5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg5/sharedmemory5_5M_m2_props | Mode: onthefly | 2026-12-17 11:31:04
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    33.504 |    16777186 |   181876212 |    3010.5 | VERIFIED
+prop2        |    33.323 |    16777186 |   181876212 |    3010.6 | VERIFIED
+prop3        |    33.415 |    16777186 |   181876212 |    3010.5 | VERIFIED
+prop4        |    12.229 |     7251363 |    28489482 |    2839.4 | VERIFIED
+prop5        |    33.152 |    16777186 |   181876212 |    3010.7 | VERIFIED
+prop6        |    34.909 |    16777207 |   160811900 |    3013.9 | VERIFIED
+prop7        |    33.402 |    16777175 |    99326455 |    2842.1 | VERIFIED
+prop8        |    33.296 |    16777186 |   181876212 |    3010.8 | VERIFIED
+prop9        |    40.509 |    16777186 |   181876212 |    3010.6 | VERIFIED
+prop10       |    34.433 |    16777186 |   181876212 |    3010.9 | VERIFIED
+prop11       |     0.057 |         198 |        1928 |      81.0 | NOT VERIFIED
+prop12       |     0.026 |           3 |          31 |      61.8 | NOT VERIFIED
+prop13       |     0.027 |           2 |          10 |      61.6 | NOT VERIFIED
+prop14       |     0.194 |       12173 |      161457 |     439.7 | NOT VERIFIED
+prop15       |     0.028 |           2 |          10 |      61.5 | NOT VERIFIED
+prop16       |     0.026 |           3 |          31 |      62.0 | NOT VERIFIED
+prop17       |     0.031 |          54 |         491 |      74.7 | NOT VERIFIED
+prop18       |     0.495 |       39238 |      516652 |    1032.0 | NOT VERIFIED
+prop19       |     0.027 |           3 |          31 |      61.8 | NOT VERIFIED
+prop20       |     0.031 |         197 |        1921 |      80.7 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 326.037 s
