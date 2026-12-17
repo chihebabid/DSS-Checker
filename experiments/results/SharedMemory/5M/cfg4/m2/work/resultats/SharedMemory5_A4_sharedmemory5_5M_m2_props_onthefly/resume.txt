@@ -1,0 +1,10 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg4/SharedMemory5_A4.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg4/sharedmemory5_5M_m2_props | Mode: onthefly | 2026-12-17 09:17:54
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    30.904 |    10884375 |   120318750 |    2983.8 | VERIFIED
+prop2        |    31.442 |    10884375 |   120318750 |    2983.2 | VERIFIED
+prop3        |    30.930 |    10884375 |   120318750 |    2983.4 | VERIFIED
+prop4        |     3.530 |     1771875 |     6608250 |    2623.0 | VERIFIED
+prop5        |    30.456 |    10884375 |   120318750 |    2983.8 | VERIFIED
+prop6        |    10.854 |     5315625 |    33682500 |    2853.7 | VERIFIED
