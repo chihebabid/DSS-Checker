@@ -1,0 +1,11 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg4/SharedMemory5_A4.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg4/sharedmemory5_5M_m1_props | Mode: complet | 2026-12-17 09:04:32
+
+Full construction: 10884375 states, 120318750 arcs, 0.358 s, 438.3 MB
+
+State-based formulas: 18 state label(s) added to resultats/SharedMemory5_A4_sharedmemory5_5M_m1_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    63.295 |    10884375 |   120318750 |    3025.8 | VERIFIED

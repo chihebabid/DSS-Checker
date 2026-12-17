@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg1/SharedMemory5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/sharedmemory5_3M_m2_props | Mode: onthefly | 2026-12-17 02:45:17
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop1.log)
+prop2        |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop2.log)
+prop3        |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop3.log)
+prop4        |     0.007 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop4.log)
+prop5        |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop5.log)
+prop6        |     0.008 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop6.log)
+prop7        |     0.008 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop7.log)
+prop8        |     0.008 |           ? |           ? |       5.6 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop8.log)
+prop9        |     0.006 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop9.log)
+prop10       |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop10.log)
+prop11       |     0.006 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop11.log)
+prop12       |     0.006 |           ? |           ? |       5.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop12.log)
+prop13       |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop13.log)
+prop14       |     0.006 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop14.log)
+prop15       |     0.007 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop15.log)
+prop16       |     0.007 |           ? |           ? |       5.6 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop16.log)
+prop17       |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop17.log)
+prop18       |     0.006 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop18.log)
+prop19       |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop19.log)
+prop20       |     0.005 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m2_props_onthefly/logs/prop20.log)
+
+Summary: 0 verified, 0 not verified, 20 error(s).
+Total time: 0.508 s

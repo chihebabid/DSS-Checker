@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg1/SharedMemory5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg1/sharedmemory5_5M_m5_props | Mode: onthefly | 2026-12-17 07:07:37
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.040 |        1863 |       10395 |      85.6 | VERIFIED
+prop2        |     0.041 |        1863 |       10395 |      85.7 | VERIFIED
+prop3        |     0.042 |        1863 |       10395 |      85.6 | VERIFIED
+prop4        |     0.042 |        1863 |       10395 |      85.4 | VERIFIED
+prop5        |     0.046 |        1863 |       10395 |      85.7 | VERIFIED
+prop6        |     0.037 |        1863 |       10395 |      85.7 | VERIFIED
+prop7        |     0.040 |        1539 |        3402 |      83.3 | VERIFIED
+prop8        |     0.035 |        1539 |        6183 |      83.4 | VERIFIED
+prop9        |     0.042 |        2781 |       15957 |      91.9 | VERIFIED
+prop10       |     0.038 |        1863 |       10395 |      85.7 | VERIFIED
+prop11       |     0.025 |           6 |          49 |      62.1 | NOT VERIFIED
+prop12       |     0.029 |          49 |         440 |      73.8 | NOT VERIFIED
+prop13       |     0.030 |          25 |         191 |      72.4 | NOT VERIFIED
+prop14       |     0.020 |           3 |          29 |      44.0 | NOT VERIFIED
+prop15       |     0.026 |           6 |          57 |      61.9 | NOT VERIFIED
+prop16       |     0.025 |           2 |          10 |      61.6 | NOT VERIFIED
+prop17       |     0.030 |          25 |         191 |      72.4 | NOT VERIFIED
+prop18       |     0.032 |         174 |        1414 |      78.0 | NOT VERIFIED
+prop19       |     0.024 |           2 |          10 |      61.7 | NOT VERIFIED
+prop20       |     0.027 |           6 |          49 |      61.8 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 0.983 s

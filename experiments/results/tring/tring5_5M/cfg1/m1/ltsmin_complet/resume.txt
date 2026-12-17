@@ -1,0 +1,33 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_5M/cfg1/tring5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_5M/tring5_5M_m1_props | Mode: complet | 2026-12-17 01:40:17
+
+Full construction: 166 states, 365 arcs, 0.228 s, 316.4 MB
+
+State-based formulas: 10 state label(s) added to resultats/tring5_tring5_5M_m1_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.061 |         166 |         365 |     144.3 | VERIFIED
+prop2        |     0.056 |         166 |         365 |     144.3 | VERIFIED
+prop3        |     0.055 |         196 |         424 |     144.4 | VERIFIED
+prop4        |     0.059 |         301 |        1029 |     145.3 | VERIFIED
+prop5        |     0.056 |         301 |        1029 |     145.3 | VERIFIED
+prop6        |     0.053 |         301 |        1029 |     145.3 | VERIFIED
+prop7        |     0.050 |           1 |           0 |     126.4 | VERIFIED
+prop8        |     0.052 |         166 |         365 |     144.3 | VERIFIED
+prop9        |     0.057 |         166 |         365 |     144.3 | VERIFIED
+prop10       |     0.053 |         166 |         365 |     144.3 | VERIFIED
+prop11       |     0.053 |          59 |          73 |     143.6 | NOT VERIFIED
+prop12       |     0.053 |          47 |          60 |     143.5 | NOT VERIFIED
+prop13       |     0.056 |          45 |          62 |     143.5 | NOT VERIFIED
+prop14       |     0.053 |          45 |          87 |     143.7 | NOT VERIFIED
+prop15       |     0.056 |          46 |          86 |     143.6 | NOT VERIFIED
+prop16       |     0.055 |          47 |          60 |     143.5 | NOT VERIFIED
+prop17       |     0.052 |          45 |          81 |     143.4 | NOT VERIFIED
+prop18       |     0.052 |          45 |          62 |     143.5 | NOT VERIFIED
+prop19       |     0.055 |          45 |          62 |     143.4 | NOT VERIFIED
+prop20       |     0.051 |          53 |          66 |     143.4 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 1.701 s

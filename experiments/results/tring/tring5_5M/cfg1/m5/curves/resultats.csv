@@ -1,0 +1,41 @@
+cas,propriete,module,formule,dss_temps_s,dss_verdict,ltsmin_temps_s,ltsmin_verdict,ltsmin_etats,ltsmin_arcs,ltsmin_mem_mo,dss_construction_s,ltsmin_construction_s,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,dss_local_graphs,ltsmin_full_states,ltsmin_full_arcs
+TRING5-5M-A1-m5 (LTSmin onthefly),1,4,[](State_4_4 <= 1),0.000207,verifiee,0.028,verifiee,166,365,73.2,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),2,4,[]!((State_4_4 == 1) && (State_4_5 == 1)),0.000177,verifiee,0.029,verifiee,166,365,73.2,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),3,4,[]<>(State_4_4 == 1),0.000244,verifiee,0.033,verifiee,296,906,74.1,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),4,4,[]<>(State_4_4 == 0),0.00017,verifiee,0.033,verifiee,227,539,73.6,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),5,4,[]((State_4_4 == 1) -> <>(State_4_5 == 1)),0.000229,verifiee,0.035,verifiee,326,809,74.3,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),6,4,<>(State_4_4 == 1),6e-06,verifiee,0.027,verifiee,1,0,55.3,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),7,4,<>((State_4_4 == 1) && (State_5_5 == 1)),6e-06,verifiee,0.024,verifiee,1,0,55.4,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),8,4,[]((State_5_1 == 1) -> (State_4_3 == 0)),0.000166,verifiee,0.033,verifiee,166,365,73.1,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),9,4,[](State_4_0 <= 1),0.00015,verifiee,0.034,verifiee,166,365,73.2,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),10,4,[]!((State_4_0 == 1) && (State_4_2 == 1)),0.000164,verifiee,0.034,verifiee,166,365,73.2,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),11,4,[]((State_4_4 == 1) -> ((State_4_4 == 1) W (State_4_5 == 1))),8.4e-05,violee,0.033,violee,45,66,70.3,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),12,4,[]((State_4_4 == 1) -> ((State_4_4 == 1) W (State_5_5 == 1))),0.000225,violee,0.033,violee,75,89,72.5,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),13,4,[](State_4_4 == 1),6.8e-05,violee,0.033,violee,45,61,72.3,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),14,4,[](State_4_4 == 0),4.1e-05,violee,0.028,violee,45,62,72.4,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),15,4,<>[](State_4_4 == 1),6.7e-05,violee,0.029,violee,46,105,72.9,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),16,4,<>[](State_4_4 == 0),6.7e-05,violee,0.029,violee,45,68,72.3,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),17,4,(State_4_4 == 1) U (State_4_0 == 1),6.7e-05,violee,0.029,violee,45,61,72.5,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),18,4,<>((State_4_0 == 1) && (State_5_2 == 1)),4.4e-05,violee,0.03,violee,45,102,72.3,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),19,4,[]((State_4_4 == 1) -> (State_5_5 == 0)),4.1e-05,violee,0.027,violee,45,62,72.5,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin onthefly),20,4,[](State_4_4 <= 0),3.9e-05,violee,0.034,violee,45,62,72.3,0.001,,335,430,564,95,430,70,50,,
+TRING5-5M-A1-m5 (LTSmin complet),1,4,[](State_4_4 <= 1),0.000207,verifiee,0.056,verifiee,166,365,144.8,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),2,4,[]!((State_4_4 == 1) && (State_4_5 == 1)),0.000177,verifiee,0.054,verifiee,166,365,144.7,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),3,4,[]<>(State_4_4 == 1),0.000244,verifiee,0.056,verifiee,296,906,145.8,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),4,4,[]<>(State_4_4 == 0),0.00017,verifiee,0.056,verifiee,227,539,145.2,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),5,4,[]((State_4_4 == 1) -> <>(State_4_5 == 1)),0.000229,verifiee,0.063,verifiee,326,809,146.0,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),6,4,<>(State_4_4 == 1),6e-06,verifiee,0.046,verifiee,1,0,126.9,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),7,4,<>((State_4_4 == 1) && (State_5_5 == 1)),6e-06,verifiee,0.046,verifiee,1,0,127.0,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),8,4,[]((State_5_1 == 1) -> (State_4_3 == 0)),0.000166,verifiee,0.053,verifiee,166,365,144.8,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),9,4,[](State_4_0 <= 1),0.00015,verifiee,0.053,verifiee,166,365,144.8,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),10,4,[]!((State_4_0 == 1) && (State_4_2 == 1)),0.000164,verifiee,0.055,verifiee,166,365,144.7,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),11,4,[]((State_4_4 == 1) -> ((State_4_4 == 1) W (State_4_5 == 1))),8.4e-05,violee,0.053,violee,45,66,142.0,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),12,4,[]((State_4_4 == 1) -> ((State_4_4 == 1) W (State_5_5 == 1))),0.000225,violee,0.052,violee,75,89,144.1,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),13,4,[](State_4_4 == 1),6.8e-05,violee,0.052,violee,45,61,143.9,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),14,4,[](State_4_4 == 0),4.1e-05,violee,0.052,violee,45,62,143.9,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),15,4,<>[](State_4_4 == 1),6.7e-05,violee,0.053,violee,46,105,144.3,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),16,4,<>[](State_4_4 == 0),6.7e-05,violee,0.053,violee,45,68,143.9,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),17,4,(State_4_4 == 1) U (State_4_0 == 1),6.7e-05,violee,0.053,violee,45,61,143.9,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),18,4,<>((State_4_0 == 1) && (State_5_2 == 1)),4.4e-05,violee,0.056,violee,45,102,143.9,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),19,4,[]((State_4_4 == 1) -> (State_5_5 == 0)),4.1e-05,violee,0.055,violee,45,62,143.9,0.001,0.219,335,430,564,95,430,70,50,166,365
+TRING5-5M-A1-m5 (LTSmin complet),20,4,[](State_4_4 <= 0),3.9e-05,violee,0.052,violee,45,62,143.9,0.001,0.219,335,430,564,95,430,70,50,166,365

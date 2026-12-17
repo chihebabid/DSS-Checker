@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/4M_local/cfg5/SharedMemory5_A5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/4M_local/cfg5/sharedmemory5_4ML_m4_props | Mode: onthefly | 2026-12-17 06:32:03
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    32.020 |    16777186 |   181876212 |    3011.0 | VERIFIED
+prop2        |    31.343 |    16777186 |   181876212 |    3011.0 | VERIFIED
+prop3        |    32.004 |    16777186 |   181876212 |    3011.0 | VERIFIED
+prop4        |    11.966 |     7251363 |    28489482 |    2853.1 | VERIFIED
+prop5        |    31.372 |    16777186 |   181876212 |    3011.1 | VERIFIED
+prop6        |    32.292 |    16777205 |   165346009 |    2996.4 | VERIFIED
+prop7        |    33.538 |    16777143 |   101768434 |    2855.8 | VERIFIED
+prop8        |    31.850 |    16777186 |   181876212 |    3010.8 | VERIFIED
+prop9        |    31.914 |    16777186 |   181876212 |    3011.1 | VERIFIED
+prop10       |    32.561 |    16777186 |   181876212 |    3011.0 | VERIFIED
+prop11       |     0.033 |          18 |         170 |      72.7 | NOT VERIFIED
+prop12       |     0.026 |           3 |          31 |      61.8 | NOT VERIFIED
+prop13       |     0.027 |           2 |          10 |      61.7 | NOT VERIFIED
+prop14       |     0.051 |        1335 |       14657 |     119.1 | NOT VERIFIED
+prop15       |     0.025 |           2 |          10 |      61.7 | NOT VERIFIED
+prop16       |     0.026 |           3 |          31 |      61.8 | NOT VERIFIED
+prop17       |     0.030 |          14 |         138 |      72.5 | NOT VERIFIED
+prop18       |     0.161 |        8467 |      123632 |     392.0 | NOT VERIFIED
+prop19       |     0.027 |           3 |          31 |      62.0 | NOT VERIFIED
+prop20       |     0.033 |          18 |         179 |      72.8 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 304.302 s

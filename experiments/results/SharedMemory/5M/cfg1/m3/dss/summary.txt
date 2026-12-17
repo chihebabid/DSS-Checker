@@ -1,0 +1,47 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg1/SharedMemory5_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg1/sharedmemory5_5M_m3.ltl
+Log        : mc_SharedMemory5_5M_sharedmemory5_5M_m3_20261217_070728.log
+Running...
+
+==============================================================================
+DSS construction : 10 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |          42 |         63 |        116 |         47 |           76 |            17 |           11
+       1 |          20 |         30 |         48 |         14 |           32 |            13 |            9
+       2 |          20 |         30 |         48 |         14 |           32 |            13 |            9
+       3 |          20 |         30 |         48 |         14 |           32 |            13 |            9
+       4 |          20 |         30 |         48 |         14 |           32 |            13 |            9
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |         122 |        183 |        308 |        103 |          204 |            69 |           47
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 2555 meta-states built, 2433 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     2       VERIFIED   6.4e-05        [](Active_3 <= 1)
+1     2       VERIFIED   3.5e-05        []!((Active_3 >= 1) && (OwnMemAcc_3 >= 1))
+2     2       VERIFIED   3.3e-05        []!((Queue_3 >= 1) && (Active_3 >= 1))
+3     2       VERIFIED   3.1e-05        []((OwnMemAcc_3 >= 1) -> (Queue_3 == 0))
+4     2       VERIFIED   3.2e-05        []((Ext_Mem_Acc_3_1 >= 1) -> (Active_3 == 0))
+5     2       VERIFIED   3.1e-05        []((Ext_Mem_Acc_3_5 >= 1) -> (OwnMemAcc_3 == 0))
+6     2       VERIFIED   1.6e-05        (OwnMemAcc_3 == 0) W (Active_3 == 0)
+7     2       VERIFIED   2.3e-05        (Ext_Mem_Acc_3_1 == 0) W (Queue_3 >= 1)
+8     2       VERIFIED   4.3e-05        []((OwnMemAcc_3 >= 1) -> ((OwnMemAcc_3 >= 1) W (Active_3 ...
+9     2       VERIFIED   4.6e-05        []((Active_3 >= 1) || (OwnMemAcc_3 >= 1) || (Queue_3 >= 1...
+10    2       VIOLATED   2.4e-05        [](Active_3 >= 1)
+11    2       VIOLATED   2.7e-05        [](Memory_3 >= 1)
+12    2       VIOLATED   1.1e-05        [](Queue_3 == 0)
+13    2       VIOLATED   4.7e-05        []<>(OwnMemAcc_3 >= 1)
+14    2       VIOLATED   1.1e-05        <>[](Active_3 >= 1)
+15    2       VIOLATED   9e-06          <>(Ext_Mem_Acc_3_1 >= 1)
+16    2       VIOLATED   4e-05          []((Queue_3 >= 1) -> <>(Ext_Mem_Acc_3_1 >= 1))
+17    2       VIOLATED   6.4e-05        []((Active_3 >= 1) -> (Memory_3 >= 1))
+18    2       VIOLATED   1.2e-05        (Queue_3 == 0) U (OwnMemAcc_3 >= 1)
+19    2       VIOLATED   7.1e-05        []((OwnMemAcc_3 >= 1) -> (Memory_3 == 0))
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 10  |  violated: 10  |  skipped: 0
+Total verification time: 0.00067 s

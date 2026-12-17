@@ -1,2 +1,0 @@
-Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_3M/cfg2/tring5_A2.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring5/tring5_3M/tring5_3M_m2_props | Mode: complet | 2026-12-17 00:27:55
-

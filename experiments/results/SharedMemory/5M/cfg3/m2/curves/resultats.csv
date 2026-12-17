@@ -1,0 +1,41 @@
+cas,propriete,module,formule,dss_temps_s,dss_verdict,ltsmin_temps_s,ltsmin_verdict,ltsmin_etats,ltsmin_arcs,ltsmin_mem_mo,dss_construction_s,ltsmin_construction_s,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,dss_local_graphs,ltsmin_full_states,ltsmin_full_arcs
+SM5-5M-A3-m2 (LTSmin onthefly),1,1,[](Active_2 <= 3),0.000572,verifiee,3.985,verifiee,1300000,13020000,2442.1,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),2,1,[]((Active_2 >= 3) -> (OwnMemAcc_2 == 0)),0.000286,verifiee,3.809,verifiee,1300000,13020000,2442.1,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),3,1,[]((Ext_Mem_Acc_2_1 >= 1) -> (Active_2 <= 2)),0.000269,verifiee,3.767,verifiee,1300000,13020000,2442.1,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),4,1,(OwnMemAcc_2 == 0) W (Active_2 <= 2),2.1e-05,verifiee,0.837,verifiee,318000,1095200,1135.3,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),5,1,[]((Queue_2 >= 3) -> (Active_2 == 0)),0.000257,verifiee,3.697,verifiee,1300000,13020000,2442.1,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),6,1,(Ext_Mem_Acc_2_1 == 0) W (Queue_2 >= 1),7.3e-05,verifiee,2.09,verifiee,742000,4414800,1930.7,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),7,1,[]((OwnMemAcc_2 >= 1) -> ((OwnMemAcc_2 >= 1) W (Active_2 >= 1))),0.00031,verifiee,5.466,verifiee,2024000,20347200,2691.4,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),8,1,[]((Ext_Mem_Acc_2_1 >= 1) -> (Ext_Mem_Acc_2_5 == 0)),0.000244,verifiee,3.69,verifiee,1300000,13020000,2442.0,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),9,1,[](OwnMemAcc_2 <= 3),0.000227,verifiee,3.734,verifiee,1300000,13020000,2442.0,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),10,1,[]((Active_2 >= 1) || (OwnMemAcc_2 >= 1) || (Queue_2 >= 1) || (Ext_Mem_Acc_2_1 >= 1) || (Ext_Mem_Acc_2_3 >= 1) || (Ext_Mem_Acc_2_4 >= 1) || (Ext_Mem_Acc_2_5 >= 1)),0.000298,verifiee,3.883,verifiee,1300000,13020000,2442.3,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),11,1,[](Active_2 >= 1),0.000107,violee,0.031,violee,60,544,74.6,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),12,1,[]<>(OwnMemAcc_2 >= 1),0.000316,violee,0.023,violee,3,31,54.0,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),13,1,<>(Ext_Mem_Acc_2_1 >= 1),8.2e-05,violee,0.026,violee,2,10,67.9,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),14,1,[]((Queue_2 >= 1) -> <>(Ext_Mem_Acc_2_1 >= 1)),0.000358,violee,0.062,violee,1741,20991,142.9,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),15,1,(Queue_2 == 0) U (OwnMemAcc_2 >= 1),7.6e-05,violee,0.027,violee,2,10,67.9,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),16,1,[](Active_2 <= 2),8.6e-05,violee,0.023,violee,3,31,54.0,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),17,1,[]!((Active_2 >= 1) && (OwnMemAcc_2 >= 1)),0.000466,violee,0.03,violee,28,243,71.1,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),18,1,[](Memory_2 >= 1),0.000214,violee,0.162,violee,11095,135508,385.0,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),19,1,[]((Active_2 >= 1) -> <>(OwnMemAcc_2 >= 1)),0.000199,violee,0.026,violee,3,31,53.8,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin onthefly),20,1,<>[](Active_2 >= 1),9.7e-05,violee,0.029,violee,59,537,74.3,5.081,,344,1030,1372,1470,1320,495,134,,
+SM5-5M-A3-m2 (LTSmin complet),1,1,[](Active_2 <= 3),0.000572,verifiee,7.172,verifiee,1300000,13020000,2484.0,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),2,1,[]((Active_2 >= 3) -> (OwnMemAcc_2 == 0)),0.000286,verifiee,7.204,verifiee,1300000,13020000,2484.4,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),3,1,[]((Ext_Mem_Acc_2_1 >= 1) -> (Active_2 <= 2)),0.000269,verifiee,7.188,verifiee,1300000,13020000,2484.3,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),4,1,(OwnMemAcc_2 == 0) W (Active_2 <= 2),2.1e-05,verifiee,1.674,verifiee,318000,1095200,1177.3,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),5,1,[]((Queue_2 >= 3) -> (Active_2 == 0)),0.000257,verifiee,7.104,verifiee,1300000,13020000,2484.1,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),6,1,(Ext_Mem_Acc_2_1 == 0) W (Queue_2 >= 1),7.3e-05,verifiee,3.866,verifiee,742000,4414800,1972.8,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),7,1,[]((OwnMemAcc_2 >= 1) -> ((OwnMemAcc_2 >= 1) W (Active_2 >= 1))),0.00031,verifiee,11.08,verifiee,2024000,20347200,2733.4,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),8,1,[]((Ext_Mem_Acc_2_1 >= 1) -> (Ext_Mem_Acc_2_5 == 0)),0.000244,verifiee,7.216,verifiee,1300000,13020000,2483.9,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),9,1,[](OwnMemAcc_2 <= 3),0.000227,verifiee,7.095,verifiee,1300000,13020000,2484.0,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),10,1,[]((Active_2 >= 1) || (OwnMemAcc_2 >= 1) || (Queue_2 >= 1) || (Ext_Mem_Acc_2_1 >= 1) || (Ext_Mem_Acc_2_3 >= 1) || (Ext_Mem_Acc_2_4 >= 1) || (Ext_Mem_Acc_2_5 >= 1)),0.000298,verifiee,7.531,verifiee,1300000,13020000,2484.0,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),11,1,[](Active_2 >= 1),0.000107,violee,0.046,violee,60,544,116.2,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),12,1,[]<>(OwnMemAcc_2 >= 1),0.000316,violee,0.041,violee,3,31,95.7,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),13,1,<>(Ext_Mem_Acc_2_1 >= 1),8.2e-05,violee,0.043,violee,2,10,109.6,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),14,1,[]((Queue_2 >= 1) -> <>(Ext_Mem_Acc_2_1 >= 1)),0.000358,violee,0.078,violee,1741,20991,185.0,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),15,1,(Queue_2 == 0) U (OwnMemAcc_2 >= 1),7.6e-05,violee,0.044,violee,2,10,109.7,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),16,1,[](Active_2 <= 2),8.6e-05,violee,0.037,violee,3,31,95.7,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),17,1,[]!((Active_2 >= 1) && (OwnMemAcc_2 >= 1)),0.000466,violee,0.047,violee,28,243,113.1,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),18,1,[](Memory_2 >= 1),0.000214,violee,0.21,violee,11095,135508,427.0,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),19,1,[]((Active_2 >= 1) -> <>(OwnMemAcc_2 >= 1)),0.000199,violee,0.038,violee,3,31,95.7,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
+SM5-5M-A3-m2 (LTSmin complet),20,1,<>[](Active_2 >= 1),9.7e-05,violee,0.045,violee,59,537,116.4,5.081,0.267,344,1030,1372,1470,1320,495,134,1300000,13020000
