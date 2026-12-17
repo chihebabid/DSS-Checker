@@ -1,0 +1,17 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg5/SharedMemory5_A5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/5M/cfg5/sharedmemory5_5M_m5_props | Mode: complet | 2026-12-17 14:04:38
+
+WARNING: state count stopped at the 2^24-state table of etf2lts-seq (the ETF is complete)
+Full construction: 62428401 states, >=181876230 arcs, 0.643 s, 457.6 MB
+
+State-based formulas: 18 state label(s) added to resultats/SharedMemory5_A5_sharedmemory5_5M_m5_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    80.154 |    16777186 |   181876212 |    3052.8 | VERIFIED
+prop2        |    79.819 |    16777186 |   181876212 |    3052.9 | VERIFIED
+prop3        |    80.758 |    16777186 |   181876212 |    3052.7 | VERIFIED
+prop4        |    33.887 |     7251363 |    28489482 |    2894.7 | VERIFIED
+prop5        |    81.140 |    16777186 |   181876212 |    3052.7 | VERIFIED
+prop6        |    84.680 |    16777205 |   165346009 |    3038.2 | VERIFIED
