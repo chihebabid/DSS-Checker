@@ -15,3 +15,20 @@ prop3        |    80.758 |    16777186 |   181876212 |    3052.7 | VERIFIED
 prop4        |    33.887 |     7251363 |    28489482 |    2894.7 | VERIFIED
 prop5        |    81.140 |    16777186 |   181876212 |    3052.7 | VERIFIED
 prop6        |    84.680 |    16777205 |   165346009 |    3038.2 | VERIFIED
+prop7        |    83.831 |    16777143 |   101768434 |    2897.3 | VERIFIED
+prop8        |    83.270 |    16777186 |   181876212 |    3052.7 | VERIFIED
+prop9        |    79.863 |    16777186 |   181876212 |    3052.8 | VERIFIED
+prop10       |    88.082 |    16777186 |   181876212 |    3052.6 | VERIFIED
+prop11       |     0.047 |          18 |         170 |     114.8 | NOT VERIFIED
+prop12       |     0.046 |           3 |          31 |     103.8 | NOT VERIFIED
+prop13       |     0.041 |           2 |          10 |     103.6 | NOT VERIFIED
+prop14       |     0.071 |        1335 |       14657 |     161.1 | NOT VERIFIED
+prop15       |     0.041 |           2 |          10 |     103.6 | NOT VERIFIED
+prop16       |     0.042 |           3 |          31 |     103.7 | NOT VERIFIED
+prop17       |     0.051 |          14 |         138 |     114.5 | NOT VERIFIED
+prop18       |     0.205 |        8467 |      123632 |     433.8 | NOT VERIFIED
+prop19       |     0.046 |           3 |          31 |     103.8 | NOT VERIFIED
+prop20       |     0.047 |          18 |         179 |     114.7 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 845.450 s
