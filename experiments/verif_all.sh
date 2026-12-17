@@ -64,6 +64,14 @@ if [ "$MODE" = "complet" ]; then
     # count states and transitions of the full state space (by traversing the ETF file)
     etf2lts-seq --state=table "$ETF" > "$OUT/logs/comptage.log" 2>&1
     read -r ns na <<< "$(stats "$OUT/logs/comptage.log")"
+    # the count above stops when etf2lts-seq fills its 2^24-state table; the ETF itself is complete, and
+    # pnml2lts-sym gives its exact state count: use it, and mark the arc count as a lower bound
+    nsym=$(grep -oE 'state space has [0-9]+ states' "$OUT/logs/construction.log" | tail -1 | grep -oE '[0-9]+')
+    if [[ $ns =~ ^[0-9]+$ ]] && (( ns >= 16776000 )); then
+        out "WARNING: state count stopped at the 2^24-state table of etf2lts-seq (the ETF is complete)\n"
+        na=">=$na"; ns=${nsym:-">=$ns"}
+    elif [ -n "$nsym" ]; then ns=$nsym
+    fi
     out "Full construction: %s states, %s arcs, %s s, %s MB\n\n" \
         "$ns" "$na" "$(elapsed $t0 $t1)" "$(mo "$OUT/logs/construction.mem")"
     # State-based formulas ("place op number"): the places of the ETF are enums without values, so each
