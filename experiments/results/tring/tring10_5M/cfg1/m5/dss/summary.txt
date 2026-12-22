@@ -1,0 +1,47 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_5M/cfg1/tring10_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_5M/tring10_5M_m5.ltl
+Log        : mc_tring10_5M_tring10_5M_m5_20261222_163309.log
+Running...
+
+==============================================================================
+DSS construction : 2355 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |         395 |       3767 |       2760 |       5476 |         3767 |           482 |           63
+       1 |         312 |        312 |       1185 |          0 |          312 |            11 |           11
+       2 |         523 |        523 |       2007 |          0 |          523 |            11 |           11
+       3 |         898 |        898 |       3465 |          0 |          898 |            11 |           11
+       4 |        6922 |      30494 |      36246 |      28480 |        30494 |          1001 |          231
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |        9050 |      35994 |      45663 |      33956 |        35994 |          1516 |          327
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 95125 meta-states built, 86075 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     4       VERIFIED   0.210946       [](State_8_8 <= 1)
+1     4       VERIFIED   0.208731       []!((State_8_8 == 1) && (State_8_9 == 1))
+2     4       VERIFIED   0.283162       []<>(State_8_8 == 1)
+3     4       VERIFIED   0.205689       []<>(State_8_8 == 0)
+4     4       VERIFIED   0.255037       []((State_8_8 == 1) -> <>(State_8_9 == 1))
+5     4       VERIFIED   0.000195       <>(State_8_8 == 1)
+6     4       VERIFIED   0.000151       <>((State_8_8 == 1) && (State_9_9 == 1))
+7     4       VERIFIED   0.201673       []((State_8_10 == 1) -> (State_9_1 == 0))
+8     4       VERIFIED   0.197241       [](State_8_10 <= 1)
+9     4       VERIFIED   0.200847       []!((State_8_10 == 1) && (State_8_1 == 1))
+10    4       VIOLATED   0.109821       []((State_8_8 == 1) -> ((State_8_8 == 1) W (State_8_9 == ...
+11    4       VIOLATED   0.17049        []((State_8_8 == 1) -> ((State_8_8 == 1) W (State_9_9 == ...
+12    4       VIOLATED   0.105123       [](State_8_8 == 1)
+13    4       VIOLATED   0.099881       [](State_8_8 == 0)
+14    4       VIOLATED   0.115577       <>[](State_8_8 == 1)
+15    4       VIOLATED   0.112842       <>[](State_8_8 == 0)
+16    4       VIOLATED   0.107696       (State_8_8 == 1) U (State_8_10 == 1)
+17    4       VIOLATED   0.10276        <>((State_8_10 == 1) && (State_9_1 == 1))
+18    4       VIOLATED   0.100062       []((State_8_8 == 1) -> (State_9_9 == 0))
+19    4       VIOLATED   0.101889       [](State_8_8 <= 0)
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 10  |  violated: 10  |  skipped: 0
+Total verification time: 2.88981 s

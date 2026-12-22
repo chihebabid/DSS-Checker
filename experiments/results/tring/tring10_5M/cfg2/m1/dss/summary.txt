@@ -1,0 +1,14 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_5M/cfg2/tring10_A2_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/tring/tring10/tring10_5M/tring10_5M_m1.ltl
+Log        : mc_tring10_A2_5M_tring10_5M_m1_20261222_163527.log
+Running...
+
+==============================================================================
+DSS construction : n/a
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+------------------------------------------------------------------------------
+Properties: 0  |  verified: 0  |  violated: 0  |  skipped: 0
+Total verification time: 0 s
+WARNING: the program exited with code 124 (see the log)

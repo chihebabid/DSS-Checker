@@ -1,0 +1,13 @@
+[TRING10-5M-A1-m1] 20 formulas | DSS-Checker: 31.4-32.4 MB (mean 31.9) | LTSmin full: 1425.7-2008.5 MB (mean 1625.3) | LTSmin onthefly: 27.8-612.6 MB (mean 228.2) | construction: DSS-Checker 19.5 MB, LTSmin full 510.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_5M/cfg1/memory/memory-plots/TRING10-5M-A1-m1.pdf / .png
+[TRING10-5M-A1-m2] 20 formulas | DSS-Checker: 31.4-32.0 MB (mean 31.7) | LTSmin full: 1423.9-2007.5 MB (mean 1641.8) | LTSmin onthefly: 27.5-612.8 MB (mean 246.4) | construction: DSS-Checker 19.6 MB, LTSmin full 510.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_5M/cfg1/memory/memory-plots/TRING10-5M-A1-m2.pdf / .png
+[TRING10-5M-A1-m3] 20 formulas | DSS-Checker: 31.4-32.0 MB (mean 31.8) | LTSmin full: 1424.1-2007.0 MB (mean 1641.8) | LTSmin onthefly: 27.9-613.0 MB (mean 246.5) | construction: DSS-Checker 19.5 MB, LTSmin full 510.6 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_5M/cfg1/memory/memory-plots/TRING10-5M-A1-m3.pdf / .png
+[TRING10-5M-A1-m4] 20 formulas | DSS-Checker: 31.2-32.0 MB (mean 31.8) | LTSmin full: 1424.0-2007.2 MB (mean 1642.0) | LTSmin onthefly: 27.8-613.0 MB (mean 246.6) | construction: DSS-Checker 19.3 MB, LTSmin full 510.4 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_5M/cfg1/memory/memory-plots/TRING10-5M-A1-m4.pdf / .png
+[TRING10-5M-A1-m5] 20 formulas | DSS-Checker: 31.6-60.8 MB (mean 47.3) | LTSmin full: 1425.7-2009.1 MB (mean 1614.7) | LTSmin onthefly: 27.7-613.2 MB (mean 217.6) | construction: DSS-Checker 19.5 MB, LTSmin full 510.4 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_5M/cfg1/memory/memory-plots/TRING10-5M-A1-m5.pdf / .png
+[TRING10-5M-A1-all] 100 formulas | DSS-Checker: 31.2-60.8 MB (mean 34.9) | LTSmin full: 1423.9-2009.1 MB (mean 1633.1) | LTSmin onthefly: 27.5-613.2 MB (mean 237.1) | construction: DSS-Checker 19.6 MB, LTSmin full 510.6 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_5M/cfg1/memory/memory-plots/TRING10-5M-A1-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/tring/tring10_5M/cfg1/memory/memoire.csv
