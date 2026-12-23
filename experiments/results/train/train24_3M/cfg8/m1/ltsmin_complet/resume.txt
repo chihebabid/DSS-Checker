@@ -1,0 +1,33 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_3M/cfg8/train24_A8.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_3M/train24_3M_m1_props | Mode: complet | 2026-12-23 04:53:49
+
+Full construction: 1265955 states, 6755712 arcs, 21.129 s, 2200.0 MB
+
+State-based formulas: 19 state label(s) added to resultats/train24_A8_train24_3M_m1_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     7.678 |     1265955 |     6755712 |    2701.5 | VERIFIED
+prop2        |     0.147 |        9090 |       38210 |     221.1 | NOT VERIFIED
+prop3        |     7.793 |     1265955 |     6755712 |    2701.4 | VERIFIED
+prop4        |     7.711 |     1265955 |     6755712 |    2701.7 | VERIFIED
+prop5        |     7.216 |     1154857 |     6149227 |    2684.4 | NOT VERIFIED
+prop6        |     5.337 |      793159 |     4173041 |    2465.6 | NOT VERIFIED
+prop7        |     0.047 |          89 |         355 |     102.6 | NOT VERIFIED
+prop8        |    12.779 |     2531909 |    17164839 |    3186.9 | VERIFIED
+prop9        |    11.602 |     2250421 |    14062543 |    3136.3 | VERIFIED
+prop10       |     9.812 |     1828930 |     9858006 |    3014.4 | VERIFIED
+prop11       |     0.055 |          89 |         348 |     102.4 | NOT VERIFIED
+prop12       |     0.056 |          89 |         347 |     102.4 | NOT VERIFIED
+prop13       |     0.064 |         111 |         502 |     103.5 | NOT VERIFIED
+prop14       |     0.064 |          90 |         684 |     104.8 | NOT VERIFIED
+prop15       |     0.060 |          89 |         347 |     102.3 | NOT VERIFIED
+prop16       |     0.056 |          79 |         332 |     102.1 | NOT VERIFIED
+prop17       |     7.185 |     1154857 |     6149228 |    2684.2 | NOT VERIFIED
+prop18       |     0.047 |          89 |         348 |     102.4 | NOT VERIFIED
+prop19       |     0.048 |          89 |         347 |     102.2 | NOT VERIFIED
+prop20       |     5.301 |      793159 |     4173060 |    2465.8 | NOT VERIFIED
+
+Summary: 6 verified, 14 not verified, 0 error(s).
+Total time: 111.054 s

@@ -1,0 +1,3 @@
+case,dss_metastates,dss_sccs,dss_sync_arcs,dss_local_arcs,dss_total_states,dss_stored_states,ltsmin_states,ltsmin_arcs,ltsmin_kind,ltsmin_states/dss_stored_states
+TRAIN24-3M-A5-m2 (LTSmin onthefly),32805,786280,1284402,1240126,786280,204060,2524133,>= 17127518,max explored,12.4
+TRAIN24-3M-A5-m2 (LTSmin complet),32805,786280,1284402,1240126,786280,204060,1262067,6742032,full,6.18
