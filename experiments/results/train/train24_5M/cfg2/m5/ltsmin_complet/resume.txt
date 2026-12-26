@@ -1,0 +1,33 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/cfg2/train24_A2.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/train24_5M_m5_props | Mode: complet | 2026-12-26 07:25:48
+
+Full construction: 735471 states, 4024512 arcs, 11.453 s, 1182.5 MB
+
+State-based formulas: 11 state label(s) added to resultats/train24_A2_train24_5M_m5_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     3.521 |      735471 |     4024512 |    2087.9 | VERIFIED
+prop2        |     3.533 |      735471 |     4024512 |    2087.6 | VERIFIED
+prop3        |     0.049 |          76 |         303 |     100.5 | NOT VERIFIED
+prop4        |     4.458 |      735471 |     4024512 |    2087.2 | VERIFIED
+prop5        |     3.653 |      735471 |     4024512 |    2087.4 | VERIFIED
+prop6        |     4.898 |     1076558 |     5954542 |    2519.7 | VERIFIED
+prop7        |     5.847 |     1096907 |     6133210 |    2540.5 | VERIFIED
+prop8        |     6.583 |     1470941 |    10143503 |    2829.8 | VERIFIED
+prop9        |     5.495 |     1076558 |     5954542 |    2519.1 | VERIFIED
+prop10       |     5.284 |     1076558 |     5954542 |    2519.4 | VERIFIED
+prop11       |     0.043 |          76 |         305 |     100.4 | NOT VERIFIED
+prop12       |     0.042 |          76 |         303 |     100.4 | NOT VERIFIED
+prop13       |     0.040 |          76 |         303 |     100.4 | NOT VERIFIED
+prop14       |     0.044 |          76 |         305 |     100.6 | NOT VERIFIED
+prop15       |     0.041 |          76 |         305 |     100.5 | NOT VERIFIED
+prop16       |     0.042 |         114 |         584 |     102.4 | NOT VERIFIED
+prop17       |     0.042 |          77 |         468 |     101.7 | NOT VERIFIED
+prop18       |     0.040 |          81 |         326 |     100.7 | NOT VERIFIED
+prop19       |     0.040 |          76 |         305 |     100.6 | NOT VERIFIED
+prop20       |     0.041 |          76 |         305 |     100.5 | NOT VERIFIED
+
+Summary: 9 verified, 11 not verified, 0 error(s).
+Total time: 59.395 s

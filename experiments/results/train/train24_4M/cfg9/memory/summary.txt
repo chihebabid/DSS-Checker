@@ -1,0 +1,11 @@
+[TRAIN24-4M-A9-m1] 20 formulas | DSS-Checker: 4584.7-4584.7 MB (mean 4584.7) | LTSmin full: 100.8-3133.9 MB (mean 1146.2) | LTSmin onthefly: 73.0-3106.3 MB (mean 1118.6) | construction: DSS-Checker 4585.0 MB, LTSmin full 2195.6 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/train/train24_4M/cfg9/memory/memory-plots/TRAIN24-4M-A9-m1.pdf / .png
+[TRAIN24-4M-A9-m2] 20 formulas | DSS-Checker: 4584.7-4584.7 MB (mean 4584.7) | LTSmin full: 100.6-3134.4 MB (mean 750.2) | LTSmin onthefly: 73.1-3107.1 MB (mean 722.7) | construction: DSS-Checker 4584.5 MB, LTSmin full 2195.5 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/train/train24_4M/cfg9/memory/memory-plots/TRAIN24-4M-A9-m2.pdf / .png
+[TRAIN24-4M-A9-m3] 20 formulas | DSS-Checker: 4584.8-4584.8 MB (mean 4584.8) | LTSmin full: 100.7-3133.5 MB (mean 981.6) | LTSmin onthefly: 73.2-3106.0 MB (mean 954.1) | construction: DSS-Checker 4585.1 MB, LTSmin full 2195.9 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/train/train24_4M/cfg9/memory/memory-plots/TRAIN24-4M-A9-m3.pdf / .png
+[TRAIN24-4M-A9-m4] 20 formulas | DSS-Checker: 4585.0-4585.0 MB (mean 4585.0) | LTSmin full: 100.7-3134.8 MB (mean 820.1) | LTSmin onthefly: 73.2-3107.5 MB (mean 792.5) | construction: DSS-Checker 4584.9 MB, LTSmin full 2193.8 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/train/train24_4M/cfg9/memory/memory-plots/TRAIN24-4M-A9-m4.pdf / .png
+[TRAIN24-4M-A9-all] 80 formulas | DSS-Checker: 4584.7-4585.0 MB (mean 4584.8) | LTSmin full: 100.6-3134.8 MB (mean 924.5) | LTSmin onthefly: 73.0-3107.5 MB (mean 897.0) | construction: DSS-Checker 4585.1 MB, LTSmin full 2195.9 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/train/train24_4M/cfg9/memory/memory-plots/TRAIN24-4M-A9-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/train/train24_4M/cfg9/memory/memoire.csv

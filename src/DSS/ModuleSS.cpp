@@ -297,6 +297,31 @@ size_t ModuleSS::reduceByBisimulation() {
     return removed;
 }
 
+namespace {
+    /*
+     * True if a product of terminal SCCs (one of each module but self) is represented by none of the given products, whose SCC
+     * may be "-" (any). Only the modules on which these products say something are split, one value at a time.
+     */
+    bool hasUncoveredProduct(const std::vector<const ProductSCC *> &products, const std::vector<std::vector<SCC *>> &terminals,
+                             const size_t self, const size_t module = 0) {
+        if (products.empty()) return true;
+        const auto coversAll = [&](const ProductSCC *p) {
+            for (size_t m {module}; m < terminals.size(); ++m) if (m != self && !p->isAny(m)) return false;
+            return true;
+        };
+        if (std::ranges::any_of(products, coversAll)) return false;
+        for (size_t m {module}; m < terminals.size(); ++m) {
+            if (m == self || std::ranges::all_of(products, [&](const auto p) { return p->isAny(m); })) continue;
+            return std::ranges::any_of(terminals[m], [&](const SCC *value) {
+                std::vector<const ProductSCC *> left;
+                for (const auto p: products) if (p->isAny(m) || value->isEqual(*p->getSCC(m))) left.push_back(p);
+                return hasUncoveredProduct(left, terminals, self, m + 1);
+            });
+        }
+        return false; // One of them represents all that is left
+    }
+}
+
 /*
  * @brief Compute the sync-closure property of the terminal SCCs of all metastates
  */
@@ -315,8 +340,6 @@ void ModuleSS::computeSyncClosedSCC(MetaState *ms) {
         }
     }
 
-    // Compute total products that should appear in sync edges
-    size_t total_products{1};
     std::vector<std::vector<SCC *>> terminal_sccs_of(module_count); // Terminal SCCs of each other module
     for (size_t module{}; module < module_count; ++module) {
         if (module != m_id_module) {
@@ -326,7 +349,6 @@ void ModuleSS::computeSyncClosedSCC(MetaState *ms) {
                 if (other_scc->isTerminal()) terminal_sccs_of[module].push_back(other_scc);
             }
             const size_t terminal_sccs {terminal_sccs_of[module].size()};
-            total_products *= terminal_sccs;
             if (debug_sync_closed) {
                 std::cout << "[sync-closed]   module " << module << ": metastate " << productName(*found_ms->getProductSCCName())
                           << " (id " << found_ms->getId() << ") has " << terminal_sccs << " terminal SCC(s):";
@@ -337,7 +359,6 @@ void ModuleSS::computeSyncClosedSCC(MetaState *ms) {
             }
         }
     }
-    if (debug_sync_closed) std::cout << "[sync-closed]   total_products = " << total_products << "\n";
 
     for (const auto &scc : *(ms->getListSCCs())) {
         if (!scc->isTerminal()) {
@@ -345,59 +366,10 @@ void ModuleSS::computeSyncClosedSCC(MetaState *ms) {
             continue;
         }
 
-        // result: number of distinct products of terminal SCCs of the other modules covered by the sync arcs
-        // leaving scc (union: a product covered by several arcs is counted once).
-        // A product (tuple of indices i_j in terminal_sccs_of[j]) is coded by the mixed-radix number
-        // i_j1 + n_j1 * (i_j2 + n_j2 * (...)), n_j being the number of terminal SCCs of module j
-        std::vector<bool> covered(total_products, false);
-        size_t result{};
-        auto max_products {getMaxProductOfTerminalSCCs(ms, scc)};
-        if (debug_sync_closed) {
-            std::cout << "[sync-closed]   SCC " << sccName(scc, m_id_module) << ": terminal, "
-                      << max_products.size() << " maximal product(s)\n";
-        }
-        for (const auto &elt : max_products) {
-            if (result == total_products) break; // Everything is already covered
-            // Codes of the products represented by elt, built module by module
-            std::vector<size_t> codes {0};
-            size_t radix {1};
-            for (size_t module{}; module < module_count; ++module) {
-                if (module == m_id_module) continue;
-                const auto &terminals {terminal_sccs_of[module]};
-                // Terminal SCCs of the module allowed by elt: all of them for "-", else the one equal to its SCC
-                // (compared by content: the SCC of elt may belong to a merged metastate)
-                std::vector<size_t> indices;
-                for (size_t i{}; i < terminals.size(); ++i) {
-                    if (elt->isAny(module) || terminals[i]->isEqual(*elt->getSCC(module))) indices.push_back(i);
-                }
-                std::vector<size_t> next;
-                next.reserve(codes.size() * indices.size());
-                for (const auto code: codes) {
-                    for (const auto i: indices) next.push_back(code + i * radix);
-                }
-                codes = std::move(next);
-                radix *= terminals.size();
-            }
-            size_t new_products{};
-            for (const auto code: codes) {
-                if (!covered[code]) {
-                    covered[code] = true;
-                    ++new_products;
-                }
-            }
-            result += new_products;
-            if (debug_sync_closed) {
-                std::cout << "[sync-closed]     product " << productName(*elt) << " represents "
-                          << codes.size() << " product(s), " << new_products << " not covered yet\n";
-            }
-        }
-
-        if (debug_sync_closed) {
-            std::cout << "[sync-closed]     result = " << result << ", total_products = " << total_products
-                      << " => " << (total_products > result ? "sync-closed" : "NOT sync-closed") << "\n";
-        }
-        // Some product of terminal SCCs of the other modules is covered by no sync arc
-        if (total_products > result) {
+        // Is some product of terminal SCCs of the other modules covered by no sync arc? The products are not enumerated: there
+        // are exponentially many of them, and their number may not even fit in a size_t
+        const auto max_products {getMaxProductOfTerminalSCCs(ms, scc)};
+        if (hasUncoveredProduct(max_products, terminal_sccs_of, m_id_module)) {
             ms->setSyncClosed(scc);
         }
     }
