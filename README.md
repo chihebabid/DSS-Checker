@@ -8,7 +8,7 @@ associated with the module.
 
 - `git clone --recursive https://github.com/chihebabid/DSS-Checker.git`
 
-- `cd DSS-Checker ; mkdir build ; cd build`
+- `cd DSS-Checker ; mkdir build ; cd build`    
 
 - `cmake ..`
 
