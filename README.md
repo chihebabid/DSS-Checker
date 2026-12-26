@@ -15,7 +15,7 @@ associated with the module.
   The build links jemalloc when it is installed (faster state space construction, slightly higher memory peak). Use `cmake -DUSE_JEMALLOC=OFF ..` to keep glibc's malloc.
 
 - `cmake --build .`
-
+ 
 ## Usage
 
 ```
