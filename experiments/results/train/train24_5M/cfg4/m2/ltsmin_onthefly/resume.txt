@@ -1,27 +1,27 @@
-Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/cfg4/train24_A4.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/train24_5M_m2_props | Mode: onthefly | 2026-12-26 08:56:10
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/cfg4/train24_A4.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/train24_5M_m2_props | Mode: onthefly | 2026-12-27 19:15:42
 
 Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
 -------------+-----------+-------------+-------------+-----------+------------------------------
-prop1        |     4.652 |     1238883 |     6643392 |    2648.2 | VERIFIED
-prop2        |     3.975 |     1238883 |     6643392 |    2648.4 | VERIFIED
-prop3        |     0.031 |          84 |         332 |      73.1 | NOT VERIFIED
-prop4        |     3.901 |     1238883 |     6643392 |    2648.1 | VERIFIED
-prop5        |     4.339 |     1238883 |     6643392 |    2647.8 | VERIFIED
-prop6        |     5.332 |     1793050 |     9708317 |    2971.6 | VERIFIED
-prop7        |     4.962 |     1794394 |     9717198 |    2972.2 | VERIFIED
-prop8        |     7.552 |     2477765 |    16865246 |    3149.7 | VERIFIED
-prop9        |     4.975 |     1793050 |     9708317 |    2971.8 | VERIFIED
-prop10       |     4.976 |     1793050 |     9708317 |    2971.5 | VERIFIED
-prop11       |     0.030 |          84 |         337 |      73.2 | NOT VERIFIED
-prop12       |     0.068 |        1932 |        7504 |     106.4 | NOT VERIFIED
-prop13       |     0.045 |          84 |         333 |      73.0 | NOT VERIFIED
-prop14       |     0.050 |          84 |         338 |      72.9 | NOT VERIFIED
-prop15       |     0.038 |          84 |         337 |      73.2 | NOT VERIFIED
-prop16       |     0.034 |          97 |         595 |      75.3 | NOT VERIFIED
-prop17       |     0.037 |          85 |         467 |      74.2 | NOT VERIFIED
-prop18       |     0.038 |          73 |         325 |      73.1 | NOT VERIFIED
-prop19       |     0.044 |          84 |         337 |      73.4 | NOT VERIFIED
-prop20       |     0.072 |        1932 |        7504 |     106.4 | NOT VERIFIED
+prop1        |     4.551 |     1238883 |     6643392 |    2647.9 | VERIFIED
+prop2        |     4.226 |     1238883 |     6643392 |    2648.1 | VERIFIED
+prop3        |     0.050 |          84 |         332 |      73.0 | NOT VERIFIED
+prop4        |     4.343 |     1238883 |     6643392 |    2648.1 | VERIFIED
+prop5        |     4.597 |     1238883 |     6643392 |    2647.7 | VERIFIED
+prop6        |     5.453 |     1793050 |     9708317 |    2971.5 | VERIFIED
+prop7        |     5.431 |     1794394 |     9717198 |    2972.4 | VERIFIED
+prop8        |     7.476 |     2477765 |    16865246 |    3149.4 | VERIFIED
+prop9        |     5.360 |     1793050 |     9708317 |    2971.3 | VERIFIED
+prop10       |     5.740 |     1793050 |     9708317 |    2971.4 | VERIFIED
+prop11       |     0.033 |          84 |         337 |      73.2 | NOT VERIFIED
+prop12       |     0.051 |        1932 |        7504 |     106.4 | NOT VERIFIED
+prop13       |     0.031 |          84 |         333 |      73.1 | NOT VERIFIED
+prop14       |     0.031 |          84 |         338 |      73.2 | NOT VERIFIED
+prop15       |     0.035 |          84 |         337 |      73.1 | NOT VERIFIED
+prop16       |     0.036 |          97 |         595 |      75.2 | NOT VERIFIED
+prop17       |     0.035 |          85 |         467 |      74.3 | NOT VERIFIED
+prop18       |     0.037 |          73 |         325 |      73.0 | NOT VERIFIED
+prop19       |     0.033 |          84 |         337 |      73.2 | NOT VERIFIED
+prop20       |     0.053 |        1932 |        7504 |     106.4 | NOT VERIFIED
 
 Summary: 9 verified, 11 not verified, 0 error(s).
-Total time: 46.786 s
+Total time: 49.101 s
