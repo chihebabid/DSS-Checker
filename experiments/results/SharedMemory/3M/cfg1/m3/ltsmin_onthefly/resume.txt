@@ -1,27 +1,27 @@
-Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg1/SharedMemory5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/sharedmemory5_3M_m3_props | Mode: onthefly | 2026-12-17 02:45:20
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg1/SharedMemory5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/sharedmemory5_3M_m3_props | Mode: onthefly | 2026-12-27 08:23:27
 
 Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
 -------------+-----------+-------------+-------------+-----------+------------------------------
-prop1        |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop1.log)
-prop2        |     0.007 |           ? |           ? |       5.6 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop2.log)
-prop3        |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop3.log)
-prop4        |     0.008 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop4.log)
-prop5        |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop5.log)
-prop6        |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop6.log)
-prop7        |     0.007 |           ? |           ? |       5.6 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop7.log)
-prop8        |     0.006 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop8.log)
-prop9        |     0.006 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop9.log)
-prop10       |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop10.log)
-prop11       |     0.007 |           ? |           ? |       5.7 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop11.log)
-prop12       |     0.007 |           ? |           ? |       5.6 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop12.log)
-prop13       |     0.007 |           ? |           ? |       5.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop13.log)
-prop14       |     0.007 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop14.log)
-prop15       |     0.007 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop15.log)
-prop16       |     0.007 |           ? |           ? |       5.6 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop16.log)
-prop17       |     0.006 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop17.log)
-prop18       |     0.007 |           ? |           ? |       5.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop18.log)
-prop19       |     0.006 |           ? |           ? |       5.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop19.log)
-prop20       |     0.007 |           ? |           ? |       5.6 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m3_props_onthefly/logs/prop20.log)
+prop1        |     0.041 |        1863 |       10395 |      85.6 | VERIFIED
+prop2        |     0.039 |        1863 |       10395 |      85.9 | VERIFIED
+prop3        |     0.041 |        1863 |       10395 |      85.7 | VERIFIED
+prop4        |     0.040 |        1863 |       10395 |      85.7 | VERIFIED
+prop5        |     0.040 |        1863 |       10395 |      85.6 | VERIFIED
+prop6        |     0.039 |        1863 |       10395 |      85.7 | VERIFIED
+prop7        |     0.039 |        1539 |        3402 |      83.2 | VERIFIED
+prop8        |     0.038 |        1539 |        6183 |      83.3 | VERIFIED
+prop9        |     0.043 |        2781 |       15957 |      92.2 | VERIFIED
+prop10       |     0.038 |        1863 |       10395 |      85.9 | VERIFIED
+prop11       |     0.030 |           8 |          62 |      69.8 | NOT VERIFIED
+prop12       |     0.031 |          49 |         440 |      73.7 | NOT VERIFIED
+prop13       |     0.031 |          61 |         490 |      73.8 | NOT VERIFIED
+prop14       |     0.019 |           3 |          29 |      44.0 | NOT VERIFIED
+prop15       |     0.031 |           8 |          68 |      70.0 | NOT VERIFIED
+prop16       |     0.031 |           2 |          10 |      61.7 | NOT VERIFIED
+prop17       |     0.031 |          61 |         490 |      73.9 | NOT VERIFIED
+prop18       |     0.039 |         574 |        4303 |      85.9 | NOT VERIFIED
+prop19       |     0.026 |           2 |          10 |      61.7 | NOT VERIFIED
+prop20       |     0.032 |           8 |          62 |      70.0 | NOT VERIFIED
 
-Summary: 0 verified, 0 not verified, 20 error(s).
-Total time: 0.487 s
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 1.034 s

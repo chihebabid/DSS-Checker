@@ -1,0 +1,1 @@
+[](((r_stopped >= 1)) -> <>(r_stopped == 0))

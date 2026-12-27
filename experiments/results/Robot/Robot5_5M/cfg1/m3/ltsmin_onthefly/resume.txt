@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Robot/Robot5/Robot5_3M.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Robot/Robot5/state_5M/robot5_5M_m3_props | Mode: onthefly | 2026-12-27 08:18:02
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.029 |           1 |           0 |      69.3 | VERIFIED
+prop2        |     0.557 |      184756 |     1137708 |     631.1 | VERIFIED
+prop3        |     0.581 |      184756 |     1137708 |     630.8 | VERIFIED
+prop4        |     0.224 |       98956 |      365508 |     426.7 | VERIFIED
+prop5        |     0.569 |      184756 |     1137708 |     630.8 | VERIFIED
+prop6        |     0.403 |      136136 |      680108 |     525.1 | VERIFIED
+prop7        |     0.566 |      184756 |     1137708 |     630.8 | VERIFIED
+prop8        |     0.469 |      159302 |      888602 |     577.9 | VERIFIED
+prop9        |     0.557 |      184756 |     1137708 |     631.1 | VERIFIED
+prop10       |     0.552 |      182831 |     1116533 |     627.2 | VERIFIED
+prop11       |     0.028 |          20 |          41 |      69.6 | NOT VERIFIED
+prop12       |     0.027 |          25 |          55 |      69.8 | NOT VERIFIED
+prop13       |     0.028 |          17 |          37 |      69.6 | NOT VERIFIED
+prop14       |     0.029 |          20 |          36 |      69.6 | NOT VERIFIED
+prop15       |     0.028 |          20 |          41 |      69.7 | NOT VERIFIED
+prop16       |     0.030 |          20 |          35 |      69.7 | NOT VERIFIED
+prop17       |     0.029 |          15 |          28 |      69.6 | NOT VERIFIED
+prop18       |     0.027 |          21 |          45 |      69.9 | NOT VERIFIED
+prop19       |     0.030 |          21 |          45 |      69.7 | NOT VERIFIED
+prop20       |     0.030 |          67 |         207 |      70.7 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 5.342 s

@@ -1,1 +1,1 @@
-[](End_Own_Acc_1_1 -> (End_Own_Acc_1_1 U (!End_Own_Acc_1_1 W Begin_Own_Acc_1)))
+[]((OwnMemAcc_1 >= 1) -> (Queue_1 == 0))

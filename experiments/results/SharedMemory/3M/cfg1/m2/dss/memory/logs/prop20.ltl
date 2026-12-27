@@ -1,1 +1,1 @@
-[](Begin_Ext_Acc_4_3 -> <>End_Ext_Acc_4_3)
+[]((OwnMemAcc_3 >= 1) -> (Memory_3 == 0))

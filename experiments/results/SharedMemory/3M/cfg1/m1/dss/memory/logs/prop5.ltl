@@ -1,1 +1,1 @@
-[](Begin_Own_Acc_5 -> (Begin_Own_Acc_5 U (!Begin_Own_Acc_5 W End_Own_Acc_5_5)))
+[]((Ext_Mem_Acc_5_1 >= 1) -> (Active_5 == 0))

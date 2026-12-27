@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/cfg8/train24_A8.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/train24_5M_m4_props | Mode: onthefly | 2026-12-27 05:05:59
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     4.010 |     1265955 |     6755712 |    2672.8 | VERIFIED
+prop2        |     0.034 |          89 |         346 |      73.2 | NOT VERIFIED
+prop3        |     0.031 |          89 |         345 |      73.3 | NOT VERIFIED
+prop4        |     0.032 |         102 |         368 |      73.5 | NOT VERIFIED
+prop5        |     0.031 |         102 |         368 |      73.5 | NOT VERIFIED
+prop6        |     0.033 |         137 |         464 |      74.1 | NOT VERIFIED
+prop7        |     4.165 |     1265955 |     6755712 |    2672.6 | VERIFIED
+prop8        |     5.951 |     2110418 |    12960302 |    3073.8 | VERIFIED
+prop9        |     6.289 |     2250421 |    14062543 |    3107.5 | VERIFIED
+prop10       |     0.032 |         138 |         468 |      74.3 | NOT VERIFIED
+prop11       |     0.032 |          89 |         348 |      73.2 | NOT VERIFIED
+prop12       |     0.032 |         104 |         371 |      73.5 | NOT VERIFIED
+prop13       |     0.034 |         104 |         371 |      73.5 | NOT VERIFIED
+prop14       |     0.031 |          89 |         348 |      73.3 | NOT VERIFIED
+prop15       |     0.030 |         104 |         371 |      73.3 | NOT VERIFIED
+prop16       |     0.040 |         972 |        3809 |      91.7 | NOT VERIFIED
+prop17       |     0.032 |          90 |         680 |      75.8 | NOT VERIFIED
+prop18       |     0.031 |          89 |         348 |      73.2 | NOT VERIFIED
+prop19       |     0.033 |          89 |         348 |      73.2 | NOT VERIFIED
+prop20       |     0.034 |         102 |         368 |      73.3 | NOT VERIFIED
+
+Summary: 4 verified, 16 not verified, 0 error(s).
+Total time: 21.833 s

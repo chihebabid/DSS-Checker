@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg4/SharedMemory5_A4.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/sharedmemory5_3M_m2_props | Mode: onthefly | 2026-12-27 08:48:33
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.021 |           3 |          31 |      48.0 | NOT VERIFIED
+prop2        |     0.022 |           8 |          82 |      46.2 | NOT VERIFIED
+prop3        |     0.102 |        4286 |       56685 |     229.1 | NOT VERIFIED
+prop4        |     0.098 |        4279 |       56623 |     229.3 | NOT VERIFIED
+prop5        |     1.761 |      249503 |     3453337 |    2556.2 | NOT VERIFIED
+prop6        |     0.107 |        5195 |       65788 |     246.0 | NOT VERIFIED
+prop7        |     0.020 |           8 |          82 |      46.3 | NOT VERIFIED
+prop8        |    11.252 |     5315625 |    33682500 |    2852.3 | VERIFIED
+prop9        |    50.921 |    16284375 |   179934750 |    2983.8 | VERIFIED
+prop10       |    31.839 |    10884375 |   120318750 |    2983.5 | VERIFIED
+prop11       |     0.029 |          11 |         107 |      72.3 | NOT VERIFIED
+prop12       |     0.201 |       13162 |      168244 |     457.9 | NOT VERIFIED
+prop13       |     0.097 |        4279 |       56623 |     229.1 | NOT VERIFIED
+prop14       |     0.023 |           3 |          31 |      47.8 | NOT VERIFIED
+prop15       |     0.029 |          23 |         256 |      73.3 | NOT VERIFIED
+prop16       |     0.023 |           2 |          10 |      45.8 | NOT VERIFIED
+prop17       |     0.100 |        4279 |       56623 |     229.2 | NOT VERIFIED
+prop18       |     0.346 |       27594 |      361025 |     769.6 | NOT VERIFIED
+prop19       |     0.020 |           2 |          10 |      45.8 | NOT VERIFIED
+prop20       |     0.019 |           8 |          82 |      46.4 | NOT VERIFIED
+
+Summary: 3 verified, 17 not verified, 0 error(s).
+Total time: 98.078 s

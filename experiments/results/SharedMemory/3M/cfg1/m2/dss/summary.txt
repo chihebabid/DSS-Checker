@@ -1,10 +1,10 @@
 Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg1/SharedMemory5_3M.pn
 Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/sharedmemory5_3M_m2.ltl
-Log        : mc_SharedMemory5_3M_sharedmemory5_3M_m2_20261217_024517.log
+Log        : mc_SharedMemory5_3M_sharedmemory5_3M_m2_20261227_082323.log
 Running...
 
 ==============================================================================
-DSS construction : 9 ms
+DSS construction : 10 ms
 ==============================================================================
 DSS statistics
   Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
@@ -20,26 +20,26 @@ DSS statistics
 ==============================================================================
 #     Module  Result     Time (s)       Formula
 ------------------------------------------------------------------------------
-0     1       VERIFIED   0.000313       !End_Own_Acc_3_3 W Begin_Own_Acc_3
-1     1       VERIFIED   0.000402       !End_Ext_Acc_3_4 W Begin_Ext_Acc_3_4
-2     1       VERIFIED   0.000278       !Begin_Ext_Acc_3_4 W Req_Ext_Acc_3
-3     1       VERIFIED   0.000547       [](End_Own_Acc_3_3 -> (End_Own_Acc_3_3 U (!End_Own_Acc_3_...
-4     1       VERIFIED   0.000469       [](Begin_Own_Acc_3 -> (Begin_Own_Acc_3 U (!Begin_Own_Acc_...
-5     1       VERIFIED   0.000351       [](Begin_Ext_Acc_3_4 -> (Begin_Ext_Acc_3_4 U (!Begin_Ext_...
-6     1       VERIFIED   0.000443       [](Begin_Ext_Acc_4_3 -> (Begin_Ext_Acc_4_3 U (!End_Own_Ac...
-7     1       VERIFIED   0.000548       []<>End_Own_Acc_3_3 -> []<>Begin_Own_Acc_3
-8     1       VERIFIED   0.000432       []<>End_Ext_Acc_3_4 -> []<>Req_Ext_Acc_3
-9     1       VERIFIED   0.000463       <>[]!Begin_Own_Acc_3 -> <>[]!End_Own_Acc_3_3
-10    1       VIOLATED   0.000337       [](Begin_Own_Acc_3 -> <>End_Own_Acc_3_3)
-11    1       VIOLATED   0.000217       [](Begin_Ext_Acc_3_4 -> <>End_Ext_Acc_3_4)
-12    1       VIOLATED   0.000287       [](Req_Ext_Acc_3 -> <>(Begin_Ext_Acc_3_4 || Begin_Ext_Acc...
-13    1       VIOLATED   7.5e-05        <>Begin_Own_Acc_3
-14    1       VIOLATED   0.000386       []!Begin_Own_Acc_3
-15    1       VIOLATED   3.2e-05        []<>Begin_Own_Acc_3
-16    1       VIOLATED   0.000403       !Begin_Own_Acc_3 U End_Own_Acc_3_3
-17    1       VIOLATED   8e-05          !End_Own_Acc_3_3 U Begin_Own_Acc_3
-18    1       VIOLATED   0.000347       !Begin_Ext_Acc_4_3 W Begin_Own_Acc_3
-19    1       VIOLATED   0.000159       [](Begin_Ext_Acc_4_3 -> <>End_Ext_Acc_4_3)
+0     1       VERIFIED   0.000374       [](Active_3 <= 1)
+1     1       VERIFIED   0.000233       []!((Active_3 >= 1) && (OwnMemAcc_3 >= 1))
+2     1       VERIFIED   0.000227       []!((Queue_3 >= 1) && (Active_3 >= 1))
+3     1       VERIFIED   0.000258       []((OwnMemAcc_3 >= 1) -> (Queue_3 == 0))
+4     1       VERIFIED   0.000277       []((Ext_Mem_Acc_3_1 >= 1) -> (Active_3 == 0))
+5     1       VERIFIED   0.00028        []((Ext_Mem_Acc_3_5 >= 1) -> (OwnMemAcc_3 == 0))
+6     1       VERIFIED   0.000163       (OwnMemAcc_3 == 0) W (Active_3 == 0)
+7     1       VERIFIED   0.000165       (Ext_Mem_Acc_3_1 == 0) W (Queue_3 >= 1)
+8     1       VERIFIED   0.00028        []((OwnMemAcc_3 >= 1) -> ((OwnMemAcc_3 >= 1) W (Active_3 ...
+9     1       VERIFIED   0.000264       []((Active_3 >= 1) || (OwnMemAcc_3 >= 1) || (Queue_3 >= 1...
+10    1       VIOLATED   0.000112       [](Active_3 >= 1)
+11    1       VIOLATED   0.000183       [](Memory_3 >= 1)
+12    1       VIOLATED   6.8e-05        [](Queue_3 == 0)
+13    1       VIOLATED   0.000327       []<>(OwnMemAcc_3 >= 1)
+14    1       VIOLATED   7e-05          <>[](Active_3 >= 1)
+15    1       VIOLATED   8.1e-05        <>(Ext_Mem_Acc_3_1 >= 1)
+16    1       VIOLATED   0.000243       []((Queue_3 >= 1) -> <>(Ext_Mem_Acc_3_1 >= 1))
+17    1       VIOLATED   0.00034        []((Active_3 >= 1) -> (Memory_3 >= 1))
+18    1       VIOLATED   6.9e-05        (Queue_3 == 0) U (OwnMemAcc_3 >= 1)
+19    1       VIOLATED   0.000473       []((OwnMemAcc_3 >= 1) -> (Memory_3 == 0))
 ------------------------------------------------------------------------------
 Properties: 20  |  verified: 10  |  violated: 10  |  skipped: 0
-Total verification time: 0.006569 s
+Total verification time: 0.004487 s

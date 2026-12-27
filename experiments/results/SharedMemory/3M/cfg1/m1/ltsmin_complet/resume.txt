@@ -1,31 +1,33 @@
-Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg1/SharedMemory5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/sharedmemory5_3M_m1_props | Mode: complet | 2026-12-17 02:45:14
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg1/SharedMemory5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/sharedmemory5_3M_m1_props | Mode: complet | 2026-12-27 08:23:19
 
-Full construction: 1863 states, 10395 arcs, 0.169 s, 340.5 MB
+Full construction: 1863 states, 10395 arcs, 0.181 s, 340.8 MB
+
+State-based formulas: 14 state label(s) added to resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/labels.etf
 
 (States / arcs below: part of the product explored during verification)
 
 Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
 -------------+-----------+-------------+-------------+-----------+------------------------------
-prop1        |     0.023 |           ? |           ? |      44.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop1.log)
-prop2        |     0.019 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop2.log)
-prop3        |     0.020 |           ? |           ? |      44.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop3.log)
-prop4        |     0.025 |           ? |           ? |      44.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop4.log)
-prop5        |     0.020 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop5.log)
-prop6        |     0.020 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop6.log)
-prop7        |     0.023 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop7.log)
-prop8        |     0.020 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop8.log)
-prop9        |     0.021 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop9.log)
-prop10       |     0.018 |           ? |           ? |      44.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop10.log)
-prop11       |     0.023 |           ? |           ? |      44.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop11.log)
-prop12       |     0.020 |           ? |           ? |      44.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop12.log)
-prop13       |     0.023 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop13.log)
-prop14       |     0.021 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop14.log)
-prop15       |     0.020 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop15.log)
-prop16       |     0.020 |           ? |           ? |      44.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop16.log)
-prop17       |     0.021 |           ? |           ? |      44.4 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop17.log)
-prop18       |     0.020 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop18.log)
-prop19       |     0.019 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop19.log)
-prop20       |     0.020 |           ? |           ? |      44.5 | ERROR (see resultats/SharedMemory5_sharedmemory5_3M_m1_props_complet/logs/prop20.log)
+prop1        |     0.061 |        1863 |       10395 |     126.9 | VERIFIED
+prop2        |     0.063 |        1863 |       10395 |     127.1 | VERIFIED
+prop3        |     0.063 |        1863 |       10395 |     127.0 | VERIFIED
+prop4        |     0.062 |        1863 |       10395 |     127.0 | VERIFIED
+prop5        |     0.063 |        1863 |       10395 |     127.0 | VERIFIED
+prop6        |     0.062 |        1863 |       10395 |     127.0 | VERIFIED
+prop7        |     0.056 |        1539 |        3402 |     124.6 | VERIFIED
+prop8        |     0.063 |        1539 |        6183 |     124.6 | VERIFIED
+prop9        |     0.069 |        2781 |       15957 |     133.4 | VERIFIED
+prop10       |     0.064 |        1863 |       10395 |     127.0 | VERIFIED
+prop11       |     0.047 |           6 |          49 |     103.2 | NOT VERIFIED
+prop12       |     0.053 |          49 |         440 |     115.1 | NOT VERIFIED
+prop13       |     0.050 |          25 |         191 |     113.8 | NOT VERIFIED
+prop14       |     0.039 |           3 |          29 |      85.1 | NOT VERIFIED
+prop15       |     0.049 |           6 |          57 |     103.2 | NOT VERIFIED
+prop16       |     0.046 |           2 |          10 |     103.0 | NOT VERIFIED
+prop17       |     0.048 |          25 |         191 |     113.8 | NOT VERIFIED
+prop18       |     0.053 |         174 |        1414 |     119.4 | NOT VERIFIED
+prop19       |     0.048 |           2 |          10 |     103.0 | NOT VERIFIED
+prop20       |     0.045 |           6 |          49 |     103.3 | NOT VERIFIED
 
-Summary: 0 verified, 0 not verified, 20 error(s).
-Total time: 1.032 s
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 1.695 s

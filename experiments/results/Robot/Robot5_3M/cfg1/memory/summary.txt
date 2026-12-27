@@ -1,0 +1,9 @@
+[ROBOT5-3M-A1-m1] 20 formulas | DSS-Checker: 416.7-416.7 MB (mean 416.7) | LTSmin full: 77.5-639.0 MB (mean 193.5) | LTSmin onthefly: 69.3-631.1 MB (mean 185.4) | construction: DSS-Checker 404.2 MB, LTSmin full 439.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_3M/cfg1/memory/memory-plots/ROBOT5-3M-A1-m1.pdf / .png
+[ROBOT5-3M-A1-m2] 20 formulas | DSS-Checker: 1223.1-1223.1 MB (mean 1223.1) | LTSmin full: 77.6-639.1 MB (mean 190.3) | LTSmin onthefly: 69.3-631.1 MB (mean 182.0) | construction: DSS-Checker 404.8 MB, LTSmin full 439.1 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_3M/cfg1/memory/memory-plots/ROBOT5-3M-A1-m2.pdf / .png
+[ROBOT5-3M-A1-m3] 20 formulas | DSS-Checker: 3387.4-3387.4 MB (mean 3387.4) | LTSmin full: 77.6-645.7 MB (mean 242.6) | LTSmin onthefly: 69.2-637.3 MB (mean 234.3) | construction: DSS-Checker 403.9 MB, LTSmin full 438.8 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_3M/cfg1/memory/memory-plots/ROBOT5-3M-A1-m3.pdf / .png
+[ROBOT5-3M-A1-all] 60 formulas | DSS-Checker: 416.7-3387.4 MB (mean 1675.7) | LTSmin full: 77.5-645.7 MB (mean 208.8) | LTSmin onthefly: 69.2-637.3 MB (mean 200.6) | construction: DSS-Checker 404.8 MB, LTSmin full 439.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_3M/cfg1/memory/memory-plots/ROBOT5-3M-A1-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_3M/cfg1/memory/memoire.csv

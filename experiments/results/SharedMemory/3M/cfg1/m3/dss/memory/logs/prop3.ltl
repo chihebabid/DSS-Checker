@@ -1,1 +1,1 @@
-!Begin_Ext_Acc_1_2 W Req_Ext_Acc_1
+[]!((Queue_1 >= 1) && (Active_1 >= 1))

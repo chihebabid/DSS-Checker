@@ -1,0 +1,33 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg3/SharedMemory5_A3.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/sharedmemory5_3M_m2_props | Mode: complet | 2026-12-27 08:26:48
+
+Full construction: 1300000 states, 13020000 arcs, 0.277 s, 429.5 MB
+
+State-based formulas: 14 state label(s) added to resultats/SharedMemory5_A3_sharedmemory5_3M_m2_props_complet/labels.etf
+
+(States / arcs below: part of the product explored during verification)
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.040 |           3 |          31 |      95.2 | NOT VERIFIED
+prop2        |     0.048 |           7 |          71 |     109.4 | NOT VERIFIED
+prop3        |     0.079 |        1408 |       18197 |     179.1 | NOT VERIFIED
+prop4        |     0.081 |        1404 |       18166 |     178.9 | NOT VERIFIED
+prop5        |     2.361 |      257426 |     3267336 |    2415.9 | NOT VERIFIED
+prop6        |     0.086 |        1764 |       21321 |     185.9 | NOT VERIFIED
+prop7        |     0.047 |           7 |          71 |     109.5 | NOT VERIFIED
+prop8        |     4.043 |      742000 |     4414800 |    1969.6 | VERIFIED
+prop9        |    11.532 |     2024000 |    20347200 |    2732.3 | VERIFIED
+prop10       |     7.720 |     1300000 |    13020000 |    2483.1 | VERIFIED
+prop11       |     0.046 |           9 |          86 |     111.4 | NOT VERIFIED
+prop12       |     0.198 |        9706 |      118016 |     387.3 | NOT VERIFIED
+prop13       |     0.079 |        1404 |       18166 |     179.1 | NOT VERIFIED
+prop14       |     0.040 |           3 |          31 |      95.2 | NOT VERIFIED
+prop15       |     0.046 |          18 |         198 |     114.2 | NOT VERIFIED
+prop16       |     0.045 |           2 |          10 |     109.0 | NOT VERIFIED
+prop17       |     0.082 |        1404 |       18166 |     179.1 | NOT VERIFIED
+prop18       |     0.198 |        9706 |      118016 |     387.3 | NOT VERIFIED
+prop19       |     0.043 |           2 |          10 |     108.9 | NOT VERIFIED
+prop20       |     0.044 |           7 |          71 |     109.4 | NOT VERIFIED
+
+Summary: 3 verified, 17 not verified, 0 error(s).
+Total time: 34.222 s

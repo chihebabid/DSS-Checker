@@ -1,0 +1,47 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/cfg10/train24_A10_5M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/train/train24/train24_5M/train24_5M_m4.ltl
+Log        : mc_train24_A10_5M_train24_5M_m4_20261227_072609.log
+Running...
+
+==============================================================================
+DSS construction : 168051 ms
+==============================================================================
+DSS statistics
+  Module | Meta-states |       SCCs |  Sync arcs | Local arcs | Total states | Stored states | Local graphs
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+       0 |       35682 |     156747 |     320230 |     121065 |       156747 |          3122 |          368
+       1 |       21906 |      54297 |     126539 |      37346 |        54297 |           741 |          284
+       2 |       24132 |      50630 |     135468 |      30621 |        50630 |           700 |          284
+       3 |       35682 |     156747 |     320230 |     121065 |       156747 |          3122 |          368
+       4 |       13604 |      22999 |      62469 |      10487 |        22999 |           110 |           60
+  -------+-------------+------------+------------+------------+--------------+---------------+-------------
+   Total |      131006 |     441420 |     964936 |     320584 |       441420 |          7795 |         1364
+  Total states : markings summed over the meta-states (a marking in k meta-states counts k times)
+  Stored states: markings kept in memory (once per distinct local graph)
+  Reduction    : 4808260 meta-states built, 4677254 merged by bisimulation
+==============================================================================
+#     Module  Result     Time (s)       Formula
+------------------------------------------------------------------------------
+0     3       VERIFIED   9.52461        [](Section_17 <= 1)
+1     3       VIOLATED   5.7403         [](F17 <= 2)
+2     3       VIOLATED   4.59951        [](F18 <= 1)
+3     3       VERIFIED   10.1008        []!((Section_18 == 1) && (Section_19 == 1))
+4     3       VERIFIED   9.63061        []((Section_18 == 1) -> (F18 == 0))
+5     3       VIOLATED   4.44354        []((Section_17 == 1) -> ((Section_17 == 1) W (Section_18 ...
+6     3       VERIFIED   10.0472        []((Section_18 == 0) -> ((Section_18 == 0) W (Section_17 ...
+7     3       VERIFIED   11.2706        []<>(Section_17 == 1)
+8     3       VERIFIED   15.3748        []((Section_17 == 1) -> <>(Section_17 == 0))
+9     3       VIOLATED   8.78919        []((Section_17 == 1) -> <>(Section_18 == 1))
+10    3       VIOLATED   7.17515        [](F20 <= 1)
+11    3       VERIFIED   10.1584        []!((Section_17 == 1) && (Section_18 == 1))
+12    3       VIOLATED   3.9977         []((Section_17 == 1) -> (F17 == 0))
+13    3       VIOLATED   3.74929        [](Section_17 == 1)
+14    3       VIOLATED   3.92526        [](Section_17 == 0)
+15    3       VIOLATED   4.35845        <>[](Section_17 == 0)
+16    3       VIOLATED   4.34215        <>[](Section_17 == 1)
+17    3       VIOLATED   7.06358        []<>(F17 == 0)
+18    3       VIOLATED   3.58737        (Section_18 == 0) U (Section_19 == 1)
+19    3       VERIFIED   10.3284        []((Section_18 == 1) -> (F17 == 0))
+------------------------------------------------------------------------------
+Properties: 20  |  verified: 8  |  violated: 12  |  skipped: 0
+Total verification time: 148.207 s

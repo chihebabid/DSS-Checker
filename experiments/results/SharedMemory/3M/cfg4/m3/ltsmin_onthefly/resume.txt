@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/cfg4/SharedMemory5_A4.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/SharedMemory/3M/sharedmemory5_3M_m3_props | Mode: onthefly | 2026-12-27 09:04:00
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.022 |           3 |          31 |      47.8 | NOT VERIFIED
+prop2        |     0.033 |          20 |         187 |      72.7 | NOT VERIFIED
+prop3        |     0.106 |        5043 |       63779 |     240.2 | NOT VERIFIED
+prop4        |     0.104 |        5048 |       63809 |     240.4 | NOT VERIFIED
+prop5        |     2.960 |      581041 |     8117924 |    2819.7 | NOT VERIFIED
+prop6        |    31.801 |    10884375 |   120318750 |    2983.7 | VERIFIED
+prop7        |     0.030 |          20 |         187 |      73.1 | NOT VERIFIED
+prop8        |    11.220 |     5315625 |    33682500 |    2854.3 | VERIFIED
+prop9        |    50.631 |    16284375 |   179934750 |    2983.7 | VERIFIED
+prop10       |    31.928 |    10884375 |   120318750 |    2983.6 | VERIFIED
+prop11       |     0.031 |          35 |         320 |      73.7 | NOT VERIFIED
+prop12       |     0.093 |        3420 |       47736 |     217.4 | NOT VERIFIED
+prop13       |     0.105 |        5043 |       63779 |     240.2 | NOT VERIFIED
+prop14       |     0.024 |           3 |          31 |      47.8 | NOT VERIFIED
+prop15       |     0.030 |          35 |         328 |      73.9 | NOT VERIFIED
+prop16       |     0.020 |           2 |          10 |      45.8 | NOT VERIFIED
+prop17       |     0.101 |        5043 |       63779 |     240.2 | NOT VERIFIED
+prop18       |     3.056 |      581348 |     8119553 |    2819.7 | NOT VERIFIED
+prop19       |     0.020 |           2 |          10 |      45.8 | NOT VERIFIED
+prop20       |     0.033 |          20 |         187 |      72.8 | NOT VERIFIED
+
+Summary: 4 verified, 16 not verified, 0 error(s).
+Total time: 133.835 s

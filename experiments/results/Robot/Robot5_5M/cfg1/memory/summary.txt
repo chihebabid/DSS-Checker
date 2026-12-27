@@ -1,0 +1,13 @@
+[ROBOT5-5M-A1-m1] 20 formulas | DSS-Checker: 29.4-30.0 MB (mean 29.7) | LTSmin full: 77.6-639.2 MB (mean 218.4) | LTSmin onthefly: 69.3-630.9 MB (mean 210.1) | construction: DSS-Checker 17.3 MB, LTSmin full 438.8 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_5M/cfg1/memory/memory-plots/ROBOT5-5M-A1-m1.pdf / .png
+[ROBOT5-5M-A1-m2] 20 formulas | DSS-Checker: 29.5-30.0 MB (mean 29.8) | LTSmin full: 77.4-638.9 MB (mean 272.5) | LTSmin onthefly: 69.5-630.9 MB (mean 264.5) | construction: DSS-Checker 17.2 MB, LTSmin full 438.9 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_5M/cfg1/memory/memory-plots/ROBOT5-5M-A1-m2.pdf / .png
+[ROBOT5-5M-A1-m3] 20 formulas | DSS-Checker: 29.5-30.1 MB (mean 29.8) | LTSmin full: 77.5-639.0 MB (mean 312.0) | LTSmin onthefly: 69.3-631.1 MB (mean 303.9) | construction: DSS-Checker 17.4 MB, LTSmin full 439.1 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_5M/cfg1/memory/memory-plots/ROBOT5-5M-A1-m3.pdf / .png
+[ROBOT5-5M-A1-m4] 20 formulas | DSS-Checker: 29.5-36.5 MB (mean 33.0) | LTSmin full: 77.6-639.2 MB (mean 162.2) | LTSmin onthefly: 69.3-630.8 MB (mean 153.9) | construction: DSS-Checker 17.4 MB, LTSmin full 439.1 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_5M/cfg1/memory/memory-plots/ROBOT5-5M-A1-m4.pdf / .png
+[ROBOT5-5M-A1-m5] 20 formulas | DSS-Checker: 29.4-49.6 MB (mean 36.5) | LTSmin full: 77.5-645.6 MB (mean 245.9) | LTSmin onthefly: 69.3-637.2 MB (mean 237.6) | construction: DSS-Checker 17.3 MB, LTSmin full 438.9 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_5M/cfg1/memory/memory-plots/ROBOT5-5M-A1-m5.pdf / .png
+[ROBOT5-5M-A1-all] 100 formulas | DSS-Checker: 29.4-49.6 MB (mean 31.8) | LTSmin full: 77.4-645.6 MB (mean 242.2) | LTSmin onthefly: 69.3-637.2 MB (mean 234.0) | construction: DSS-Checker 17.4 MB, LTSmin full 439.1 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_5M/cfg1/memory/memory-plots/ROBOT5-5M-A1-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Robot/Robot5_5M/cfg1/memory/memoire.csv
