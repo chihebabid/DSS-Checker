@@ -1,0 +1,4 @@
+Model      : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo20/3M/cfg1/Philo20_3M.pn
+Properties : /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo20/3M/philo20_3M_m3.ltl
+Log        : mc_Philo20_3M_philo20_3M_m3_20261228_081010.log
+Running...
