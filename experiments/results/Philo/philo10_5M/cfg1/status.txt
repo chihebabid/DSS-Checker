@@ -1,0 +1,7 @@
+m1: DSS 20/20 (exit 0, build 204 ms, 22.0 s) | onthefly 20/20 proved (errors 0, truncated 0) | complet 20/20 proved (errors 0, truncated 0) | disagreements 0
+m2: DSS 20/20 (exit 0, build 211 ms, 22.3 s) | onthefly 20/20 proved (errors 0, truncated 0) | complet 20/20 proved (errors 0, truncated 0) | disagreements 0
+m3: DSS 20/20 (exit 0, build 259 ms, 23.1 s) | onthefly 20/20 proved (errors 0, truncated 0) | complet 20/20 proved (errors 0, truncated 0) | disagreements 0
+m4: DSS 20/20 (exit 0, build 207 ms, 22.6 s) | onthefly 20/20 proved (errors 0, truncated 0) | complet 20/20 proved (errors 0, truncated 0) | disagreements 0
+m5: DSS 20/20 (exit 0, build 206 ms, 34.5 s) | onthefly 20/20 proved (errors 0, truncated 0) | complet 20/20 proved (errors 0, truncated 0) | disagreements 0
+
+ALL SETTLED

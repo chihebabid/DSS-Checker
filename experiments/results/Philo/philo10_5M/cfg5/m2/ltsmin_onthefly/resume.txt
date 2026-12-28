@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo10/5M/cfg5/Philo10_A5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo10/5M/philo10_5M_m2_props | Mode: onthefly | 2026-12-28 05:13:45
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.023 |           4 |          76 |      48.7 | NOT VERIFIED
+prop2        |     0.774 |      154451 |     1246864 |     710.7 | VERIFIED
+prop3        |     0.022 |           4 |          76 |      48.7 | NOT VERIFIED
+prop4        |     0.023 |           4 |          56 |      48.6 | NOT VERIFIED
+prop5        |     0.032 |          27 |         206 |      72.6 | NOT VERIFIED
+prop6        |     1.045 |      210258 |     1885812 |     907.4 | VERIFIED
+prop7        |     1.049 |      210258 |     1885812 |     908.2 | VERIFIED
+prop8        |     0.779 |      154451 |     1246864 |     710.7 | VERIFIED
+prop9        |     0.557 |      128511 |      595202 |     613.8 | VERIFIED
+prop10       |     0.801 |      154451 |     1246864 |     710.3 | VERIFIED
+prop11       |     0.029 |          14 |         187 |      60.3 | NOT VERIFIED
+prop12       |     0.023 |           3 |          39 |      48.3 | NOT VERIFIED
+prop13       |     0.025 |           4 |          76 |      48.8 | NOT VERIFIED
+prop14       |     0.027 |          14 |         166 |      58.2 | NOT VERIFIED
+prop15       |     0.780 |      154451 |     1246864 |     710.6 | VERIFIED
+prop16       |     0.021 |           4 |         112 |      48.8 | NOT VERIFIED
+prop17       |     0.025 |           3 |          39 |      48.5 | NOT VERIFIED
+prop18       |     0.030 |          27 |         200 |      64.4 | NOT VERIFIED
+prop19       |     0.023 |           4 |          76 |      48.8 | NOT VERIFIED
+prop20       |     0.031 |          14 |         189 |      71.5 | NOT VERIFIED
+
+Summary: 7 verified, 13 not verified, 0 error(s).
+Total time: 6.544 s

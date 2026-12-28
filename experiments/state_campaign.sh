@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # State-based LTL\X campaign, DSS-Checker vs LTSmin (onthefly + complet), one split per call.
 # Usage: state_campaign.sh <model> <split> [first_cfg] [last_cfg]
-#   model: train24 | tring5 | tring10 | philo5 | robot5 | simpleloadbal2 | sharedmemory5;  split: 3M | 4M | 5M
+#   model: train24 | tring5 | tring10 | philo5 | philo10 | philo20 | robot5 | simpleloadbal2 | sharedmemory5;  split: 3M | 4M | 5M
 # The formulas are the split's state-based set (atoms `place op number`, no X): <prefix>_m<j>.ltl + _props/, lines
 # 1-10 VERIFIED and 11-20 VIOLATED on cfg1 (philo5 3M/5M, simpleloadbal2 5M and robot5: gen_state_props.py). The same
 # set is checked on every cfg, except SharedMemory 4M_local/5M, which have one set per cfg (cfg<k>/...; a cfg without
@@ -27,7 +27,7 @@ AD=; P=${model}_$split
 case $model in
   train24)  SD=$S/train/train24/train24_$split; RS=$EXP/results/train/train24_$split; LBL=TRAIN24-$split ;;
   tring5|tring10) SD=$S/tring/$model/${model}_$split; RS=$EXP/results/tring/${model}_$split; LBL=${model^^}-$split ;;
-  philo5)   SD=$S/Philo/philo5/$split; RS=$EXP/results/Philo/philo5_$split; LBL=PHILO5-$split ;;
+  philo5|philo10|philo20) SD=$S/Philo/$model/$split; RS=$EXP/results/Philo/${model}_$split; LBL=${model^^}-$split ;;
   robot5)   SD=$S/Robot/Robot5; RS=$EXP/results/Robot/Robot5_$split; LBL=ROBOT5-$split; AD=$SD/state_$split ;;
   simpleloadbal2) SD=$S/SimpleLoadBalancer/$split; RS=$EXP/results/SimpleLoadBalancer/$split; LBL=SLB2-$split ;;
   sharedmemory5) d=$split; [[ $split == 4M ]] && d=4M_local

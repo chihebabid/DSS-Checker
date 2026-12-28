@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo10/4M/cfg5/Philo10_A5.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo10/4M/philo10_4M_m2_props | Mode: onthefly | 2026-12-28 03:53:49
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |     0.756 |      154451 |     1246864 |     710.7 | VERIFIED
+prop2        |     0.918 |      154451 |     1246864 |     710.7 | VERIFIED
+prop3        |     1.011 |      154451 |     1246864 |     710.4 | VERIFIED
+prop4        |     0.821 |      154451 |     1246864 |     710.7 | VERIFIED
+prop5        |     0.020 |           1 |           0 |      48.1 | VERIFIED
+prop6        |     0.764 |      154451 |     1246864 |     710.6 | VERIFIED
+prop7        |     0.769 |      154451 |     1246864 |     710.6 | VERIFIED
+prop8        |     0.799 |      154451 |     1246864 |     710.6 | VERIFIED
+prop9        |     0.745 |      154451 |     1246864 |     710.6 | VERIFIED
+prop10       |     0.753 |      154451 |     1246864 |     710.4 | VERIFIED
+prop11       |     0.023 |           3 |          39 |      48.5 | NOT VERIFIED
+prop12       |     0.029 |          14 |         168 |      58.2 | NOT VERIFIED
+prop13       |     0.022 |           4 |          76 |      48.7 | NOT VERIFIED
+prop14       |     0.028 |          14 |         166 |      58.3 | NOT VERIFIED
+prop15       |     0.035 |          74 |         339 |      72.9 | NOT VERIFIED
+prop16       |     0.028 |          15 |         168 |      58.2 | NOT VERIFIED
+prop17       |     0.758 |      154451 |     1246864 |     710.7 | VERIFIED
+prop18       |     0.028 |          14 |         168 |      58.5 | NOT VERIFIED
+prop19       |     0.035 |          27 |         200 |      64.4 | NOT VERIFIED
+prop20       |     0.044 |         187 |         750 |      74.1 | NOT VERIFIED
+
+Summary: 11 verified, 9 not verified, 0 error(s).
+Total time: 8.862 s
