@@ -1,0 +1,3 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo20/5M/cfg1/Philo20.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo20/5M/philo20_5M_m1_props | Mode: complet | 2026-12-29 02:58:16
+
+ERROR: state space construction failed (see resultats/Philo20_philo20_5M_m1_props_complet/logs/construction.log)

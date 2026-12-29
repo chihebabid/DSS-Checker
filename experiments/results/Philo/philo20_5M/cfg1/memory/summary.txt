@@ -1,0 +1,13 @@
+[PHILO20-5M-A1-m1] 20 formulas | DSS-Checker: 4384.2-4384.2 MB (mean 4384.2) | LTSmin onthefly: 18.8-9486.4 MB (mean 4304.7) | construction: DSS-Checker 2941.5 MB, LTSmin full 10197.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo20_5M/cfg1/memory/memory-plots/PHILO20-5M-A1-m1.pdf / .png
+[PHILO20-5M-A1-m2] 20 formulas | DSS-Checker: 4389.6-4389.6 MB (mean 4389.6) | LTSmin onthefly: 18.7-9488.6 MB (mean 4305.3) | construction: DSS-Checker 2941.4 MB, LTSmin full 10208.7 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo20_5M/cfg1/memory/memory-plots/PHILO20-5M-A1-m2.pdf / .png
+[PHILO20-5M-A1-m3] 20 formulas | DSS-Checker: 4387.3-4387.3 MB (mean 4387.3) | LTSmin onthefly: 18.8-9492.5 MB (mean 4302.0) | construction: DSS-Checker 2938.8 MB, LTSmin full 10205.3 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo20_5M/cfg1/memory/memory-plots/PHILO20-5M-A1-m3.pdf / .png
+[PHILO20-5M-A1-m4] 20 formulas | DSS-Checker: 4374.5-4374.5 MB (mean 4374.5) | LTSmin onthefly: 18.5-9485.7 MB (mean 4290.8) | construction: DSS-Checker 2939.2 MB, LTSmin full 10205.2 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo20_5M/cfg1/memory/memory-plots/PHILO20-5M-A1-m4.pdf / .png
+[PHILO20-5M-A1-m5] 20 formulas | DSS-Checker: 4384.9-4384.9 MB (mean 4384.9) | LTSmin onthefly: 18.7-9482.3 MB (mean 4269.2) | construction: DSS-Checker 2941.4 MB, LTSmin full 10212.0 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo20_5M/cfg1/memory/memory-plots/PHILO20-5M-A1-m5.pdf / .png
+[PHILO20-5M-A1-all] 100 formulas | DSS-Checker: 4374.5-4389.6 MB (mean 4384.1) | LTSmin onthefly: 18.5-9492.5 MB (mean 4294.4) | construction: DSS-Checker 2941.5 MB, LTSmin full 10212.0 MB
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo20_5M/cfg1/memory/memory-plots/PHILO20-5M-A1-all.pdf / .png
+   /home/chiheb/workspace/ProjectCPP/DSS-Checker/experiments/results/Philo/philo20_5M/cfg1/memory/memoire.csv

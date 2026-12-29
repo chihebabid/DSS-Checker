@@ -1,0 +1,27 @@
+Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo20/5M/cfg1/Philo20.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo20/5M/philo20_5M_m4_props | Mode: onthefly | 2026-12-29 05:46:07
+
+Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
+-------------+-----------+-------------+-------------+-----------+------------------------------
+prop1        |    72.875 |    16777197 |   212367279 |    9399.1 | VERIFIED
+prop2        |    72.745 |    16777197 |   212367279 |    9399.0 | VERIFIED
+prop3        |    72.141 |    16777197 |   212367279 |    9398.7 | VERIFIED
+prop4        |     0.014 |           1 |           0 |      18.5 | VERIFIED
+prop5        |    76.519 |    16777204 |   104601096 |    9252.7 | VERIFIED
+prop6        |    90.811 |    16777159 |   144093112 |    9485.7 | VERIFIED
+prop7        |    89.911 |    16777205 |   142131818 |    9478.2 | VERIFIED
+prop8        |    71.943 |    16777202 |   241479430 |    9356.3 | VERIFIED
+prop9        |    72.699 |    16777198 |   241475578 |    9356.2 | VERIFIED
+prop10       |    90.645 |    16777159 |   144099672 |    9485.7 | VERIFIED
+prop11       |     0.107 |        1917 |       31442 |     214.9 | NOT VERIFIED
+prop12       |     0.031 |           3 |          78 |      64.6 | NOT VERIFIED
+prop13       |     0.034 |           4 |         155 |      69.9 | NOT VERIFIED
+prop14       |     0.094 |         377 |       11607 |     140.8 | NOT VERIFIED
+prop15       |     0.031 |           4 |         155 |      70.1 | NOT VERIFIED
+prop16       |     0.069 |         377 |       11662 |     141.3 | NOT VERIFIED
+prop17       |     0.034 |           3 |          78 |      64.6 | NOT VERIFIED
+prop18       |     0.131 |        1829 |       30698 |     213.2 | NOT VERIFIED
+prop19       |     0.037 |           3 |          78 |      64.5 | NOT VERIFIED
+prop20       |     0.081 |         379 |       11758 |     142.0 | NOT VERIFIED
+
+Summary: 10 verified, 10 not verified, 0 error(s).
+Total time: 717.139 s

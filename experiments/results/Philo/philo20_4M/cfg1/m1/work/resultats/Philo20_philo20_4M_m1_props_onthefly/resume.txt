@@ -1,6 +1,0 @@
-Model: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo20/4M/cfg1/Philo20.pnml | Properties: /home/chiheb/workspace/ProjectCPP/DSS-Checker/samples/Philo/philo20/4M/philo20_4M_m1_props | Mode: onthefly | 2026-12-28 08:43:51
-
-Property     |  Time (s) |      States |        Arcs | Mem. (MB) | Result
--------------+-----------+-------------+-------------+-----------+------------------------------
-prop1        |    84.249 |    16777197 |   212367279 |    9399.1 | VERIFIED
-prop2        |    85.180 |    16777197 |   212367279 |    9399.1 | VERIFIED
